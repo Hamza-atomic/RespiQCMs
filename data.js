@@ -7242,5 +7242,3245 @@ const qcmData = [
     answers: ["E"],
     explanation: "Après l’arrêt : suivi prolongé du patient sevré et prévention des rechutes ; la prise en charge des patients dans une consultation d’aide au sevrage tabagique augmente les chances de réussite du sevrage. Conclusion : le tabagisme est un grave problème de santé publique ; devenir un ex-fumeur est difficile mais possible : accompagnement, des aides sont possibles, il n’est jamais trop tard… ; le sevrage tabagique est d’autant plus efficace qu’il est accompagné par un tabacologue ou un professionnel de santé.",
     trap: "Après l’arrêt : suivi prolongé + prévention des rechutes ; la consultation d’aide au sevrage augmente les chances de réussite ; tabagisme = grave problème de santé publique ; devenir ex-fumeur = difficile mais possible (accompagnement, aides possibles, jamais trop tard) ; sevrage d’autant plus efficace qu’il est accompagné par un tabacologue ou un professionnel de santé."
+  },
+
+  /* ===== cbr-01 : Définition et épidémiologie du CBP (choix unique) ===== */
+  {
+    id: "cbr-01",
+    courseId: "cancer-bronchique",
+    type: "single",
+    question: "Concernant la définition et l'épidémiologie du cancer bronchique primitif (CBP), quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Le CBP est le 1er cancer chez l'homme dans le monde et la 1ère cause de mortalité par cancer ; plus des 3/4 des CBP sont diagnostiqués à un stade tardif (localement avancé ou métastatique)." },
+      { id: "B", text: "Le CBP ne touche que les fumeurs ; les non-fumeurs ne sont pas concernés et l'incidence ne progresse pas chez la femme." },
+      { id: "C", text: "La survie à 5 ans du CBP est excellente, dépassant 80 %, et la majorité des cas sont diagnostiqués à un stade précoce opérable." },
+      { id: "D", text: "Le CBP est le plus souvent diagnostiqué à un stade précoce ; le tabac n'est pas un facteur de risque et la chirurgie concerne plus de 50 % des cas au Maroc." },
+      { id: "E", text: "Le CBP est un cancer rare avec moins de 100 000 nouveaux cas par an dans le monde et une survie à 5 ans proche de 90 %." }
+    ],
+    answers: ["A"],
+    explanation: "Le cancer bronchique primitif est le 1er cancer chez l'homme dans le monde et la 1ère cause de mortalité par cancer (environ 1,8 million de décès en 2020, GLOBOCAN). Plus des 3/4 des CBP sont diagnostiqués à un stade tardif (localement avancé ou métastatique). L'incidence augmente chez la femme et les non-fumeurs. Le tabac est le principal facteur de risque. La survie à 5 ans est sombre (environ 12 %).",
+    trap: "CBP = 1er cancer chez l'homme, 1re cause de mortalité par cancer ; plus de 3/4 diagnostiqués au stade tardif ; tabac = facteur de risque n°1 ; incidence en hausse chez la femme et les non-fumeurs ; survie à 5 ans sombre (~12 %)."
+  },
+
+  /* ===== cbr-02 : Épidémiologie mondiale (choix multiples) ===== */
+  {
+    id: "cbr-02",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant l'épidémiologie mondiale du CBP (données GLOBOCAN 2020), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le CBP est un cancer rare avec moins de 100 000 nouveaux cas par an dans le monde." },
+      { id: "B", text: "Le CBP est le 1er cancer chez l'homme dans le monde." },
+      { id: "C", text: "Le CBP représente environ 2,21 millions de nouveaux cas par an dans le monde." },
+      { id: "D", text: "Le CBP est la principale cause de décès par cancer en 2020 avec environ 1,8 million de décès (18 %)." },
+      { id: "E", text: "Le risque de CBP apparaît environ 20 ans après le début du tabagisme (décalage « 20-year lag time »)." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Selon GLOBOCAN 2020, le CBP est le 1er cancer chez l'homme dans le monde, avec environ 2,21 millions de nouveaux cas par an et environ 1,8 million de décès (18 %), ce qui en fait la principale cause de décès par cancer. Il existe un décalage d'environ 20 ans entre le tabagisme et le développement du cancer du poumon (« 20-year lag time »).",
+    trap: "Monde : 1er cancer chez l'homme, 2,21 millions de cas/an, 1,8 million de décès (18 %), principale cause de décès par cancer, décalage d'environ 20 ans tabac-cancer (« 20-year lag time »)."
+  },
+
+  /* ===== cbr-03 : Épidémiologie Maroc et stade de diagnostic (choix unique) ===== */
+  {
+    id: "cbr-03",
+    courseId: "cancer-bronchique",
+    type: "single",
+    question: "Concernant l'épidémiologie du CBP au Maroc et le stade de diagnostic, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "La majorité des CBP au Maroc sont diagnostiqués à un stade précoce (I ou II), opérable, et la chirurgie concerne plus de la moitié des cas." },
+      { id: "B", text: "Au Maroc, la majorité des CBP sont diagnostiqués à un stade IV, représentant environ 71,0 % des cas, dans un contexte de problème de diagnostic tardif (chirurgie : 15-16 %)." },
+      { id: "C", text: "L'incidence du CBP est supérieure chez les femmes que chez les hommes au Maroc et le risque cumulé est identique selon le sexe." },
+      { id: "D", text: "Le CBP n'est pas un problème de santé publique au Maroc et le diagnostic est le plus souvent précoce." },
+      { id: "E", text: "Au Maroc, l'incidence du CBP est de 258/100 000 chez les femmes et 132/100 000 chez les hommes." }
+    ],
+    answers: ["B"],
+    explanation: "Au Maroc, la majorité des cancers du poumon durant la période 2018-2021 étaient diagnostiqués à un stade IV, représentant une proportion de 71,0 % des cas, dans un contexte de problème de diagnostic tardif (chirurgie : 15-16 %). L'incidence est plus élevée chez les hommes (258/100 000) que chez les femmes (132/100 000).",
+    trap: "Maroc : majorité des CBP diagnostiqués au stade IV (71,0 %), problème de diagnostic tardif, chirurgie seulement 15-16 %, incidence plus élevée chez les hommes (258 vs 132/100 000)."
+  },
+
+  /* ===== cbr-04 : Tabagisme comme facteur de risque (choix multiples) ===== */
+  {
+    id: "cbr-04",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant le tabagisme comme facteur de risque du CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le tabagisme n'est pas le facteur de risque n°1 du CBP et le risque attribué au tabac est négligeable." },
+      { id: "B", text: "Le risque attribué au tabac est estimé à 85 % tous types histologiques confondus." },
+      { id: "C", text: "L'âge de début du tabagisme (précocité) est un élément déterminant du risque carcinogène lié au tabagisme." },
+      { id: "D", text: "La durée de consommation tabagique (ancienneté) multiplie par 20 le risque de CBP." },
+      { id: "E", text: "La quantité de tabac consommée en paquets-années (PA) multiplie par 2 le risque de CBP." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Le tabagisme est le facteur de risque n°1 du CBP ; le risque attribué au tabac est estimé à 85 % tous types histologiques confondus. Les éléments déterminants du risque carcinogène lié au tabagisme sont l'âge de début (précocité : CBP chez les jeunes fumeurs précoces), la durée de consommation (ancienneté : multiplie par 20 le risque de CBP) et la quantité de tabac consommée en paquets-années (PA : multiplie par 2 le risque de CBP).",
+    trap: "Tabac = facteur de risque n°1 du CBP, risque attribué estimé à 85 % tous histotypes ; éléments déterminants : précocité de début, durée de consommation (×20 le risque), paquets-années (×2 le risque)."
+  },
+
+  /* ===== cbr-05 : Autres facteurs de risque (choix multiples) ===== */
+  {
+    id: "cbr-05",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant les autres facteurs de risque du CBP (professionnels, environnementaux, génétiques), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'exposition professionnelle ne joue aucun rôle dans le CBP ; seul le tabac est en cause." },
+      { id: "B", text: "L'amiante est responsable de 90 % des CBP d'origine professionnelle." },
+      { id: "C", text: "Le radon domestique et la pollution atmosphérique (diesel) sont des cancérigènes environnementaux du CBP." },
+      { id: "D", text: "Un antécédent de tuberculose pulmonaire (TBK) constitue un sur-risque de développer un CBP, indépendamment du tabagisme." },
+      { id: "E", text: "15 à 25 % des CBP sont dus à une exposition professionnelle." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "15 à 25 % des CBP sont dus à une exposition professionnelle. Les principaux carcinogènes professionnels sont l'amiante (90 % des CBP d'origine professionnelle), la silice, les HAP, certains métaux (arsenic, nickel, fer, zinc). Les radiations ionisantes (mineurs d'uranium, après irradiation du cancer du sein), la pathologie respiratoire (fibrose pulmonaire, BPCO, antécédents de TBK = sur-risque indépendamment du tabagisme), les cancérigènes environnementaux (pollution atmosphérique diesel, radon domestique) et la susceptibilité génétique sont d'autres facteurs de risque.",
+    trap: "Autres FDR : 15-25 % d'origine professionnelle ; amiante = 90 % des CBP professionnels ; silice, HAP, métaux (arsenic, nickel, fer, zinc) ; radiations ionisantes ; fibrose/BPCO/TBK (sur-risque indépendant du tabac) ; pollution atmosphérique diesel, radon domestique ; susceptibilité génétique."
+  },
+
+  /* ===== cbr-06 : Oncogenèse par étapes (choix unique) ===== */
+  {
+    id: "cbr-06",
+    courseId: "cancer-bronchique",
+    type: "single",
+    question: "Concernant l'oncogenèse du CBP par étapes, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "L'oncogenèse du CBP ne comporte qu'un seul stade : le cancer métastatique." },
+      { id: "B", text: "Le carcinome in situ est un stade cancéreux invasif qui a franchi la membrane basale." },
+      { id: "C", text: "L'oncogenèse fait intervenir 3 stades précancéreux (hyperplasie, dysplasie, carcinome in situ) puis 2 stades cancéreux (carcinome invasif, cancer métastatique)." },
+      { id: "D", text: "L'hyperplasie correspond déjà à des cellules indifférenciées ayant franchi la membrane basale." },
+      { id: "E", text: "Le cancer métastatique n'est pas un stade de l'oncogenèse du CBP." }
+    ],
+    answers: ["C"],
+    explanation: "Le concept de carcinogénèse par étapes comporte 3 stades précancéreux (hyperplasie, dysplasie, carcinome in situ) et 2 stades cancéreux (carcinome invasif = cancer primitif, cancer métastatique = métastase). Le carcinome in situ est limité à l'épithélium sans franchir la membrane basale ; le carcinome invasif rompt la membrane basale et envahit le mésenchyme.",
+    trap: "Oncogenèse par étapes : 3 stades précancéreux (hyperplasie, dysplasie, carcinome in situ) + 2 stades cancéreux (carcinome invasif, cancer métastatique)."
+  },
+
+  /* ===== cbr-07 : Classification anatomopathologique OMS 2015 (choix multiples) ===== */
+  {
+    id: "cbr-07",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant la classification anatomopathologique 2015 de l'OMS du CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La classification 2015 de l'OMS distingue 2 grands types histologiques : CBNPC et CPC." },
+      { id: "B", text: "Les CBNPC représentent environ 80 à 85 % des CBP." },
+      { id: "C", text: "Les CPC représentent environ 15 à 20 % des CBP." },
+      { id: "D", text: "La classification anatomopathologique est basée uniquement sur l'aspect macroscopique de la tumeur." },
+      { id: "E", text: "L'anapath fait appel à l'analyse morphologique, histochimique et aux immunomarquages de la tumeur." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "La classification 2015 de l'OMS distingue 2 grands types histologiques : les carcinomes non à petites cellules (CBNPC, 80-85 %) et les carcinomes à petites cellules (CPC, 15-20 %). La classification anatomopathologique est basée sur une analyse morphologique, histochimique et des immunomarquages de la tumeur.",
+    trap: "Classification OMS 2015 : CBNPC 80-85 % et CPC 15-20 % ; anapath = morphologique + histochimique + immunomarquages."
+  },
+
+  /* ===== cbr-08 : Adénocarcinome (choix unique) ===== */
+  {
+    id: "cbr-08",
+    courseId: "cancer-bronchique",
+    type: "single",
+    question: "Concernant l'adénocarcinome pulmonaire (ADK), quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "L'adénocarcinome est le sous-type le plus rare des CBNPC." },
+      { id: "B", text: "L'adénocarcinome est une tumeur de localisation proximale, de type bourgeon endo-bronchique obstructif." },
+      { id: "C", text: "L'adénocarcinome ne secrète aucun marqueur d'immunohistochimie spécifique." },
+      { id: "D", text: "L'adénocarcinome est le sous-type le plus fréquent (40-50 % des CBP), en augmentation, de localisation préférentiellement périphérique, avec marqueur TTF1." },
+      { id: "E", text: "L'adénocarcinome est toujours associé à un syndrome paranéoplasique de Cushing." }
+    ],
+    answers: ["D"],
+    explanation: "L'adénocarcinome est le sous-type le plus fréquent des CBNPC, représentant 40-50 % des CBP, avec une fréquence en augmentation. C'est une tumeur épithéliale maligne à différenciation glandulaire, préférentiellement périphérique, avec aspect macroscopique de nodule périphérique avec centre fibreux et/ou rétraction pleurale. Le principal marqueur spécifique de l'origine pulmonaire en immunohistochimie est l'antigène TTF1 (Thyroid Transcription Factor 1).",
+    trap: "ADK = le plus fréquent 40-50 %, en augmentation, périphérique, marqueur TTF1."
+  },
+
+  /* ===== cbr-09 : Carcinome épidermoïde (choix unique) ===== */
+  {
+    id: "cbr-09",
+    courseId: "cancer-bronchique",
+    type: "single",
+    question: "Concernant le carcinome épidermoïde (malpighien) pulmonaire, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Le carcinome épidermoïde est le sous-type le plus fréquent des CBNPC." },
+      { id: "B", text: "Le carcinome épidermoïde est de localisation préférentiellement périphérique." },
+      { id: "C", text: "Le carcinome épidermoïde représente moins de 1 % des CBP." },
+      { id: "D", text: "Le carcinome épidermoïde est le 2ème sous-type après l'ADK (30-35 %), de localisation proximale, avec bourgeon endo-bronchique obstructif et marquage p40 positif." },
+      { id: "E", text: "Le carcinome épidermoïde n'exprime aucun marqueur d'immunohistochimie." }
+    ],
+    answers: ["D"],
+    explanation: "Le carcinome épidermoïde (malpighien) occupe la 2ème position après l'adénocarcinome, représentant environ 30 à 35 % des CBP. C'est une tumeur épithéliale maligne à différenciation malpighienne, de localisation proximale. L'aspect macroscopique est le plus souvent un petit bourgeon endo-bronchique obstructif pouvant évoluer vers une volumineuse masse excavée. Il est positif pour un marquage par p40 en immunohistochimie.",
+    trap: "Épidermoïde = 2ème après ADK (30-35 %), localisation proximale, bourgeon endo-bronchique obstructif, p40 positif."
+  },
+
+  /* ===== cbr-10 : Grandes cellules et CPC (choix multiples) ===== */
+  {
+    id: "cbr-10",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant les carcinomes à grandes cellules et les carcinomes à petites cellules (CPC), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le carcinome à grandes cellules représente 5 à 10 % de tous les CBP." },
+      { id: "B", text: "Le carcinome à grandes cellules est un diagnostic d'élimination retenu en l'absence de mucosécrétion ou de différenciation épidermoïde ou neuroendocrine." },
+      { id: "C", text: "Le CPC est peu sensible à la chimiothérapie et à la radiothérapie." },
+      { id: "D", text: "Le CPC est une tumeur neuroendocrine avec temps de doublement très rapide (30 jours) et fort pouvoir métastatique, rendant la chirurgie inutile." },
+      { id: "E", text: "Le CPC représente environ 15 % des CBP et son incidence tend à diminuer." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Le carcinome à grandes cellules représente 5-10 % de tous les CBP, est préférentiellement périphérique, avec aspect de masse volumineuse nécrotique, évolution rapidement métastatique ; c'est un diagnostic d'élimination+++ retenu en absence de mucosécrétion ou de différenciation épidermoïde ou neuroendocrine. Le CPC représente environ 15 % des CBP (incidence en diminution), c'est une tumeur neuroendocrine avec temps de doublement très rapide (30 jours), pouvoir métastatique très important (lymphatique et sanguine) rendant inutile l'approche chirurgicale, grande sensibilité initiale à la chimiothérapie et à la radiothérapie, forte probabilité de rechute souvent chimiorésistante, et syndromes paranéoplasiques fréquents.",
+    trap: "Grandes cellules 5-10 %, diagnostic d'élimination ; CPC 15 %, neuroendocrine, doublement 30 j, métastatique, chirurgie inutile, sensible CTH/RTH initialement, rechutes chimiorésistantes, syndromes paranéoplasiques."
+  },
+
+  /* ===== cbr-11 : Diagnostic positif clinique, CDD et signes respiratoires (choix multiples) ===== */
+  {
+    id: "cbr-11",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant la démarche diagnostique clinique du CBP (circonstances de découverte, signes respiratoires), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le poumon et les bronches possèdent une innervation nociceptive développée, d'où une douleur précoce." },
+      { id: "B", text: "Tout symptôme fonctionnel respiratoire, quelle que soit sa gravité ou sa nature, doit attirer l'attention chez un sujet tabagique > 40 ans." },
+      { id: "C", text: "Toute anomalie de l'état général (AEG) de cause non évidente chez un sujet tabagique doit attirer l'attention." },
+      { id: "D", text: "La toux classiquement sèche et quinteuse, rebelle au traitement, de survenue récente (< 2 mois) ou sa modification récente chez un bronchitique chronique, est évocatrice." },
+      { id: "E", text: "Un tableau d'infection respiratoire basse (pneumonie ou bronchite) régressant mal sous antibiotiques, ou récidivant dans le même territoire, doit alerter." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "3/4 des CBP sont diagnostiqués à un stade tardif car le poumon et les bronches n'ont pas d'innervation nociceptive (pas de douleur) et les symptômes ne sont pas spécifiques. Tout symptôme fonctionnel respiratoire chez un sujet tabagique > 40 ans et toute AEG de cause non évidente chez un tabagique doivent attirer l'attention. Signes respiratoires : toux sèche quinteuse rebelle au traitement (survenue récente < 2 mois ou modification chez un bronchitique chronique), hémoptysie (motif le plus fréquent de consultation), dyspnée rarement révélatrice, tableau d'IRB régressant mal sous antibiotiques ou récidivant dans le même territoire (alerte +++).",
+    trap: "CDD : 3/4 stade tardif (pas d'innervation nociceptive, symptômes non spécifiques) ; attention chez tabagique > 40 ans ; toux sèche quinteuse rebelle, hémoptysie, IRB récalcitrante."
+  },
+
+  /* ===== cbr-12 : Signes d'extension loco-régionale et métastatique (choix multiples) ===== */
+  {
+    id: "cbr-12",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant les signes d'extension loco-régionale et métastatique du CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La dysphonie témoigne d'une paralysie récurrentielle gauche par compression ou envahissement du nerf récurrent." },
+      { id: "B", text: "Le syndrome de Claude Bernard-Horner fait appel à une mydriase, un exophtalmie et une anhidrose." },
+      { id: "C", text: "Les sites métastatiques les plus fréquents sont le cerveau, les poumons, les os, le foie et les surrénales." },
+      { id: "D", text: "Le syndrome de Pancoast et Tobias correspond à une tumeur de l'apex pulmonaire envahissant les arcs postérieurs des 2 premières côtes, le plexus brachial et le 1er ganglion sympathique cervical." },
+      { id: "E", text: "Le syndrome de la cave supérieure résulte d'une compression, envahissement ou thrombose de la veine cave supérieure." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Signes d'extension loco-régionale : dysphonie (paralysie récurrentielle gauche par compression ADR ou tumeur/envahissement du nerf récurrent), dysphagie (œsophage), hoquet (nerf phrénique, rare), syndrome de la cave supérieure (compression/envahissement/thrombose VCS), douleurs thoraciques (envahissement paroi = tumeur de l'apex ou pleurésie). Extension métastatique : sites fréquents cerveau, poumons, os, foie, surrénales ; douleurs osseuses (6-25 %), douleurs abdominales/hépatomégalie, signes neurologiques, ADP périphériques, nodules cutanés. Syndrome de Pancoast et Tobias : tumeur de l'apex envahissant arcs postérieurs des 2 premières côtes, plexus brachial, 1er ganglion sympathique cervical → névralgie cervico-brachiale, douleurs radiculaires C8-D1 jusqu'au 5ème doigt, syndrome de Claude Bernard-Horner homolatéral (myosis, ptosis, enophtalmie).",
+    trap: "Extension loco-régionale : dysphonie, dysphagie, hoquet, Sd cave supérieur, douleurs thoraciques. Métastatique : cerveau, poumons, os, foie, surrénales. Pancoast-Tobias : apex, plexus brachial, 1er ganglion sympathique cervical, Sd CBH (myosis, ptosis, enophtalmie)."
+  },
+
+  /* ===== cbr-13 : Syndromes paranéoplasiques (choix multiples) ===== */
+  {
+    id: "cbr-13",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant les syndromes paranéoplasiques du CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'hippocratisme digital (baguettes de tambour) peut être isolé ou dans le cadre d'une ostéoarthropatie hypertrophiante de Pierre-Marie." },
+      { id: "B", text: "L'hypercalcémie paranéoplasique survient uniquement en cas de métastase osseuse." },
+      { id: "C", text: "Le syndrome de Schwartz-Bartter (SIADH) est rencontré principalement dans le CPC." },
+      { id: "D", text: "Le syndrome de Cushing (sécrétion de peptide ACTH-like) est rencontré dans les CPC." },
+      { id: "E", text: "Les syndromes paranéoplasiques neurologiques (pseudomyasthénie de Lambert Eaton) sont presque tous observés dans les CPC." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Syndromes paranéoplasiques : hippocratisme digital (isolé ou ostéoarthropatie hypertrophiante de Pierre-Marie avec arthralgies inflammatoires des grosses articulations, périostite engainante, liseré radio-opaque de la corticale des os longs), hypercalcémie paranéoplasique sans métastase osseuse, syndrome de Schwartz-Bartter (SIADH par les cellules tumorales, principalement CPC), syndrome de Cushing (peptide ACTH-like, CPC), syndromes paranéoplasiques hématologiques (hyperleucocytose à PNN ou PNE, hyperplaquettose cancers à grandes cellules, maladies thrombo-emboliques récidivantes), syndromes neurologiques rares presque tous dans CPC (pseudomyasthénie de Lambert Eaton = atteinte présynaptique auto-immune avec fatigabilité musculaire proximale, neuropathies périphériques, encéphalopathies paranéoplasiques).",
+    trap: "Paranéoplasiques : hippocratisme digital/OAH Pierre-Marie, hypercalcémie sans métastase osseuse, SIADH (CPC), Cushing (CPC), hématologiques, neurologiques (Lambert Eaton CPC)."
+  },
+
+  /* ===== cbr-14 : Radiographie thoracique (choix unique) ===== */
+  {
+    id: "cbr-14",
+    courseId: "cancer-bronchique",
+    type: "single",
+    question: "Concernant la radiographie thoracique face/profil dans le diagnostic du CBP, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "La radio thoracique est l'examen d'imagerie le plus performant pour le stadification ganglionnaire médiastinale." },
+      { id: "B", text: "Une radio thoracique normale élimine le diagnostic de CBP." },
+      { id: "C", text: "La radio thoracique n'est jamais utilisée en première intention chez le fumeur > 40 ans." },
+      { id: "D", text: "La radio thoracique F/P est l'examen d'imagerie initial devant tout signe d'appel chez un fumeur > 40 ans, mais une radio normale n'élimine pas le diagnostic de CBP." },
+      { id: "E", text: "La radio thoracique permet de distinguer avec certitude une tumeur d'une atélectasie." }
+    ],
+    answers: ["D"],
+    explanation: "La radiographie thoracique face/profil est l'examen d'imagerie initial devant tout signe d'appel chez un fumeur > 40 ans. Elle peut montrer des images directes (opacité centrale hilaire/hilomédiastinale à limites irrégulières et contours spiculés « pattes de crabe », opacité intra-parenchymateuse arrondie/nodulaire parfois excavée, opacité d'apex) et des images indirectes (élargissement médiastinal, atélectasies, pleurésie, lyse costale, surélévation de la coupole diaphragmatique, syndrome interstitiel). Une radio thoracique normale n'élimine pas le diagnostic de CBP.",
+    trap: "Radio thorax = examen initial chez fumeur > 40 ans, images directes (spiculées « pattes de crabe ») et indirectes, normale n'élimine pas CBP."
+  },
+
+  /* ===== cbr-15 : TDM thoracique (choix multiples) ===== */
+  {
+    id: "cbr-15",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant la TDM thoracique dans le CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La TDM thoracique ne recherche jamais de métastase." },
+      { id: "B", text: "La TDM thoracique permet de préciser le statut T (topographie, rapports avec les structures avoisinantes, paroi thoracique, plèvre, médiastin)." },
+      { id: "C", text: "La TDM thoracique permet de montrer l'extension ganglionnaire (présence et taille des ADP)." },
+      { id: "D", text: "La sensibilité de la TDM pour le statut ganglionnaire est de 65 à 70 %, avec faux négatifs (micrométastases) et faux positifs (granulome, ADP inflammatoires)." },
+      { id: "E", text: "La TDM thoracique est un outil de base pour le diagnostic et la stadification TNM." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "La TDM thoracique (coupes abdominales hautes + injectée) est un outil de base pour le diagnostic et la stadification TNM. Elle permet de préciser le statut T (topographie hilaire ou périphérique, rapports avec les structures avoisinantes, paroi thoracique, plèvre, médiastin), de montrer l'extension ganglionnaire (présence et taille des ADP) et de rechercher une métastase (pulmonaire, hépatique, osseuse). Pour le statut N : hypertrophie ganglionnaire > 10 mm, ADP médiastinale pour preuve anatomopathologique, guide la médiastinoscopie ou l'EBUS ; sensibilité 65 à 70 %, faux négatifs (micrométastases, calcifications) et faux positifs (granulome, ADP inflammatoires).",
+    trap: "TDM = base diagnostic + stadification TNM, statut T et N, sensibilité 65-70 % pour les ganglions (faux + et -)."
+  },
+
+  /* ===== cbr-16 : PET scan 18-FDG (choix multiples) ===== */
+  {
+    id: "cbr-16",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant le PET scan au 18-FDG dans le CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le PET scan repère les zones d'hyper-métabolisme par fixation du glucose marqué au fluor 18 (18-FDG) dans les cellules haut métaboliques." },
+      { id: "B", text: "Le PET scan n'apporte aucune information sur les métastases abdominales et osseuses." },
+      { id: "C", text: "Le PET scan distingue la masse tumorale de l'atélectasie." },
+      { id: "D", text: "Le PET scan est très performant pour le staging ganglionnaire médiastinal avant un traitement curatif." },
+      { id: "E", text: "Le PET scan permet de visualiser une tumeur primitive dès une taille de 1 cm." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Le PET scan au 18-FDG est une technique d'imagerie fonctionnelle repérant les zones d'hyper-métabolisme (le glucose marqué au fluor 18 se fixe préférentiellement dans les cellules et tissus haut métaboliques). Son intérêt est surtout dans le staging et le bilan d'extension. Il permet l'évaluation du T (tumeur primitive dès 1 cm, distinguer masse de atélectasie, diagnostic de malignité d'un nodule pulmonaire), du N (très performant pour le staging ganglionnaire médiastinal +++ avant traitement curatif) et du M (détection de nodules pulmonaires et de métastases abdominales et osseuses).",
+    trap: "PET 18-FDG = imagerie fonctionnelle hyper-métabolisme, staging/bilan d'extension, T dès 1 cm, N médiastinal +++, M (abdominale/osseuse)."
+  },
+
+  /* ===== cbr-17 : IRM thoracique (choix multiples) ===== */
+  {
+    id: "cbr-17",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant l'IRM thoracique dans le CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'IRM thoracique n'a pas de place de routine dans le cancer du poumon, sauf cas particuliers." },
+      { id: "B", text: "L'IRM thoracique est utile pour une tumeur de l'apex (Pancoast) afin de préciser les rapports avec les vaisseaux sous-claviers, le plexus brachial et les foramens intervertébraux." },
+      { id: "C", text: "L'IRM thoracique est indiquée en cas de tumeur à extension vertébrale." },
+      { id: "D", text: "L'IRM thoracique complète la TDM pour l'extension aux cavités cardiaques ou au péricarde et pour explorer une zone frontière (région apicale ou juxta diaphragmatique)." },
+      { id: "E", text: "L'IRM thoracique est l'examen de première intention pour le stadification T de tous les CBP." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "L'IRM thoracique n'a pas de place dans le cancer du poumon, sauf dans des cas particuliers : tumeur de l'apex (Pancoast) pour préciser les rapports de la tumeur avec les vaisseaux sous-claviers, le plexus brachial et les foramens intervertébraux (lorsque le scanner est insuffisant, pour évaluer la résécabilité), et tumeur à extension vertébrale. Elle complète la TDM pour l'extension aux cavités cardiaques ou au péricarde et pour explorer une zone frontière telle que la région apicale ou juxta diaphragmatique.",
+    trap: "IRM thoracique = cas particuliers uniquement (Pancoast, extension vertébrale, cavités cardiaques/péricarde, zone frontière), pas d'examen de référence de routine."
+  },
+
+  /* ===== cbr-18 : Bronchoscopie et écho-endoscopie EBUS/EUS (choix multiples) ===== */
+  {
+    id: "cbr-18",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant la bronchoscopie et l'écho-endoscopie (EBUS/EUS) dans le diagnostic du CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La bronchoscopie permet de visualiser l'arbre bronchique jusqu'au niveau sous-segmentaire et de réaliser des prélèvements histo-cytologiques." },
+      { id: "B", text: "Pour une tumeur proximale, la bronchoscopie réalise des biopsies bronchiques (histologie)." },
+      { id: "C", text: "L'écho-endoscopie est un examen simple, peu coûteux, réalisable sans anesthésie." },
+      { id: "D", text: "L'EBUS permet d'accéder aux stations ganglionnaires médiastinales 2, 4, 7, 10, 11, 12 ; l'EUS aux stations 5, 8, 9." },
+      { id: "E", text: "Pour une tumeur périphérique, l'aspect endoscopique peut être normal ; on réalise un lavage et un brossage (cytologie)." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "La bronchoscopie permet de visualiser l'arbre bronchique jusqu'au niveau sous-segmentaire et de réaliser des prélèvements histo-cytologiques : tumeurs proximales → biopsies bronchiques (histologie) ; tumeurs périphériques (aspect endoscopique parfois normal) → lavage + brossage (cytologie) ; ADP suspects → biopsies trans-bronchiques ou ponctions trans-bronchiques à l'aiguille. L'écho-endoscopie (EBUS trans-bronchique et EUS trans-œsophagienne) est un examen fragile et onéreux, réalisé en centre de référence sous AG ou sédation, permettant une ponction à l'aiguille sous guidage échographique : EBUS accède aux stations ganglionnaires médiastinales 2, 4, 7, 10, 11, 12 ; EUS aux stations 5, 8, 9.",
+    trap: "Bronchoscopie = sous-segmentaire, biopsies proximales (histologie), lavage+brossage périphérique (cytologie) ; EBUS stations 2,4,7,10,11,12 et EUS 5,8,9 ; écho-endoscopie = fragile, onéreux, centre de référence, AG/sédation."
+  },
+
+  /* ===== cbr-19 : Ponction-biopsie trans-pariétale et biopsies périphériques (choix multiples) ===== */
+  {
+    id: "cbr-19",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant la ponction-biopsie trans-pariétale et les biopsies d'éléments périphériques dans le CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La ponction-biopsie trans-pariétale à l'aiguille est réalisée sous anesthésie locale sous guidage TDM ou échographique à l'aide d'une aiguille (trocart)." },
+      { id: "B", text: "Elle permet d'obtenir des carottes blanchâtres et présente un intérêt pour les masses et nodules périphériques." },
+      { id: "C", text: "Ses complications (environ 10 %) incluent le pneumothorax et l'hémorragie alvéolaire." },
+      { id: "D", text: "La ponction-biopsie trans-pariétale est réservée exclusivement aux lésions centrales hilares." },
+      { id: "E", text: "La biopsie d'un élément périphérique accessible peut concerner les ADP périphériques, la pleurésie, le nodule cutané métastatique, la lésion ostéolytique et le nodule hépatique métastatique." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "La ponction-biopsie trans-pariétale à l'aiguille est réalisée sous anesthésie locale sous guidage TDM ou échographique à l'aide d'une aiguille (trocart) ; elle permet d'obtenir des carottes blanchâtres et présente un intérêt pour les masses et nodules périphériques. Complications (environ 10 %) : pneumothorax, hémorragie alvéolaire. La biopsie d'un élément périphérique accessible peut concerner les ADP périphériques, la pleurésie (ponction-biopsie à l'aveugle ou sous thoracoscopie), le nodule cutané métastatique (biopsie cutanée), la lésion ostéolytique (biopsie osseuse) et le nodule hépatique métastatique (biopsie hépatique).",
+    trap: "PBP trans-pariétale = AG locale, guidage TDM/écho, carottes blanchâtres, masses/nodules périphériques, complications 10 % (pneumothorax, hémorragie alvéolaire) ; biopsies périphériques : ADP, pleurésie, nodule cutané, lésion ostéolytique, nodule hépatique."
+  },
+
+  /* ===== cbr-20 : Méthodes chirurgicales de diagnostic (choix multiples, 3 réponses) ===== */
+  {
+    id: "cbr-20",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant les méthodes chirurgicales de diagnostic du CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La médiastinoscopie est l'examen de référence pour explorer le médiastin et accéder aux adénopathies latéro-trachéales et sous-carinaires (aires ganglionnaires 5 et 6), en vue d'un staging médiastinal pré-thérapeutique." },
+      { id: "B", text: "La médiastinoscopie se réalise sous anesthésie locale par une simple ponction cutanée." },
+      { id: "C", text: "La thoracoscopie (VATS) permet une biopsie pleurale, d'un nodule pulmonaire périphérique ou d'une petite tumeur périphérique." },
+      { id: "D", text: "La vidéo-thoracotomie peut être proposée en l'absence de diagnostic si la probabilité de cancer est forte et si le patient est opérable." },
+      { id: "E", text: "La chirurgie exploratrice n'a qu'un but thérapeutique, jamais diagnostique." }
+    ],
+    answers: ["A", "C", "D"],
+    explanation: "La médiastinoscopie est un examen invasif sous anesthésie générale avec incision à la base du cou et introduction d'un endoscope ; c'est l'examen de référence pour explorer le médiastin et accéder aux adénopathies latéro-trachéales et sous-carinaires (aires ganglionnaires 5 et 6), en vue d'un staging médiastinal pré-thérapeutique. La chirurgie exploratrice a un but diagnostique et thérapeutique ; la thoracoscopie (VATS) permet une biopsie pleurale, d'un nodule pulmonaire périphérique ou d'une petite tumeur périphérique ; la vidéo-thoracotomie peut être proposée en l'absence de diagnostic si la probabilité de cancer est forte et si le patient est opérable.",
+    trap: "Méthodes chirurgicales : médiastinoscopie = référence médiastin (aires 5 et 6), staging pré-thérapeutique ; chirurgie exploratoire = diagnostique + thérapeutique ; VATS = biopsie pleurale/nodule périphérique ; vidéo-thoracotomie = absence de diagnostic + cancer probable + opérable."
+  },
+
+  /* ===== cbr-21 : Altérations moléculaires (choix multiples, 3 réponses) ===== */
+  {
+    id: "cbr-21",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant la recherche d'altérations moléculaires dans le CBNPC, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Une fois le diagnostic histologique obtenu, une recherche complémentaire d'altérations moléculaires doit être systématique dans les CBNPC métastatiques (stade IV)." },
+      { id: "B", text: "Les 4 altérations moléculaires à rechercher en première ligne sont les mutations EGFR et KRAS et les réarrangements ALK et ROS1." },
+      { id: "C", text: "En l'absence d'altération moléculaire, la recherche de l'expression de PD-L1 en immunohistochimie s'impose pour déterminer les patients pouvant bénéficier de l'immunothérapie." },
+      { id: "D", text: "Les altérations moléculaires ne sont recherchées que dans les carcinomes à petites cellules." },
+      { id: "E", text: "La recherche d'altérations moléculaires n'a aucun impact sur le choix du traitement." }
+    ],
+    answers: ["A", "B", "C"],
+    explanation: "Une fois le diagnostic histologique obtenu, une recherche complémentaire d'altérations moléculaires doit être systématique dans les CBNPC métastatiques (stade IV). Les 4 altérations moléculaires à rechercher en première ligne sont les mutations EGFR et KRAS et les réarrangements ALK et ROS1. En l'absence d'altérations moléculaires, la recherche de l'expression de PD-L1 en immunohistochimie s'impose afin de déterminer les patients pouvant bénéficier de l'immunothérapie.",
+    trap: "Moléculaire CBNPC métastatique (stade IV) : EGFR, KRAS, ALK, ROS1 ; si absent → PD-L1 IHC pour immunothérapie."
+  },
+
+  /* ===== cbr-22 : Diagnostic différentiel (choix multiples) ===== */
+  {
+    id: "cbr-22",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant le diagnostic différentiel du CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Devant une opacité médiastino-hilaire, on discutera principalement d'une tumeur médiastinale et d'un lymphome." },
+      { id: "B", text: "Devant une opacité périphérique, le cancer secondaire (métastatique), surtout s'il s'agit d'un adénocarcinome, est à évoquer, avec l'immunohistochimie (marqueur TTF1 pour l'ADK) pour chercher le cancer primitif." },
+      { id: "C", text: "Les signes cliniques du CBP sont si spécifiques qu'il n'est jamais nécessaire d'évoquer un diagnostic différentiel." },
+      { id: "D", text: "La tuberculose pulmonaire excavée et le kyste hydatique compliqué font partie du diagnostic différentiel des opacités excavées." },
+      { id: "E", text: "Devant une opacité excavée, l'abcès du poumon est un diagnostic différentiel difficile ; une fibroscopie bronchique et une TDM thoracique doivent être réalisées systématiquement chez un tabagique qui fait un abcès du poumon, même en cas de nettoyage radiologique complet." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Les signes cliniques du CBP étant non spécifiques, il faut évoquer le diagnostic devant toute symptomatologie respiratoire ou extra-respiratoire traînante ne s'améliorant pas sous traitement chez un tabagique+++. Le diagnostic différentiel est essentiellement radiologique. Devant une opacité médiastino-hilaire : tumeur médiastinale, lymphome++++. Devant une opacité périphérique : cancer secondaire (métastatique) surtout adénocarcinome (IHC pour chercher le cancer primitif, ex: marqueur TTF1 pour l'ADK), tuberculome, kyste hydatique non compliqué, tumeur bénigne. Devant une opacité excavée : abcès du poumon (DD difficile, fibroscopie bronchique + TDM systématiques chez tabagique même nettoyage radiologique complet), tuberculose pulmonaire (contexte évocateur : contage tuberculeux, fièvre vespérale, AEG, siège apical, BK positives), kyste hydatique compliqué (contage hydatique, vomique, niveau hydro-aérique horizontal avec membrane flottante, limites internes lisses, paroi non épaisse).",
+    trap: "DD : médiastino-hilaire (tumeur médiastinale, lymphome) ; périphérique (cancer secondaire ADK, tuberculome, kyste hydatique, tumeur bénigne) ; excavée (abcès du poumon, tuberculose, kyste hydatique compliqué) ; signes non spécifiques → évoquer CBP chez tabagique."
+  },
+
+  /* ===== cbr-23 : Bilan d'extension et statut T (choix multiples) ===== */
+  {
+    id: "cbr-23",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant le bilan d'extension et la classification TNM (statut T) du CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le bilan d'extension détermine la résécabilité de la tumeur (locorégionale et à distance/métastatique)." },
+      { id: "B", text: "Le statut T ne prend en compte que le diamètre de la tumeur, sans considérer l'extension par contiguïté." },
+      { id: "C", text: "T1 correspond à une tumeur de diamètre ≤ 3 cm." },
+      { id: "D", text: "T4 correspond à une tumeur > 7 cm ou à une extension à la paroi thoracique, au diaphragme, au nerf phrénique, au médiastin, au cœur, aux gros vaisseaux, à la trachée, à la carène, à l'œsophage, aux vertèbres ou au nerf récurrent, ou à une tumeur dans un lobe différent homolatéral." },
+      { id: "E", text: "Le statut T de la tumeur primitive est précisé par la TDM thoracique (topographie, rapports avec les structures avoisinantes, paroi thoracique, plèvre, médiastin)." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Le bilan d'extension détermine la résécabilité de la tumeur (extension locorégionale et métastatique à distance) et aboutit à la classification du CBP en stade (stadification). Le bilan fonctionnel détermine quant à lui l'opérabilité du patient. Le statut T de la tumeur primitive est précisé par la TDM thoracique. Selon la classification TNM 2017 (8ème édition IASLC) : T1 = diamètre ≤ 3 cm ; T2 = > 3 et ≤ 5 cm, ou atteinte de la bronche souche sans atteinte de la carène, ou invasion de la plèvre viscérale, ou atélectasie lobaire/pulmonaire, ou extension pariétale/péricardique/nerf phrénique, ou même lobe ; T3 = > 5 et ≤ 7 cm, ou extension à la paroi thoracique, au diaphragme, au nerf phrénique, au médiastin, au cœur, aux gros vaisseaux, à la trachée, à la carène, à l'œsophage, aux vertèbres, au nerf récurrent, ou tumeur dans un lobe différent homolatéral (nodules satellitaires) ; T4 = > 7 cm ou invasion d'organes médiastinaux (cœur, gros vaisseaux, trachée, carène, œsophage, vertèbres, nerf récurrent, diaphragme).",
+    trap: "Bilan d'extension = résécabilité (TNM) ; bilan fonctionnel = opérabilité ; T1 ≤3 cm, T4 >7 cm ou extension médiastinale/organes."
+  },
+
+  /* ===== cbr-24 : Statut N et M (choix multiples) ===== */
+  {
+    id: "cbr-24",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant le statut ganglionnaire (N) et métastatique (M) du CBP (TNM 2017), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "N1 correspond à des adénopathies péribronchiques et/ou hilaires homolatérales." },
+      { id: "B", text: "N2 correspond à des adénopathies médiastinales homolatérales et/ou sous-carinaires." },
+      { id: "C", text: "M1c correspond à une métastase extrathoracique unique (foie ou surrénale)." },
+      { id: "D", text: "M1a correspond à une métastase dans un lobe controlatéral, des nodules pleuraux ou péricardiques malins." },
+      { id: "E", text: "N3 correspond à des adénopathies médiastinales controlatérales et/ou sus-claviculaires." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Selon la classification TNM 2017 (8ème édition IASLC) : N0 = pas d'adénopathie envahie histologiquement ; N1 = adénopathies péribronchiques et/ou hilaires homolatérales ; N2 = adénopathies médiastinales homolatérales et/ou sous-carinaires ; N3 = adénopathies médiastinales controlatérales et/ou sus-claviculaire. M0 = pas de métastases ; M1 = métastases, avec M1a = métastase dans un lobe controlatéral, nodules pleuraux ou péricardiques malins ; M1b = métastase extrathoracique unique (foie ou surrénale) ; M1c = métastases extrathoraciques multiples.",
+    trap: "N1 péribronchique/hilaire homolatérale, N2 médiastinale homolatérale/sous-carinaire, N3 controlatérale/sus-claviculaire ; M1a lobe controlatéral/nodules plèvre-péricarde, M1b extrathoracique unique, M1c extrathoracique multiple."
+  },
+
+  /* ===== cbr-25 : Groupement en stades TNM (choix multiples) ===== */
+  {
+    id: "cbr-25",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant le groupement en stades TNM du CBP (classification 2017, 8ème édition IASLC), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le stade I regroupe T1aN0M0 et T1bN0M0." },
+      { id: "B", text: "Le stade III regroupe T1N2M0, T2N2M0, T3N1M0 et T4N0-1M0." },
+      { id: "C", text: "Le stade IV inclut tout M1a, M1b et M1c (toutes les métastases)." },
+      { id: "D", text: "Le stade III regroupe T4N3M0 uniquement." },
+      { id: "E", text: "Le stade II regroupe T1cN0M0 et T2aN0M0." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Selon le groupement TNM 2017 (8ème édition IASLC) : stade I = T1aN0M0, T1bN0M0 ; stade II = T1cN0M0, T2aN0M0 ; stade III = T1N2M0, T2N2M0, T3N1M0 et T4N0-1M0 ; stade IV = T1-2N3M0, T3-4N2M0, T4N3M0, tout M1a-b et tout M1c.",
+    trap: "Stades TNM : I (T1a/T1b N0 M0), II (T1c/T2a N0 M0), III (T1/T2 N2, T3 N1, T4 N0-1 M0), IV (tout M1a/b/c + T1-2 N3 + T3-4 N2 + T4 N3)."
+  },
+
+  /* ===== cbr-26 : Bilan pré-thérapeutique et opérabilité (choix multiples) ===== */
+  {
+    id: "cbr-26",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant le bilan pré-thérapeutique et l'évaluation de l'opérabilité du patient, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La PEC thérapeutique du CBP dépend de l'histologie et du statut moléculaire de la tumeur, du stade du CBP et de l'état fonctionnel du patient." },
+      { id: "B", text: "Le bilan d'opérabilité est réalisé chez les patients opérables sur le plan carcinologique." },
+      { id: "C", text: "Le score de performance de l'OMS (PS) > 2 contre-indique la chirurgie." },
+      { id: "D", text: "Un PS OMS de 4 (grabataire sévèrement impotent) est un critère d'opérabilité favorable." },
+      { id: "E", text: "Le bilan fonctionnel respiratoire inclut systématiquement la spirométrie (VEMS), la DLCO, la scintigraphie pulmonaire ventilation/perfusion, la gazométrie, la TM6m et l'épreuve d'effort (VO2max)." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Une fois le diagnostic histologique obtenu, la PEC thérapeutique dépend de l'histologie et du statut moléculaire de la tumeur, du stade du CBP et de l'état fonctionnel du patient. Cela impose un bilan précis et codifié comprenant un bilan d'extension (résécabilité de la tumeur) et un bilan fonctionnel (opérabilité du patient). Le bilan d'opérabilité est réalisé chez les patients opérables sur le plan carcinologique et prend en compte l'âge, l'état général (indice de performance OMS ou indice de Karnovsky), la fonction respiratoire, la biologie sanguine et l'état nutritionnel. Score de performance OMS : 0 asymptomatique activité normale, 1 symptomatique, 2 symptomatique, 3 symptomatique considérable, 4 grabataire sévèrement impotent ; PS OMS > 2 : pas de chirurgie. Bilan fonctionnel respiratoire : spirométrie (VEMS) systématique+++, DLCO, scintigraphie pulmonaire ventilation/perfusion (évaluation VEMS prédit post-opératoire), gazométrie, TM6m, épreuve d'effort (VO2max).",
+    trap: "PEC = histologie + statut moléculaire + stade + état fonctionnel ; bilan d'extension (résécabilité) + bilan fonctionnel (opérabilité) ; PS OMS >2 = pas de chirurgie ; spirométrie VEMS systématique."
+  },
+
+  /* ===== cbr-27 : Traitement chirurgical du CBNPC (choix multiples) ===== */
+  {
+    id: "cbr-27",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant le traitement chirurgical du CBNPC, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La chirurgie est le traitement curatif de référence dans le CBNPC." },
+      { id: "B", text: "La voie d'abord est la thoracotomie postéro-latérale ou la vidéothoracoscopie." },
+      { id: "C", text: "La pneumonectomie et la lobectomie constituent le minimum de résection carcinologique." },
+      { id: "D", text: "La segmentectomie et la résection atypique (wedge resection) sont des interventions carcinologiquement satisfaisantes sans risque de récidive locale." },
+      { id: "E", text: "Le curage ganglionnaire large (hilaire et médiastinale) est systématique." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "La chirurgie est le traitement curatif de référence dans le CBNPC+++. La voie d'abord est la thoracotomie postéro-latérale ou la vidéothoracoscopie. La pneumonectomie et la lobectomie (au minimum) constituent la résection carcinologique. La segmentectomie et la résection atypique « wedge resection » sont des interventions carcinologiquement insatisfaisantes avec risque de récidive locale. Le curage ganglionnaire large (hilaire et médiastinale) est systématique.",
+    trap: "Chirurgie CBNPC = traitement curatif de référence ; thoracotomie postéro-latérale ou vidéothoracoscopie ; pneumonectomie/lobectomie minimum ; segmentectomie/wedge = insatisfaisant (risque récidive) ; curage ganglionnaire hilaire+médiastinal systématique."
+  },
+
+  /* ===== cbr-28 : Radiothérapie et chimiothérapie (choix multiples) ===== */
+  {
+    id: "cbr-28",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant la radiothérapie et la chimiothérapie dans le CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La radiothérapie peut être curative (cible volume tumoral, paroi thoracique et chaînes médiastinales) ou palliative." },
+      { id: "B", text: "La radiothérapie thoracique externe peut être conformationnelle en 3D, concomitante ou séquentielle." },
+      { id: "C", text: "La chimiothérapie est le traitement de référence du CPC et est également proposée dans certains CBNPC (situations néoadjuvante, adjuvante, métastatique)." },
+      { id: "D", text: "La radiothérapie cérébrale prophylactique (RCP) n'est jamais utilisée dans le CBP." },
+      { id: "E", text: "La chimiothérapie associe généralement 2 à 4 drogues actives, par exemple une bithérapie sel de platine + molécule de 3ème génération (6 à 8 cures)." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "La radiothérapie peut être curative (cible le volume tumoral, la paroi thoracique et les chaînes médiastinales) ou palliative ; la radiothérapie thoracique externe peut être conformationnelle en 3D, concomitante ou séquentielle ; la radiothérapie cérébrale prophylactique (RCP) existe. La chimiothérapie est le traitement de référence du CPC et est également proposée dans certains CBNPC, en 3 situations : avant une chirurgie (CTH néoadjuvante), après une chirurgie complète (CTH adjuvante), ou pour traiter des métastases (CTH métastatique) ; elle peut être exclusive ou associée à une RTH. On associe généralement 2 à 4 drogues actives, typiquement une bithérapie associant un sel de platine (cisplatine, carboplatine) et une molécule de 3ème génération (vinorelbine, etoposide, paclitaxel, docetaxel, gemcitabine, pemetrexed) sur 6 à 8 cures.",
+    trap: "RTH curative/palliative (3D, concomitante/séquentielle, RCP) ; CTH = référence CPC + certains CBNPC (néo/adjuvante, métastatique) ; bithérapie platine + molécule 3ème génération 6-8 cures."
+  },
+
+  /* ===== cbr-29 : Thérapie ciblée, immunothérapie et traitement symptomatique (choix multiples) ===== */
+  {
+    id: "cbr-29",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant la thérapie ciblée, l'immunothérapie et le traitement symptomatique du CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La thérapie ciblée et l'immunothérapie ont révolutionné le traitement des CBP, notamment le CBNPC métastatique." },
+      { id: "B", text: "En cas de mutation EGFR confirmée dans un CBNPC métastatique, le traitement vise les inhibiteurs de la tyrosine kinase de l'EGFR (gefitinib, erlotinib, afatinib)." },
+      { id: "C", text: "Le bévacizumab (Avastin) est un anticorps monoclonal anti-angiogénique ciblant le récepteur de VEGF." },
+      { id: "D", text: "Le traitement symptomatique inclut l'apport nutritionnel, les antalgiques, les hémostatiques (hémoptysie), l'oxygénothérapie, la symphyse pleurale, la radiothérapie antalgique, les biphosphonates et le traitement endobronchique de désobstruction (prothèses, thermocoagulation, cryothérapie, laser)." },
+      { id: "E", text: "Les soins palliatifs de fin de vie et le soutien psychique n'ont pas leur place dans la prise en charge du CBP." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "La thérapie ciblée et l'immunothérapie ont révolutionné le traitement des CBP, notamment le CBNPC métastatique+++. Thérapie ciblée : en cas de mutation EGFR confirmée, inhibiteurs de la tyrosine kinase (ITK) de l'EGFR (gefitinib/Iressa, erlotinib/Tarceva, afatinib). Immunothérapie : anti-angiogénique = anticorps monoclonal du récepteur de VEGF = bévacizumab (Avastin). Traitement symptomatique : apport nutritionnel, antalgiques (douleur) et hémostatiques (hémoptysie), oxygénothérapie, symphyse pleurale (pleurésie métastatique récidivante), radiothérapie antalgique, biphosphonates, traitement endobronchique de désobstruction bronchique (prothèses, thermocoagulation ou cryothérapie, résection au laser), soins palliatifs de fin de vie, soutien psychique.",
+    trap: "Thérapie ciblée/immunothérapie = révolution CBNPC métastatique ; EGFR → ITK EGFR (gefitinib, erlotinib, afatinib) ; bévacizumab = anti-VEGF ; symptomatique (nutrition, antalgiques, hémostatiques, O2, symphyse pleurale, RTH antalgique, biphosphonates, désobstruction endobronchique, soins palliatifs, soutien psychique)."
+  },
+
+  /* ===== cbr-30 : Pronostic, prévention et conclusion (choix multiples) ===== */
+  {
+    id: "cbr-30",
+    courseId: "cancer-bronchique",
+    type: "multiple",
+    question: "Concernant le pronostic, la prévention et la conclusion du cours sur le CBP, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le tabagisme est le principal facteur de risque du CBP (90 %) et le CBP est la 1ère cause de mortalité par cancer chez l'homme." },
+      { id: "B", text: "Le dépistage par TDM faible dose chez les fumeurs ou ex-fumeurs permet de détecter un cancer du poumon à un stade précoce, avant l'apparition des symptômes, et pourrait aider à réduire le risque de mourir du cancer du poumon." },
+      { id: "C", text: "La prévention du CBP repose uniquement sur la chirurgie ; l'arrêt du tabac n'a aucun impact." },
+      { id: "D", text: "Le pronostic du CBP est sombre avec une survie à 5 ans faible (environ 12 %), une médiane de survie de 18 mois (localisé) et 9 mois (étendu), et une survie à 5 ans de 10 à 15 % (localisé) et inférieure (étendu)." },
+      { id: "E", text: "Les perspectives thérapeutiques incluent la chirurgie robotique (segmentectomie+++) et d'autres voies de thérapies ciblées et d'immunothérapie." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Le CBP est la 1ère cause de mortalité par cancer chez l'homme ; le tabac est le principal facteur de risque (90 %). La prévention repose sur l'arrêt de l'intoxication tabagique+++, le programme de lutte anti-tabac, le sevrage tabagique, l'arrêt de l'exposition aux autres facteurs de risque (professionnels+++), une alimentation riche en fruits et légumes, l'activité physique régulière et le dépistage par TDM faible dose chez les fumeurs ou ex-fumeurs (détection précoce, réduction de la mortalité). Le pronostic est sombre (survie à 5 ans environ 12 %) avec une médiane de survie de 18 mois (localisé) et 9 mois (étendu), une survie à 5 ans de 10 à 15 % (localisé) et inférieure (étendu). Chirurgie : traitement de référence des CBNPC ; CTH : traitement de référence des CPC ; perspectives : chirurgie robotique (segmentectomie+++), autres thérapies ciblées et immunothérapie.",
+    trap: "Pronostic sombre (survie 5 ans ~12 %, médiane 18 mois localisé / 9 mois étendu) ; prévention = arrêt tabac+++, lutte anti-tabac, sevrage, autres FDR, fruits/légumes, activité physique, dépistage TDM faible dose ; perspectives = chirurgie robotique, thérapies ciblées, immunothérapie."
+  },
+
+  /* ===== bpco-01 : Définition de la BPCO (choix unique) ===== */
+  {
+    id: "bpco-01",
+    courseId: "bpco",
+    type: "single",
+    question: "Concernant la définition de la broncho-pneumopathie chronique obstructive (BPCO) selon GOLD 2023, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Maladie respiratoire hétérogène définie par des symptômes respiratoires chroniques (dyspnée, toux, expectorations et/ou exacerbations) dus à des anomalies des voies respiratoires (bronchite, bronchiolite) et/ou des alvéoles (emphysème) avec une obstruction permanente et progressive des voies aériennes et/ou alvéolaires ; le diagnostic est spirométrique : trouble ventilatoire obstructif (VEMS/CVF < 0,7) non réversible." },
+      { id: "B", text: "Maladie aiguë des voies aériennes supérieure, réversible, dont le diagnostic repose sur la radiographie thoracique." },
+      { id: "C", text: "Maladie restrictive définie par un VEMS/CVF > 0,8, liée exclusivement à l'exposition professionnelle." },
+      { id: "D", text: "Syndrome d'obstruction nasale chronique sans retentissement sur les alvéoles, diagnostiqué par l'endoscopie nasale." },
+      { id: "E", text: "Maladie infectieuse des bronches, toujours réversible sous antibiotiques, dont le diagnostic est clinique uniquement." }
+    ],
+    answers: ["A"],
+    explanation: "La BPCO est une maladie respiratoire hétérogène définie par des symptômes respiratoires chroniques (dyspnée, toux, expectorations et/ou exacerbations) dus à des anomalies des voies respiratoires (bronchite, bronchiolite) et/ou des alvéoles (emphysème) avec une obstruction permanente et progressive des voies aériennes et/ou alvéolaires (GOLD 2023). Le diagnostic est spirométrique : trouble ventilatoire obstructif (VEMS/CVF < 0,7) non réversible.",
+    trap: "BPCO = maladie hétérogène, symptômes chroniques, obstruction permanente et progressive, diagnostic spirométrique (VEMS/CVF < 0,7 non réversible)."
+  },
+
+  /* ===== bpco-02 : Épidémiologie monde et Maroc (choix multiples) ===== */
+  {
+    id: "bpco-02",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant l'épidémiologie de la BPCO (monde et Maroc), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La BPCO est une maladie rare qui ne représente pas un problème majeur de santé publique." },
+      { id: "B", text: "Dans le monde, la BPCO touche environ 7,5 % de la population et devrait être la 3ème cause de mortalité d'ici 2030." },
+      { id: "C", text: "La mortalité liée à la BPCO est inférieure à celle des accidents de la route." },
+      { id: "D", text: "Au Maroc, la fréquence de la BPCO est estimée à 2,2 % (4,4 % des hommes et 0,3 % des femmes), mais largement sous-diagnostiquée." },
+      { id: "E", text: "Au Maroc, la BPCO représente 3,9 % des visites aux urgences et 13 % des hospitalisations." }
+    ],
+    answers: ["B", "D", "E"],
+    explanation: "Dans le monde (OMS 2015), la BPCO est un problème majeur de santé publique, fréquente (7,5 % de la population), sous-estimée et sous-diagnostiquée ; elle devrait être la 3ème cause de mortalité d'ici 2030 avec une mortalité précoce < 65 ans, 5 fois plus que les accidents de la route. Au Maroc, la fréquence est estimée à 2,2 % (4,4 % des hommes et 0,3 % des femmes), largement sous-diagnostiquée (seuls 39 % des patients marocains se disent bien informés) ; la BPCO représente 3,9 % des visites aux urgences et 13 % des hospitalisations.",
+    trap: "Monde : 7,5 % de la population, 3ème cause de mortalité d'ici 2030, mortalité 5× plus que les accidents de la route. Maroc : 2,2 % (4,4 % H / 0,3 % F), sous-diagnostiquée, 3,9 % urgences, 13 % hospitalisations."
+  },
+
+  /* ===== bpco-03 : Définitions bronchite chronique et emphysème (choix unique) ===== */
+  {
+    id: "bpco-03",
+    courseId: "bpco",
+    type: "single",
+    question: "Concernant les définitions de la bronchite chronique et de l'emphysème, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "La bronchite chronique se définit par une toux sèche quotidienne durant moins d'un mois ; l'emphysème est une maladie des petites bronches sans destruction alvéolaire." },
+      { id: "B", text: "La bronchite chronique se définit cliniquement par une toux productive quotidienne durant au moins 3 mois par an au cours d'au moins 2 années consécutives sans individualisation d'autres causes ; l'emphysème est un élargissement anormal et permanent des espaces aériens au-delà des bronchioles terminales avec destruction des parois alvéolaires sans fibrose pulmonaire." },
+      { id: "C", text: "La bronchite chronique fait toujours partie de la BPCO et l'emphysème est toujours associé à un déficit en alpha-1 antitrypsine." },
+      { id: "D", text: "La bronchite chronique et l'emphysème sont deux entités toujours isolées, jamais associées." },
+      { id: "E", text: "L'emphysème est défini par une diminution du calibre des bronches principales sans destruction des parois alvéolaires." }
+    ],
+    answers: ["B"],
+    explanation: "La BPCO est une complication de 2 entités : bronchite chronique et emphysème, isolées ou associées. La bronchite chronique se définit cliniquement par une toux productive quotidienne durant au moins 3 mois par an au cours d'au moins 2 années consécutives sans individualisation d'autres causes de toux chronique (si TVO non réversible → BPCO ; si pas de TVO → bronchite chronique simple, ne fait pas partie de la BPCO). L'emphysème est défini anatomiquement par un élargissement anormal et permanent des espaces aériens au-delà des bronchioles terminales avec destruction des parois alvéolaires sans fibrose pulmonaire.",
+    trap: "Bronchite chronique = toux productive ≥3 mois/an pendant ≥2 années, sans autre cause ; emphysème = élargissement permanent des espaces aériens > bronchioles terminales avec destruction des parois alvéolaires sans fibrose."
+  },
+
+  /* ===== bpco-04 : Classification de l'emphysème (choix multiples) ===== */
+  {
+    id: "bpco-04",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant la classification anatomique de l'emphysème, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'emphysème centrolobulaire épargne les structures périphériques (vaisseaux intacts)." },
+      { id: "B", text: "L'emphysème centrolobulaire (centro-acinaire) touche les bronchioles respiratoires, prédomine aux sommets des poumons et est lié à l'intoxication tabagique+++." },
+      { id: "C", text: "L'emphysème panlobulaire (pan-acinaire) est lié au déficit en alpha-1 antitrypsine et prédomine au niveau des bases pulmonaires." },
+      { id: "D", text: "L'emphysème panlobulaire est une dilatation et destruction diffuse (y compris vasculaire) qui prédomine au niveau des bases pulmonaires et est lié au déficit en alpha-1 antitrypsine." },
+      { id: "E", text: "Il n'existe qu'un seul type d'emphysème : le panlobulaire." }
+    ],
+    answers: ["A","B","C","D"],
+    explanation: "Il existe 2 types d'emphysème : l'emphysème centrolobulaire (centro-acinaire) avec inflammation bronchique, lésions (dilatation et destruction) touchant les bronchioles respiratoires, structures périphériques (vaisseaux intacts), prédominant aux sommets des poumons, lié à l'intoxication tabagique+++ ; et l'emphysème panlobulaire (pan-acinaire) avec dilatation et destruction diffuse (y compris vasculaire), prédominant au niveau des bases pulmonaires, lié au déficit en alpha-1 antitrypsine.",
+    trap: "Centrolobulaire = bronchioles respiratoires, sommets, tabac+++, vaisseaux intacts ; Panlobulaire = diffus y compris vasculaire, bases, déficit alpha-1 antitrypsine."
+  },
+
+  /* ===== bpco-05 : Facteurs de risque (choix multiples) ===== */
+  {
+    id: "bpco-05",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant les facteurs de risque de la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'âge (> 40 ans) et le sexe féminin augmentent le risque de BPCO ; tout facteur affectant la croissance pulmonaire (prématurité, faible poids de naissance, infections respiratoires de l'enfance) constitue un risque." },
+      { id: "B", text: "La fumée du tabac (tous types : cigarette, pipe, cigare, narguilé), actif ou passif (surtout in utéro et à l'enfance), est un facteur de risque majeur et indiscutable (90 % des BPCO liés au tabac)." },
+      { id: "C", text: "Le tabac est lié à un déclin du VEMS de 66 ml/an." },
+      { id: "D", text: "Les autres facteurs de risque incluent la pollution domestique (combustion de biomasse), la pollution atmosphérique, les expositions professionnelles prolongées (poussières minérales, chimiques, gaz toxiques) et le déficit homozygote en alpha-1 antitrypsine." },
+      { id: "E", text: "Le tabac n'est pas un facteur de risque majeur de la BPCO et seul le tabac à pipe est en cause." }
+    ],
+    answers: ["A","B","C","D"],
+    explanation: "Facteurs de risque de la BPCO : la fumée du tabac (tous types : cigarette, pipe, cigare, narguilé), actif ou passif (surtout in utéro et à l'enfance), est un facteur de risque majeur et indiscutable (90 % des BPCO liés au tabac) ; le tabac est lié à un déclin du VEMS de 66 ml/an. Autres facteurs de risque : pollution (domestique : combustion de biomasse, chauffage mal ventilé, poussière de maison affectant particulièrement les femmes dans les pays en voie de développement ; atmosphérique : poussières organiques ou inorganiques), expositions professionnelles prolongées (poussières minérales silice, ciment, amiante ; chimiques solvants ; organiques ou gaz toxiques, sous-évalués), facteurs génétiques (seul clairement identifié : déficit homozygote en alpha-1 antitrypsine, rare, 1-3 % des emphysèmes), maturité du système respiratoire (prématurité, faible poids de naissance, infections respiratoires de l'enfance), âge (> 40 ans) et sexe féminin.",
+    trap: "Tabac = tous types, actif/passif, 90 % des BPCO, déclin VEMS 66 ml/an. Autres : pollution domestique/atmosphérique, professionnel, déficit alpha-1 antitrypsine (1-3 %), prématurité/faible poids/infections enfance, âge >40 ans, sexe féminin."
+  },
+
+  /* ===== bpco-06 : Mécanismes physiopathologiques (choix multiples, 3 réponses) ===== */
+  {
+    id: "bpco-06",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant les mécanismes physiopathologiques de la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le stress oxydant est un déséquilibre entre oxydants (radicaux libres de la fumée de cigarette) et antioxydants (mucines, acide urique, vit C, albumine, glutathion réduit++) qui induit hypersécrétion de mucus, déséquilibre protéase/antiprotéase en faveur des protéases et entretien de l'inflammation chronique." },
+      { id: "B", text: "L'exposition par voie inhalée à des particules, gaz toxiques ou tabagisme, associée à une susceptibilité génétique, induit 3 phénomènes clés : inflammation chronique, déséquilibre protéase/anti-protéase et stress oxydant." },
+      { id: "C", text: "L'inflammation chronique met en jeu macrophages (cathepsines, métalloprotéases matricielles, destruction collagène et fibres élastiques), PNN (élastase, oxydants, peptides toxiques, destruction tissulaire → emphysème) et lymphocytes T CD8 (perforine, TNF-alpha, cytolyse et apoptose)." },
+      { id: "D", text: "Le stress oxydant est un déséquilibre oxydant/antioxydant en faveur des oxydants qui entretient l'inflammation chronique et le recrutement des PNN." },
+      { id: "E", text: "La pathogenèse de la BPCO ne fait intervenir qu'un seul phénomène : la fibrose pulmonaire." }
+    ],
+    answers: ["A","B","C","D"],
+    explanation: "L'exposition par voie inhalée à des particules, gaz toxiques ou tabagisme, associée à une susceptibilité génétique, induit 3 phénomènes clés : inflammation chronique, déséquilibre protéase/anti-protéase, stress oxydant. Inflammation chronique : macrophages (cellule clé, enzymes électrolytiques cathepsines et métalloprotéases matricielles, destruction collagène et fibres élastiques), PNN (élastase, métalloprotéases matricielles, oxydants, peptides toxiques → destruction tissulaire → emphysème), lymphocytes T CD8 (augmentés dans les VA chez les fumeurs atteints de BPCO, libèrent perforine et TNF-alpha → cytolyse et apoptose). Stress oxydant : déséquilibre entre oxydants (radicaux libres de la fumée de cigarette) et antioxydants (mucines, acide urique, vit C, albumine, glutathion réduit++) ; induit sécrétion accrue de mucus, déséquilibre protéase/antiprotéase en faveur des protéases (destruction tissulaire → emphysème), entretien de l'inflammation chronique et recrutement des PNN.",
+    trap: "3 phénomènes clés : inflammation chronique (macrophages, PNN, lymphocytes T CD8), déséquilibre protéase/antiprotéase, stress oxydant (→ mucus++, emphysème, inflammation)."
+  },
+
+  /* ===== bpco-07 : Conséquences physiopathologiques (choix multiples) ===== */
+  {
+    id: "bpco-07",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant les conséquences physiopathologiques de la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les expectorations typiques de la bronchite chronique, l'altération des échanges gazeux (hypoxie + hypercapnie) et l'obstruction bronchique (TVO) en sont des manifestations." },
+      { id: "B", text: "Épaississement de la paroi bronchique (voies aériennes périphériques), hypertrophie et tonus du muscle lisse bronchique, remodelage épithélial, hypertrophie des glandes, remodelage endothélial capillaire pulmonaire et réduction du lit capillaire par l'emphysème." },
+      { id: "C", text: "Réduction du calibre des voies aériennes périphériques, bronchoconstriction, hypersécrétion de mucus, hypertension pulmonaire et effets systémiques (CRP + cytokines pro-inflammatoires IL6, TNF-alpha)." },
+      { id: "D", text: "L'emphysème réduit le lit capillaire pulmonaire par remodelage endothélial capillaire." },
+      { id: "E", text: "La BPCO ne provoque qu'une réduction du calibre des voies aériennes périphériques sans autre conséquence." }
+    ],
+    answers: ["A","B","C","D"],
+    explanation: "Conséquences physiopathologiques : épaississement de la paroi bronchique (voies aériennes périphériques), hypertrophie et tonus du muscle lisse bronchique, remodelage épithélial, hypertrophie des glandes, remodelage endothélial capillaire pulmonaire + réduction du lit capillaire par l'emphysème ; réduction du calibre des voies aériennes périphériques, bronchoconstriction, hypersécrétion de mucus, hypertension pulmonaire, effets systémiques (CRP systémique, cytokines pro-inflammatoires IL6, TNF-alpha) ; expectorations typiques de la bronchite chronique, altération des échanges gazeux (hypoxie + hypercapnie), obstruction bronchique (TVO).",
+    trap: "Épaississement paroi bronchique, hypertrophie muscle lisse et glandes, remodelage endothélial, réduction lit capillaire ; réduction calibre VA, bronchoconstriction, mucus++, HT pulmonaire, effets systémiques ; expectorations, hypoxie/hypercapnie, TVO."
+  },
+
+  /* ===== bpco-08 : Spirométrie et diagnostic (choix unique) ===== */
+  {
+    id: "bpco-08",
+    courseId: "bpco",
+    type: "single",
+    question: "Concernant le diagnostic spirométrique de la BPCO, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Le diagnostic de la BPCO repose uniquement sur la radiographie thoracique, la spirométrie n'étant pas utile." },
+      { id: "B", text: "La BPCO est une maladie restrictive avec un VEMS/CVF > 0,8 et une courbe débit-volume convexe." },
+      { id: "C", text: "Le diagnostic de BPCO est spirométrique : trouble ventilatoire obstructif (VEMS/CVF < 0,7) non réversible après bronchodilatateur, avec aspect concave de la courbe débit-volume et cassure de la partie descendante expiratoire." },
+      { id: "D", text: "Le VEMS/CVF < 0,7 réversible après bronchodilatateur confirme la BPCO." },
+      { id: "E", text: "La spirométrie n'est indiquée qu'en cas de BPCO très sévère." }
+    ],
+    answers: ["C"],
+    explanation: "Le diagnostic de la BPCO est spirométrique : trouble ventilatoire obstructif (VEMS/CVF < 0,7) non réversible après bronchodilatateur (GOLD 2023). La courbe débit-volume est de type obstructif avec aspect concave et cassure de la partie descendante expiratoire. Le VEMS < 200 ml ou le rapport VEMS/CVF < 0,7 après bronchodilatateur confirme l'obstruction. Une réversibilité après bronchodilatateur évoque plutôt l'asthme.",
+    trap: "Diagnostic spirométrique : VEMS/CVF < 0,7 non réversible après BD, courbe débit-volume concave avec cassure, aspect obstructif."
+  },
+
+  /* ===== bpco-09 : Grades de sévérité GOLD (choix multiples) ===== */
+  {
+    id: "bpco-09",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant la classification de la sévérité de l'obstruction bronchique selon GOLD (VEMS post-bronchodilatateur), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "GOLD 1 (léger) : VEMS post-BD ≥ 80 % de la valeur théorique." },
+      { id: "B", text: "Il n'existe qu'un seul grade de sévérité de la BPCO." },
+      { id: "C", text: "GOLD 2 (modéré) : VEMS post-BD entre 50 et 79 % de la valeur théorique." },
+      { id: "D", text: "GOLD 3 (sévère) : VEMS post-BD entre 30 et 49 % de la valeur théorique." },
+      { id: "E", text: "GOLD 4 (très sévère) : VEMS post-BD < 30 % de la valeur théorique ou < 50 % avec insuffisance respiratoire chronique sévère." }
+    ],
+    answers: ["A","C","D","E"],
+    explanation: "La classification GOLD de la sévérité de l'obstruction bronchique se base sur le VEMS post-bronchodilatateur (% de la valeur théorique) : GOLD 1 (léger) ≥ 80 % ; GOLD 2 (modéré) 50-79 % ; GOLD 3 (sévère) 30-49 % ; GOLD 4 (très sévère) < 30 % ou < 50 % avec insuffisance respiratoire chronique sévère.",
+    trap: "GOLD 1 ≥80 %, GOLD 2 50-79 %, GOLD 3 30-49 %, GOLD 4 <30 % ou <50 % avec IRC sévère."
+  },
+
+  /* ===== bpco-10 : Bilan de la BPCO (choix multiples) ===== */
+  {
+    id: "bpco-10",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant le bilan de la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le bilan de la BPCO ne comprend que la radiographie thoracique." },
+      { id: "B", text: "La radiographie thoracique permet de rechercher des bulles d'emphysème, une hyperclareté pulmonaire, une distension thoracique, un aplatissement des coupoles diaphragmatiques et d'éliminer un autre diagnostic (cancer, DDB)." },
+      { id: "C", text: "La TDM thoracique est systématique chez tous les patients BPCO." },
+      { id: "D", text: "Les autres EFR incluent la pléthysmographie (distension thoracique), la DLCO (abaissée < 70 % traduit l'emphysème) et la gazométrie artérielle (hypoxémie PaO2 < 70 mmHg définissant l'IRC)." },
+      { id: "E", text: "Le bilan inclut les tests d'exercice (TM6m, VO2max), l'oxymétrie nocturne, la polysomnographie (SAOS associé), l'ECG et l'échocardiographie (HTP, cœur pulmonaire chronique)." }
+    ],
+    answers: ["B", "D", "E"],
+    explanation: "Bilan de la BPCO : imagerie thoracique (radio thorax : bulles d'emphysème, hyperclareté pulmonaire, distension, aplatissement des coupoles diaphragmatiques, thorax en tonneau ; éliminer cancer et DDB ; TDM thoracique non systématique, intérêt dans la BPCO sévère : bilan lésionnel de l'emphysème, DDB associées, dépistage cancer broncho-pulmonaire, pré-opératoire bullectomie). Autres EFR : pléthysmographie (distension thoracique, VR, CRF, TCPT), DLCO (abaissée < 70 % traduit l'emphysème, stade précoce), gazométrie artérielle (intérêt dans la BPCO sévère ou exacerbation ; hypoxémie PaO2 < 70 mmHg sur 2 mesures à 3 semaines d'intervalle définit l'IRC +/- hypercapnie PaCO2 > 45 mmHg). Tests d'exercice maximal (TM6m, VO2max), enregistrements nocturnes (oxymétrie nocturne, polysomnographie pour SAOS associé). Exploration cardiovasculaire : ECG systématique en cas de BPCO sévère, ETT chez hypoxémiques ou très dyspnéiques (HTP, cœur pulmonaire chronique, insuffisance cardiaque gauche).",
+    trap: "Radio thorax (bulles, hyperclareté, distension, thorax en tonneau, élimine cancer/DDB) ; TDM non systématique (BPCO sévère) ; EFR (pléthysmo, DLCO <70 % = emphysème, gazométrie PaO2 <70 = IRC) ; tests d'exercice, ECG/ETT."
+  },
+
+  /* ===== bpco-11 : Diagnostic différentiel asthme vs BPCO (choix unique) ===== */
+  {
+    id: "bpco-11",
+    courseId: "bpco",
+    type: "single",
+    question: "Concernant le diagnostic différentiel entre asthme et BPCO, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "L'asthme et la BPCO sont deux noms pour la même maladie, avec une obstruction bronchique réversible chez les deux." },
+      { id: "B", text: "L'asthme est une maladie inflammatoire des bronches avec obstruction bronchique réversible (GINA), hyperréactivité bronchique, inflammation PNN, début dans l'enfance, atopie familiale, signes variables réversibles après BD, TVO réversible, spirométrie peut être normale, traitement par corticoïdes+++ et immunothérapie." },
+      { id: "C", text: "La BPCO est une maladie bronchopulmonaire progressive avec obstruction bronchique NON réversible (GOLD), inflammation PNN, début à l'âge adulte (> 40 ans), tabagisme++, signes permanents peu améliorés par les BD, TVO non réversible, traitement par BD+++ +/- corticoïdes inhalés et sevrage tabagique." },
+      { id: "D", text: "L'asthme et la BPCO ne peuvent pas être distingués cliniquement et nécessitent toujours une TDM pour le diagnostic différentiel." },
+      { id: "E", text: "La BPCO est toujours allergique et débute dans l'enfance, contrairement à l'asthme." }
+    ],
+    answers: ["C"],
+    explanation: "Le diagnostic différentiel est essentiellement radiologique mais le tableau clinique distingue asthme et BPCO. Asthme : maladie inflammatoire des bronches, obstruction bronchique réversible (GINA), hyperréactivité bronchique, inflammation PNN, début dans l'enfance, atopie familiale, signes variables réversibles après bronchodilatateur, TVO réversible, spirométrie peut être normale, traitement par corticoïdes+++, immunothérapie, éviction allergénique. BPCO : maladie bronchopulmonaire progressive, obstruction bronchique NON réversible (GOLD), inflammation PNN, début à l'âge adulte (> 40 ans), tabagisme++, signes permanents peu améliorés par les BD, TVO non réversible, traitement par BD+++ +/- corticoïdes inhalés et sevrage tabagique.",
+    trap: "Asthme = réversible, enfance, atopie, PNN, corticoïdes+++ ; BPCO = non réversible, adulte >40 ans, tabac, PNN, BD+++ +/- CSI, sevrage tabagique."
+  },
+
+  /* ===== bpco-12 : Autres diagnostics différentiels (choix multiples) ===== */
+  {
+    id: "bpco-12",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant les autres diagnostics différentiels de la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les bronchectasies (DDB) se distinguent par des expectorations purulentes et abondantes (bronchorrhée matinale au-delà de la simple bronchite chronique) identifiées à la TDM haute résolution." },
+      { id: "B", text: "La bronchiolite oblitérante est très rare, survient à un plus jeune âge chez les non-fumeurs, dans un contexte spécifique (après transplantation pulmonaire ou moelle osseuse, polyarthrite rhumatoïde)." },
+      { id: "C", text: "L'insuffisance cardiaque gauche (OAP) est toujours accompagnée d'une obstruction bronchique à la spirométrie." },
+      { id: "D", text: "La tuberculose pulmonaire survient à tout âge avec un contexte épidémiologique, des infiltrats à la radio thorax et siège souvent apical." },
+      { id: "E", text: "L'insuffisance cardiaque gauche se révèle par une cardiomégalie avec redistribution vasculaire (aspect en aile de papillon) et un interrogatoire retrouvant des FDR cardio-vasculaires, orthopnée, nycturie." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Bronchectasies (DDB) : expectorations purulentes et abondantes (bronchorrhée matinale au-delà de la simple bronchite chronique), identifiées à la TDM haute résolution. Bronchiolite oblitérante : très rare, survient à un plus jeune âge chez les non-fumeurs, contexte spécifique (après transplantation pulmonaire ou moelle osseuse, polyarthrite rhumatoïde). Insuffisance cardiaque gauche (OAP) : interrogatoire (FDR cardio-vasculaires, orthopnée, nycturie), radio thorax (cardiomégalie avec redistribution vasculaire, aspect en aile de papillon), pas d'obstruction bronchique. Tuberculose pulmonaire : contexte épidémiologique, survient à tout âge, infiltrats à la radio thorax.",
+    trap: "DDB (expectorations purulentes, TDM HR) ; bronchiolite oblitérante (rare, jeune, non-fumeur, post-greffe/PR) ; IC gauche (OAP, pas d'obstruction) ; tuberculose (tout âge, contexte, infiltrats radio)."
+  },
+
+  /* ===== bpco-13 : Évaluation de la sévérité (choix multiples) ===== */
+  {
+    id: "bpco-13",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant l'évaluation de la sévérité de la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'évaluation repose sur l'évaluation de la sévérité des symptômes (échelle mMRC, auto-questionnaire CAT), la classification GOLD basée sur le niveau du VEMS post-BD et l'évaluation du risque d'exacerbations." },
+      { id: "B", text: "L'évaluation de la sévérité de la BPCO repose uniquement sur le VEMS post-BD." },
+      { id: "C", text: "Le risque d'exacerbations est basé sur le nombre d'exacerbations aiguës (modérée ou sévère) au cours des 12 mois précédents." },
+      { id: "D", text: "L'échelle mMRC et le CAT sont utilisés pour évaluer la sévérité des symptômes." },
+      { id: "E", text: "L'évaluation combinée associe les symptômes, la classification spirométrique et/ou le risque d'exacerbations pour faciliter des traitements personnalisés." }
+    ],
+    answers: ["A","C","D","E"],
+    explanation: "L'évaluation de la sévérité de la BPCO repose sur : 1) l'évaluation de la sévérité des symptômes (échelle mMRC, auto-questionnaire CAT - COPD Assessment Test) ; 2) l'évaluation de la sévérité bronchique par la classification GOLD basée sur le niveau du VEMS post-BD ; 3) l'évaluation du risque d'exacerbations basée sur le nombre d'exacerbations aiguës (modérée ou sévère) au cours des 12 mois précédents. L'évaluation combinée révisée (GOLD 2023) associe l'évaluation des symptômes à la classification spirométrique et/ou au risque d'exacerbations pour faciliter des traitements personnalisés (prévention des exacerbations vs soulagement des symptômes/dyspnée).",
+    trap: "Sévérité = symptômes (mMRC, CAT) + GOLD (VEMS post-BD) + risque d'exacerbations (12 mois) ; évaluation combinée GOLD 2023 pour traitement personnalisé."
+  },
+
+  /* ===== bpco-14 : Classification combinée GOLD 2023 (choix multiples) ===== */
+  {
+    id: "bpco-14",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant la classification combinée révisée de la sévérité de la BPCO selon GOLD 2023, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Cette classification identifie 3 groupes de sévérité de la BPCO associant diagnostic confirmé par spirométrie (VEMS/CVF < 0,7 après test de bronchodilatation), évaluation de l'obstruction (GOLD 1 à 4), évaluation des symptômes et du risque d'exacerbations." },
+      { id: "B", text: "La classification GOLD 2023 ne reconnaît que deux groupes de sévérité." },
+      { id: "C", text: "Le groupe A correspond à un faible risque avec peu de symptômes (mMRC 0-1, CAT < 10)." },
+      { id: "D", text: "Le groupe B correspond à un faible risque avec plus de symptômes (mMRC ≥ 2, CAT ≥ 10)." },
+      { id: "E", text: "Le groupe E correspond à un risque élevé (2 exacerbations modérées avec hospitalisation ou 1 exacerbation modérée sans hospitalisation), avec ou sans symptômes." }
+    ],
+    answers: ["A","C","D","E"],
+    explanation: "L'évaluation combinée révisée de la sévérité de la BPCO selon GOLD 2023 (classification en phénotype ABE) associe : diagnostic confirmé par spirométrie (VEMS/CVF < 0,7 après test de bronchodilatation), évaluation de l'obstruction des voies respiratoires (GOLD 1 : VEMS 50-79, GOLD 2 : 30-49... selon les seuils), évaluation des symptômes (mMRC 0-1/CAT < 10 peu, mMRC ≥ 2/CAT ≥ 10 plus) et du risque d'exacerbations (anamnèse des exacerbations dans l'année : 0-1 exacerbation modérée sans hospitalisation = faible risque ; 2 exacerbations modérées avec hospitalisation ou ≥ 1 exacerbation modérée = risque élevé). Cette classification identifie 3 groupes de sévérité : groupe A (faible risque, peu de symptômes), groupe B (faible risque, plus de symptômes), groupe E (risque élevé, avec ou sans symptômes).",
+    trap: "GOLD 2023 phénotype ABE : groupe A (faible risque, peu symptômes), groupe B (faible risque, + symptômes), groupe E (risque élevé, 2 exacerbations modérées avec hospitalisation ou ≥1 modérée)."
+  },
+
+  /* ===== bpco-15 : Buts du traitement (choix unique) ===== */
+  {
+    id: "bpco-15",
+    courseId: "bpco",
+    type: "single",
+    question: "Concernant les buts du traitement de la BPCO, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Le traitement de la BPCO vise uniquement à supprimer complètement les symptômes et à guérir la maladie." },
+      { id: "B", text: "Le traitement de la BPCO vise à réduire les symptômes (soulager le patient, améliorer la tolérance à l'effort, améliorer l'état de santé globale avec prise en compte des comorbidités+++) et à réduire le risque des complications (prévenir la progression, prévenir et traiter les exacerbations, réduire la mortalité)." },
+      { id: "C", text: "Le traitement de la BPCO ne vise que la réduction de la mortalité, sans s'intéresser aux symptômes." },
+      { id: "D", text: "Le traitement de la BPCO est uniquement chirurgical et curatif." },
+      { id: "E", text: "Le traitement de la BPCO ne concerne que les exacerbations et non l'état stable." }
+    ],
+    answers: ["B"],
+    explanation: "Les buts du traitement de la BPCO sont de réduire les symptômes (soulager le patient, améliorer la tolérance à l'effort, améliorer l'état de santé globale avec prise en compte des comorbidités+++) et de réduire le risque des complications (prévenir la progression de la maladie, prévenir et traiter les exacerbations, réduire la mortalité).",
+    trap: "Buts du traitement : réduire les symptômes ET réduire le risque des complications (progression, exacerbations, mortalité), avec comorbidités+++."
+  },
+
+  /* ===== bpco-16 : Sevrage tabagique et éviction FDR (choix multiples) ===== */
+  {
+    id: "bpco-16",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant le sevrage tabagique et l'éviction des autres facteurs de risque dans la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le sevrage tabagique est l'objectif prioritaire+++ ; ses modalités thérapeutiques sont multiples et requièrent la volonté et la motivation+++ du patient." },
+      { id: "B", text: "Le sevrage tabagique n'est pas un objectif prioritaire dans la prise en charge de la BPCO." },
+      { id: "C", text: "Les deux obstacles au sevrage sont la dépendance pharmacologique et la dépendance psycho-comportementale." },
+      { id: "D", text: "Deux approches thérapeutiques existent : approche non pharmacologique (TCC, CM) et approche pharmacologique (substituts nicotiniques, varénicline, bupropion +/- cigarette électronique) ainsi que le sevrage d'autres toxiques." },
+      { id: "E", text: "L'éviction des autres facteurs de risque comprend la protection et la réduction de l'exposition aux polluants atmosphériques, professionnels et domestiques." }
+    ],
+    answers: ["A","C","D","E"],
+    explanation: "Sevrage tabagique : objectif prioritaire+++ ; modalités thérapeutiques multiples, volonté et motivation+++ ; deux obstacles : dépendance pharmacologique + dépendance psycho-comportementale ; deux approches : non pharmacologique (TCC, CM) et pharmacologique (substituts nicotiniques SN, varénicline, bupropion +/- cigarette électronique) + sevrage d'autres toxiques. Éviction des autres FDR : protection et réduction de l'exposition aux polluants atmosphériques, professionnels et domestiques.",
+    trap: "Sevrage tabagique = objectif prioritaire+++, 2 obstacles (dépendance pharmacologique + psycho-comportementale), 2 approches (non pharmacologique TCC/CM, pharmacologique SN/varénicline/bupropion +/- CE) ; éviction des autres polluants."
+  },
+
+  /* ===== bpco-17 : Bronchodilatateurs (choix multiples) ===== */
+  {
+    id: "bpco-17",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant les bronchodilatateurs dans la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les P2-mimétiques courte durée d'action (BCDA/SABA : salbutamol, fenotérol, terbutaline) ont une durée d'action de 4 à 6 heures, sont pris à la demande, par voie inhalée + chambre d'inhalation ou nébulisation." },
+      { id: "B", text: "Les bronchodilatateurs ne comprennent que les xanthines." },
+      { id: "C", text: "Les P2-mimétiques longue durée d'action (BLDA/LABA : salmétérol, formotérol, indacatérol, olodatérol) ont une durée d'action de 12 à 24 heures, 1 prise/jour (formotérol 2x/j, indacatérol 1x/j), par voie inhalée." },
+      { id: "D", text: "Les anticholinergiques courte durée d'action (SAMA : bromure d'ipratropium) agissent 60 à 90 min, pris à la demande, par voie inhalée +/- chambre d'inhalation ; ils sont dérivés de l'atropine+++ fixés sur les récepteurs muscariniques bronchiques." },
+      { id: "E", text: "Les anticholinergiques longue durée d'action (LAMA : tiotropium, glycopyrronium, umeclidinium) agissent 24 heures, 1 prise/jour, par voie inhalée ; effets secondaires : tachycardie, sécheresse buccale." }
+    ],
+    answers: ["A","C","D","E"],
+    explanation: "Bronchodilatateurs : P2-mimétiques courte durée d'action (BCDA/SABA : salbutamol, fenotérol, terbutaline) 4-6 heures, à la demande, voie inhalée + chambre d'inhalation ou nébulisation ; P2-mimétiques longue durée d'action (BLDA/LABA : salmétérol, formotérol, indacatérol, olodatérol) 12-24 heures, 1 prise/jour (formotérol 2x/j, indacatérol 1x/j), voie inhalée, effets secondaires : tremblement des extrémités, tachycardie, crampes, céphalées, palpitations, arythmie ; anticholinergiques courte durée d'action (SAMA : bromure d'ipratropium/Atrovent) 60-90 min, à la demande, voie inhalée +/- chambre d'inhalation, dérivés de l'atropine+++ fixés sur les récepteurs muscariniques bronchiques ; anticholinergiques longue durée d'action (LAMA : tiotropium/Spiriva, glycopyrronium/Seebri, umeclidinium/Incruse) 24 heures, 1 prise/jour, voie inhalée, effets secondaires : tachycardie, sécheresse buccale.",
+    trap: "SABA 4-6h à la demande ; LABA 12-24h 1 prise/j ; SAMA 60-90 min à la demande (atropine+++, récepteurs muscariniques) ; LAMA 24h 1 prise/j (tachycardie, sécheresse buccale)."
+  },
+
+  /* ===== bpco-18 : Associations fixes et corticoïdes inhalés (choix multiples) ===== */
+  {
+    id: "bpco-18",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant les associations fixes de bronchodilatateurs et les corticoïdes inhalés dans la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Bithérapie 2 bronchodilatateurs LAMA + LABA : glycopyrronium+indacatérol (Ultibro), tiotropium+olodatérol (Spiolto), umeclidinium+vilantérol (Anoro)." },
+      { id: "B", text: "Les associations fixes ne concernent que les xanthines." },
+      { id: "C", text: "Bithérapie BLDA + CSI : salmétérol+fluticasone (Serevent...), formotérol+budésonide (Symbicort), formotérol+béclométasone (Foster), vilantérol+furoate de fluticasone (Relvar)." },
+      { id: "D", text: "Les corticoïdes inhalés (CSI) sont toujours prescrits en association avec un BLDA+++ ; effet anti-inflammatoire et bronchodilatateur, majoration de l'action des P2-mimétiques ; effets secondaires peu fréquents avec la forme inhalée mais fréquence plus élevée des pneumonies." },
+      { id: "E", text: "Les corticoïdes oraux (CSO) n'ont pas d'intérêt dans le traitement de fond à l'état stable, uniquement pour les exacerbations." }
+    ],
+    answers: ["A","C","D","E"],
+    explanation: "Associations fixes : bithérapie 2 bronchodilatateurs LAMA + LABA (glycopyrronium+indacatérol Ultibro, tiotropium+olodatérol Spiolto, umeclidinium+vilantérol Anoro) ; bithérapie BLDA + CSI (salmétérol+fluticasone, formotérol+budésonide Symbicort, formotérol+béclométasone Foster, vilantérol+furoate de fluticasone Relvar). Corticoïdes inhalés (CSI) : toujours prescrits en association avec un BLDA+++, effet anti-inflammatoire et bronchodilatateur, majoration de l'action des P2-mimétiques, effets secondaires peu fréquents avec la forme inhalée mais fréquence plus élevée des pneumonies. Corticoïdes oraux (CSO) : pas d'intérêt dans le traitement de fond de la BPCO à l'état stable, uniquement pour les exacerbations+++.",
+    trap: "Associations fixes LAMA+LABA (Ultibro, Spiolto, Anoro) et BLDA+CSI (Serevent/Symbicort/Foster/Relvar) ; CSI toujours avec BLDA+++, pneumonies++ ; CSO pas d'intérêt à l'état stable, uniquement exacerbations."
+  },
+
+  /* ===== bpco-19 : Autres traitements médicamenteux (choix multiples) ===== */
+  {
+    id: "bpco-19",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant les autres traitements médicamenteux de la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les inhibiteurs de la phosphodiestérase-4 (PDE4 : roflumilast) sont indiqués dans la BPCO sévère à très sévère avec exacerbations fréquentes, améliorant la fonction respiratoire et diminuant les exacerbations modérées et sévères." },
+      { id: "B", text: "Les macrolides (azithromycine/érythromycine) diminuent les exacerbations sur un an (mais troubles auditifs et résistances avec l'azithromycine)." },
+      { id: "C", text: "Les mucorégulateurs et anti-oxydants (NAC ou carbocistéine) diminuent le risque d'exacerbation chez certains patients BPCO." },
+      { id: "D", text: "L'augmentation de la dose de xanthines est le traitement de première intention de toute exacerbation de BPCO." },
+      { id: "E", text: "L'inhibition de l'alpha-1 antitrypsine ralentit la progression de l'emphysème (centre de référence) ; les antitussifs sont à éviter ; les opiacés, neuroleptiques sédatifs et benzodiazépines sont à utiliser avec prudence aux doses et durées minimales (IRC++)." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Autres traitements médicamenteux : inhibiteurs de la phosphodiestérase-4 (PDE4 : roflumilast) indiqués dans la BPCO sévère à très sévère avec exacerbations fréquentes, améliorant la fonction respiratoire et diminuant les exacerbations modérées et sévères (effets secondaires : nausées, douleurs abdominales, céphalée, troubles du sommeil) ; macrolides (azithromycine/érythromycine) diminuent les exacerbations sur un an (mais troubles auditifs et résistances avec l'azithromycine) ; mucorégulateurs et anti-oxydants (NAC ou carbocistéine) diminuent le risque d'exacerbation chez certains patients BPCO. Autres : inhibition de l'alpha-1 antitrypsine ralentit la progression de l'emphysème (centre de référence) ; antitussifs à éviter ; opiacés, neuroleptiques sédatifs, benzodiazépines à utiliser avec prudence aux doses et durées minimales (IRC++) ; diurétiques alcalinisants ; bétabloquants cardio-sélectifs préférés++ ; traitement des comorbidités (maladie cardio-vasculaire, ostéoporose, infections respiratoires, anxiété/dépression, diabète, cancer bronchique, trouble du sommeil).",
+    trap: "PDE4 roflumilast (BPCO sévère+exacerbations fréquentes) ; macrolides (diminuent exacerbations, résistances azithromycine) ; mucorégulateurs NAC/carbocistéine ; alpha-1 antitrypsine (ralentit emphysème) ; antitussifs à éviter ; opiacés/neuroleptiques/benzodiazépines prudence (IRC++)."
+  },
+
+  /* ===== bpco-20 : Vaccinations et traitements non médicamenteux (choix unique) ===== */
+  {
+    id: "bpco-20",
+    courseId: "bpco",
+    type: "single",
+    question: "Concernant les vaccinations et les traitements non médicamenteux de la BPCO, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Aucune vaccination n'est recommandée chez les patients BPCO." },
+      { id: "B", text: "La vaccination anti-pneumococcique est à réaliser chaque mois." },
+      { id: "C", text: "Les vaccinations recommandées par le GOLD 2024-2025 incluent : anti-SARS-CoV-2, anti-grippale (annuelle), anti-pneumocoque (tous les 5 ans), anti-VRS (> 60 ans ou maladie cardio/pulmonaire chronique), anti-coqueluche/tétanos/diphtérie (si calendrier non à jour), anti-zona (> 50 ans)." },
+      { id: "D", text: "Les vaccinations ne concernent que les enfants et sont inutiles chez l'adulte BPCO." },
+      { id: "E", text: "La réhabilitation respiratoire n'a aucun impact sur la qualité de vie des patients BPCO." }
+    ],
+    answers: ["C"],
+    explanation: "Traitement non médicamenteux - vaccinations recommandées par le GOLD 2024-2025 : anti-SARS-CoV-2 ; anti-grippale (annuelle) ; anti-pneumocoque (tous les 5 ans) ; anti-VRS (chez les personnes > 60 ans ou souffrant d'une maladie cardiovasculaire ou pulmonaire chronique) ; anti-coqueluche, anti-tétanos et anti-diphtérie (chez les personnes dont le calendrier vaccinal n'est pas à jour) ; anti-zona (chez les personnes âgées de plus de 50 ans).",
+    trap: "Vaccinations GOLD 2024-2025 : anti-SARS-CoV-2, grippale annuelle, pneumocoque 5 ans, VRS >60 ans ou maladie chronique, coqueluche/tétanos/diphtérie si calendrier non à jour, zona >50 ans."
+  },
+
+  /* ===== bpco-21 : Oxygénothérapie longue durée et VNI (choix multiples) ===== */
+  {
+    id: "bpco-21",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant l'oxygénothérapie et l'assistance ventilatoire dans la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La ventilation non invasive (VNI) est indiquée en cas d'échec de l'OLD avec IRC et PaCO2 > 55 mmHg (hypercapnie diurne persistante) ; elle permet d'améliorer la survie sans hospitalisation." },
+      { id: "B", text: "L'oxygénothérapie longue durée (OLD) est indiquée en cas de PaO2 < 55 mmHg hors exacerbation OU PaO2 56-59 mmHg avec HT pulmonaire, insuffisance cardiaque droite, désaturation artérielle nocturne non apnéique, polyglobulie ; administrée 15 h/24 h, elle permet d'augmenter la survie chez les IRC." },
+      { id: "C", text: "L'oxygénothérapie n'est jamais indiquée dans la BPCO." },
+      { id: "D", text: "La ventilation invasive (intubation ou trachéotomie) est réservée aux cas les plus graves de BPCO." },
+      { id: "E", text: "La VNI utilise une ventilation avec masque à 2 niveaux de pression." }
+    ],
+    answers: ["A","B","D","E"],
+    explanation: "Oxygénothérapie et assistance ventilatoire : l'oxygénothérapie longue durée (OLD) est indiquée en cas de PaO2 < 55 mmHg hors exacerbation OU PaO2 56-59 mmHg avec HT pulmonaire, insuffisance cardiaque droite, désaturation artérielle nocturne non apnéique, polyglobulie ; administrée 15 h/24 h, elle permet d'augmenter la survie chez les IRC. La ventilation non invasive (VNI) : ventilation avec masque à 2 niveaux de pression, indiquée en cas d'échec de l'OLD avec IRC et PaCO2 > 55 mmHg (hypercapnie diurne persistante), permet d'améliorer la survie sans hospitalisation. La ventilation invasive (intubation ou trachéotomie) est réservée aux cas les plus graves.",
+    trap: "OLD : PaO2 < 55 mmHg ou 56-59 mmHg avec complications, 15 h/24 h, augmente survie IRC ; VNI : échec OLD + IRC + PaCO2 > 55, masque 2 niveaux, améliore survie sans hospitalisation."
+  },
+
+  /* ===== bpco-22 : Réhabilitation respiratoire et chirurgie (choix multiples) ===== */
+  {
+    id: "bpco-22",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant la réhabilitation respiratoire et la chirurgie de la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La chirurgie de la BPCO inclut la bullectomie (résection d'une énorme bulle d'emphysème), la chirurgie de réduction du volume pulmonaire (agrafage des territoires hypoperfusés, valves endobronchiques ou stents pulmonaires sous bronchoscopie) et la transplantation cardio-pulmonaire (emphysème++, mortalité importante, patients correctement sélectionnés atteints de BPCO très sévères au stade IV/IRC)." },
+      { id: "B", text: "La réhabilitation respiratoire a pour objectifs de réduire la dyspnée, diminuer le handicap, améliorer la qualité de vie et accroître l'autonomie ; ses composantes sont la kinésithérapie respiratoire (désencombrement bronchique), la réentraînement à l'exercice, le programme de nutrition et l'éducation thérapeutique." },
+      { id: "C", text: "La réhabilitation respiratoire n'a aucun impact sur la qualité de vie des patients BPCO." },
+      { id: "D", text: "La bullectomie consiste en la résection d'une énorme bulle d'emphysème." },
+      { id: "E", text: "Si le patient ne peut pas suivre de réhabilitation, une activité minimale est à conseiller." }
+    ],
+    answers: ["A","B","D","E"],
+    explanation: "Réhabilitation respiratoire : objectifs : réduire la dyspnée, diminuer le handicap, améliorer la qualité de vie et accroître l'autonomie ; composantes : kinésithérapie respiratoire (désencombrement bronchique), réentraînement à l'exercice, programme de nutrition, éducation thérapeutique ; si non activité minimale à conseiller. Chirurgie : bullectomie (résection d'une énorme bulle d'emphysème), chirurgie de réduction du volume pulmonaire (agrafage des territoires hypoperfusés, possibilité de réduction sous bronchoscopie : valves endobronchiques ou stents pulmonaires), transplantation cardio-pulmonaire (emphysème++, mortalité importante, patients correctement sélectionnés atteints de BPCO très sévères au stade IV/IRC).",
+    trap: "Réhabilitation : réduire dyspnée, handicap, améliorer QV et autonomie (kiné, réentraînement, nutrition, éducation thérapeutique) ; chirurgie : bullectomie, réduction volume pulmonaire (valves/stents), transplantation cardio-pulmonaire."
+  },
+
+  /* ===== bpco-23 : Indications traitement pharmacologique initial GOLD (choix multiples) ===== */
+  {
+    id: "bpco-23",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant les indications du traitement pharmacologique initial de la BPCO selon GOLD, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Groupe B (faible risque, plus de symptômes : mMRC ≥ 2, CAT ≥ 10) : LABA + LAMA." },
+      { id: "B", text: "Groupe A (faible risque, peu de symptômes : mMRC 0-1, CAT < 10) : un bronchodilatateur ; LABA + LAMA combinés dans un seul dispositif si possible car améliore l'observance ; un SABA de secours doit être prescrit pour un soulagement immédiat." },
+      { id: "C", text: "Le traitement initial est identique pour tous les patients BPCO, quel que soit le groupe de sévérité." },
+      { id: "D", text: "Groupe E (risque élevé) : LABA + LAMA, envisager LABA+LAMA+CSI si éosinophiles sanguins élevés." },
+      { id: "E", text: "GOLD indique que l'utilisation régulière et ponctuelle de SABA améliore le VEMS et les symptômes ; un SABA de secours doit être prescrit." }
+    ],
+    answers: ["A","B","D","E"],
+    explanation: "Traitement pharmacologique initial selon GOLD : groupe A (faible risque, peu de symptômes) : un bronchodilatateur ; groupe B (faible risque, plus de symptômes) : LABA + LAMA ; groupe E (risque élevé) : LABA + LAMA, envisager LABA+LAMA+CSI si éosinophiles sanguins élevés. Le LABA+LAMA combinés dans un seul dispositif améliore l'observance. GOLD indique que l'utilisation régulière et ponctuelle de SABA améliore le VEMS et les symptômes ; un SABA de secours doit être prescrit pour un soulagement immédiat des symptômes.",
+    trap: "Groupe A = 1 bronchodilatateur ; Groupe B = LABA+LAMA ; Groupe E = LABA+LAMA (+CSI si éosinophiles élevés) ; LABA+LAMA même dispositif améliore observance ; SABA de secours immédiat."
+  },
+
+  /* ===== bpco-24 : Exacerbations (choix multiples) ===== */
+  {
+    id: "bpco-24",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant les exacerbations de la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La sévérité de l'exacerbation se fait après résolution de l'exacerbation : légère (traitée uniquement avec des bronchodilatateurs à courte durée d'action), modérée (BDCA + antibiotiques et/ou corticoïdes oraux), sévère (passage aux urgences ou hospitalisation)." },
+      { id: "B", text: "Une exacerbation aiguë est un événement aigu caractérisé par une aggravation des symptômes respiratoires (notamment dyspnée et/ou toux et expectorations) en < 14 jours, par une inflammation d'origine infectieuse, polluante ou autre agression des voies aériennes." },
+      { id: "C", text: "Une exacerbation de la BPCO est un événement chronique qui évolue sur plusieurs mois sans inflammation." },
+      { id: "D", text: "Les exacerbations fréquentes correspondent à 2 exacerbations par an." },
+      { id: "E", text: "La décompensation est un épisode susceptible d'engager le pronostic vital." }
+    ],
+    answers: ["A","B","D","E"],
+    explanation: "Exacerbation aiguë de la BPCO : événement aigu caractérisé par une aggravation des symptômes respiratoires (notamment dyspnée et/ou toux et expectorations) en < 14 jours, par une inflammation d'origine infectieuse, polluante ou autre agression des voies aériennes. Sévérité (après résolution) : légère (traitée uniquement avec des bronchodilatateurs à courte durée d'action BCDA), modérée (BCDA + antibiotiques et/ou corticoïdes oraux), sévère (passage aux urgences ou hospitalisation). Exacerbations fréquentes : 2 exacerbations/an. Décompensation : tout épisode susceptible d'engager le pronostic vital.",
+    trap: "Exacerbation aiguë = aggravation symptômes en <14 jours, inflammation infectieuse/polluante ; sévérité légère/modérée/sévère ; exacerbations fréquentes = 2/an ; décompensation = pronostic vital engagé."
+  },
+
+  /* ===== bpco-25 : Traitement des exacerbations (choix multiples) ===== */
+  {
+    id: "bpco-25",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant le traitement des exacerbations de la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le traitement des exacerbations peut inclure des antibiotiques et/ou des corticoïdes oraux selon la sévérité." },
+      { id: "B", text: "En cas de dyspnée : LABA ou LAMA, puis LABA + LAMA si changement d'inhalateur/molécules, traitement non pharmacologique, et rechercher (et traiter) les autres causes de dyspnée." },
+      { id: "C", text: "En cas d'exacerbation : PNI, LABA + LAMA, LABA + LAMA + CSI, roflumilast, azithromycine, selon FEV1 < 50 % et anciens tumeurs." },
+      { id: "D", text: "Le traitement des exacerbations ne fait appel qu'à la chirurgie." },
+      { id: "E", text: "Le cycle de suivi pharmacologique comprend : review (symptômes dyspnée, exacerbations), adjust (escalade, switch inhalateur/molécules, dé-escalade) et assess (technique d'inhalation, observance, approches non pharmacologiques, éducation thérapeutique)." }
+    ],
+    answers: ["A","B","C","E"],
+    explanation: "Traitement des exacerbations : en cas de dyspnée, LABA ou LAMA, puis LABA + LAMA si changement d'inhalateur/molécules, traitement non pharmacologique, et rechercher (et traiter) les autres causes de dyspnée. En cas d'exacerbation : PNI, LABA + LAMA, LABA + LAMA + CSI, roflumilast, azithromycine (selon FEV1 < 50 %...). Le cycle de suivi pharmacologique : review (symptômes : dyspnée, exacerbations), adjust (escalade, switch inhalateur ou molécules, dé-escalade), assess (technique d'inhalation et observance, approches non pharmacologiques, éducation à l'autogestion).",
+    trap: "Dyspnée : LABA/LAMA puis LABA+LAMA ; Exacerbation : PNI, LABA+LAMA, LABA+LAMA+CSI, roflumilast, azithromycine ; cycle de suivi = review/adjust/assess."
+  },
+
+  /* ===== bpco-26 : Suivi de la BPCO (choix unique) ===== */
+  {
+    id: "bpco-26",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant le suivi de la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La gazométrie, l'ETT et le TM6m sont réalisés en cas de besoin lors du suivi." },
+      { id: "B", text: "Le GOLD recommande de prendre en compte lors de chaque consultation de suivi de routine : symptômes (questionnaires, recherche de comorbidités nouvelles ou aggravation), exacerbations (nombre total, type, gravité, cause probable), statut tabagique, adhésion au traitement et à la technique d'inhalation, efficacité du traitement actuel, paramètres de la fonction pulmonaire." },
+      { id: "C", text: "Le contrôle clinique est réalisé 1 fois tous les 3 mois, avec spirométrie et radio de poumon par an." },
+      { id: "D", text: "Le suivi de la BPCO n'est nécessaire qu'en cas d'exacerbation sévère." },
+      { id: "E", text: "L'adhésion au traitement et à la technique d'inhalation sont évaluées à chaque consultation de suivi." }
+    ],
+    answers: ["A","B","C","E"],
+    explanation: "Suivi de la BPCO : le GOLD recommande de prendre en compte lors de chaque consultation de suivi de routine : symptômes (questionnaires++, recherche de symptômes de comorbidités nouvelles ou d'aggravation des comorbidités connues), exacerbations (nombre total, type, gravité, cause probable), statut tabagique, adhésion au traitement et à la technique d'inhalation, efficacité du traitement actuel y compris effets indésirables éventuels, paramètres de la fonction pulmonaire. Contrôle clinique : 1 fois/3 mois ; spirométrie, radio de poumon/an ; gazométrie, ETT, TM6m en cas de besoin.",
+    trap: "Suivi GOLD : symptômes, exacerbations, statut tabagique, adhésion/traitement/inhalation, efficacité, fonction pulmonaire ; contrôle clinique 1 fois/3 mois, spirométrie + radio poumon/an, gazométrie/ETT/TM6m si besoin."
+  },
+
+  /* ===== bpco-27 : Complications de la BPCO (choix multiples) ===== */
+  {
+    id: "bpco-27",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant les complications de la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les complications systémiques incluent l'anxiété-dépression." },
+      { id: "B", text: "Complications aiguës : exacerbation aiguë (aggravation des symptômes respiratoires en < 14 jours, inflammation infectieuse/polluante)." },
+      { id: "C", text: "Complications chroniques : insuffisance respiratoire chronique (IRC), hypertension pulmonaire (HTP) → insuffisance cardiaque droite → cœur pulmonaire chronique (CPC)." },
+      { id: "D", text: "La BPCO ne provoque aucune complication chronique." },
+      { id: "E", text: "L'hypertension pulmonaire peut évoluer vers une insuffisance cardiaque droite et un cœur pulmonaire chronique." }
+    ],
+    answers: ["A","B","C","E"],
+    explanation: "Complications aiguës : exacerbation aiguë. Complications chroniques : insuffisance respiratoire chronique (IRC), hypertension pulmonaire (HTP) → insuffisance cardiaque droite (ICD) → cœur pulmonaire chronique (CPC). Complications systémiques : anxiété-dépression (et autres : dénutrition, ostéoporose, maladies cardiovasculaires...).",
+    trap: "Complications aiguës (exacerbation) ; chroniques (IRC, HTP → ICD → CPC) ; systémiques (anxiété-dépression)."
+  },
+
+  /* ===== bpco-28 : Pronostic et score BODE (choix multiples) ===== */
+  {
+    id: "bpco-28",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant le pronostic de la BPCO et le score BODE, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le score BODE n'est pas un facteur pronostic de survie chez les patients BPCO." },
+      { id: "B", text: "Le score BODE (BODY MASS INDEX, OBSTRUCTION, DYSPNEA, EXERCISE) est le meilleur facteur pronostic de survie des patients BPCO (0-10) ; il associe IMC, VEMS (% valeur théorique), mMRC (0-4) et distance parcourue au test de marche de 6 minutes." },
+      { id: "C", text: "Les autres facteurs pronostiques incluent la persistance de l'intoxication tabagique, la fréquence des exacerbations (sévères+++), l'hypertension pulmonaire, la CRP et la présence de comorbidités (anémie, pathologie cardio-vasculaire, troubles cognitifs, anxiété et dépression)." },
+      { id: "D", text: "Le score BODE associe IMC, VEMS, mMRC et distance parcourue au test de marche de 6 minutes." },
+      { id: "E", text: "Le taux de mortalité à 4 ans augmente avec le score BODE (de 15 % pour un score bas à 80 % pour un score élevé)." }
+    ],
+    answers: ["B","C","D","E"],
+    explanation: "Pronostic : le score BODE (B = Body mass index, O = airflow Obstruction, D = functional Dyspnea, E = Exercise capacity) est le meilleur facteur pronostic de survie des patients BPCO (0-10) ; il associe l'IMC, le VEMS (% de la valeur théorique), le mMRC (0-4) et la distance parcourue lors du test de marche de 6 minutes. Le taux de mortalité à 4 ans augmente avec le score BODE. Autres facteurs pronostiques : persistance de l'intoxication tabagique, fréquence des exacerbations (sévères+++), hypertension pulmonaire, CRP, présence de comorbidités (anémie, pathologie CV, troubles cognitifs, anxiété et dépression).",
+    trap: "Score BODE (IMC, VEMS, mMRC, TM6m) = meilleur facteur pronostic (0-10) ; mortalité à 4 ans croissante avec le score ; autres facteurs : tabac, exacerbations sévères, HTP, CRP, comorbidités."
+  },
+
+  /* ===== bpco-29 : Prévention de la BPCO (choix multiples) ===== */
+  {
+    id: "bpco-29",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant la prévention de la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La prévention de la BPCO repose uniquement sur le traitement médicamenteux de fond." },
+      { id: "B", text: "La prévention repose sur l'antitabac (consultation d'aide au sevrage tabagique), l'amélioration des conditions de travail en cas d'exposition professionnelle et la sensibilisation de la population." },
+      { id: "C", text: "Le diagnostic précoce de la BPCO permet de mettre en place des mesures de prévention et de prise en charge précoces." },
+      { id: "D", text: "L'évitement de l'exposition aux polluants domestiques, professionnels et atmosphériques fait partie de la prévention." },
+      { id: "E", text: "Le diagnostic précoce de la BPCO (spirométrie+++) fait partie de la prévention." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Prévention de la BPCO : antitabac (consultation d'aide au sevrage tabagique), amélioration des conditions de travail en cas d'exposition professionnelle, sensibilisation de la population et diagnostic précoce de la BPCO (spirométrie+++).",
+    trap: "Prévention = antitabac, sevrage, conditions de travail, sensibilisation, diagnostic précoce (spirométrie)."
+  },
+
+  /* ===== bpco-30 : Conclusion (choix multiples) ===== */
+  {
+    id: "bpco-30",
+    courseId: "bpco",
+    type: "multiple",
+    question: "Concernant la conclusion du cours sur la BPCO, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La BPCO est une maladie rare, en diminution, bien diagnostiquée, avec un traitement curatif efficace." },
+      { id: "B", text: "La BPCO est fréquente, en augmentation (tabagisme), sous-diagnostiquée ; le diagnostic précoce est important." },
+      { id: "C", text: "L'intérêt du traitement est d'améliorer la qualité de vie ; il n'existe pas de traitement curatif, d'où l'intérêt de la prévention (lutte contre le tabagisme)." },
+      { id: "D", text: "Il n'existe pas de traitement curatif de la BPCO, d'où l'intérêt de la prévention (lutte contre le tabagisme)." },
+      { id: "E", text: "La spirométrie est indispensable pour le diagnostic précoce de la BPCO." }
+    ],
+    answers: ["B","C","D","E"],
+    explanation: "Conclusion : la BPCO est fréquente, en augmentation (tabagisme), sous-diagnostiquée ; le diagnostic précoce est important. Intérêt du traitement : améliorer la qualité de vie ; absence de traitement curatif : intérêt de la prévention (lutte contre le tabagisme). La spirométrie est indispensable pour le diagnostic.",
+    trap: "Conclusion : BPCO fréquente, en augmentation, sous-diagnostiquée ; pas de traitement curatif, intérêt de la prévention (antitabac) ; spirométrie indispensable."
+  },
+
+  /* ===== ast-01 : Définition de l'asthme (choix unique) ===== */
+  {
+    id: "ast-01",
+    courseId: "asthme",
+    type: "single",
+    question: "Concernant la définition de l'asthme selon GINA, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Maladie hétérogène, généralement caractérisée par une inflammation chronique des voies aériennes, définie par l'histoire clinique des symptômes respiratoires (respiration sifflante, essoufflement, oppression thoracique, toux) qui varient au fil du temps et en intensité, et par une limitation variable du débit d'air expiratoire (TVO) réversible après bronchodilatateur." },
+      { id: "B", text: "Maladie infectieuse aiguë des voies aériennes supérieures, toujours réversible sous antibiotiques, dont le diagnostic est uniquement clinique." },
+      { id: "C", text: "Maladie restrictive des poumons définie par un VEMS/CVF > 0,8, liée exclusivement à l'exposition professionnelle." },
+      { id: "D", text: "Syndrome d'obstruction nasale chronique sans retentissement sur les voies aériennes inférieures, diagnostiqué par l'endoscopie nasale." },
+      { id: "E", text: "Maladie des alvéoles uniquement, ne comportant pas d'inflammation bronchique, dont le diagnostic repose sur la radiographie thoracique." }
+    ],
+    answers: ["A"],
+    explanation: "L'asthme est une maladie hétérogène, généralement caractérisée par une inflammation chronique des voies aériennes (VA). Elle est définie par l'histoire clinique des symptômes respiratoires (tels que la respiration sifflante, l'essoufflement, l'oppression thoracique et la toux) qui varient au fil du temps et en intensité, et par une limitation variable du débit d'air expiratoire (TVO) réversible après bronchodilatateur (BD).",
+    trap: "Asthme = maladie hétérogène, inflammation chronique des VA, symptômes variables (sifflement, essoufflement, oppression, toux), TVO réversible après BD."
+  },
+
+  /* ===== ast-02 : Épidémiologie de l'asthme (choix multiples) ===== */
+  {
+    id: "ast-02",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant l'épidémiologie de l'asthme (monde et Maroc), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'asthme est une maladie rare qui ne concerne que quelques milliers de personnes dans le monde." },
+      { id: "B", text: "Dans le monde, environ 300 millions de personnes seraient asthmatiques (1 à 18 % de la population), et l'OMS estime qu'environ 100 millions d'asthmatiques s'ajouteront d'ici 2025." },
+      { id: "C", text: "La morbi-mortalité est très élevée (2000 à 5000 décès par an dont 1/3 chez l'adolescent)." },
+      { id: "D", text: "Au Maroc, l'étude Airmag 2010 a estimé la prévalence à 3,7 % chez l'adulte, et le pays se situerait dans une zone de moyenne prévalence (14 à 15 %)." },
+      { id: "E", text: "Selon l'OMS (décembre 2016), il y a eu 383 000 décès dus à l'asthme, la plupart chez l'adulte avec une prédominance dans les pays à faible ou moyen revenu." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "L'asthme est un véritable problème de santé publique. Dans le monde, environ 300 millions de personnes sont asthmatiques (1 à 18 % de la population) ; l'OMS estime qu'environ 100 millions d'asthmatiques s'ajouteront d'ici 2025. La morbi-mortalité est très élevée (2000 à 5000 décès par an dont 1/3 chez l'adolescent). Au Maroc, l'étude Airmag 2010 a estimé la prévalence à 3,7 % chez l'adulte, et le pays se situerait dans une zone de moyenne prévalence (14 à 15 %). Selon l'OMS (décembre 2016), il y a eu 383 000 décès dus à l'asthme, la plupart chez l'adulte avec une prédominance dans les pays à faible ou moyen revenu.",
+    trap: "Monde : 300 millions d'asthmatiques, +100 millions d'ici 2025 ; mortalité 2000-5000 décès/an dont 1/3 adolescent ; Maroc : Airmag 2010 3,7 % adulte, zone de moyenne prévalence 14-15 % ; OMS 2016 : 383 000 décès."
+  },
+
+  /* ===== ast-03 : Définitions : maladie asthmatique et exacerbation (choix unique) ===== */
+  {
+    id: "ast-03",
+    courseId: "asthme",
+    type: "single",
+    question: "Concernant les définitions de la maladie asthmatique et de l'exacerbation d'asthme, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "La maladie asthmatique se résume à une hyperréactivité bronchique isolée, sans inflammation chronique." },
+      { id: "B", text: "La maladie asthmatique associe inflammation bronchique et hyperréactivité bronchique (HRB) permanentes ; l'exacerbation ou crise d'asthme est une aggravation aiguë de ces phénomènes." },
+      { id: "C", text: "L'exacerbation d'asthme correspond à une amélioration spontanée et durable des symptômes sans traitement." },
+      { id: "D", text: "La maladie asthmatique et l'exacerbation d'asthme sont deux termes pour la même entité clinique." },
+      { id: "E", text: "L'exacerbation d'asthme ne concerne que les enfants et n'existe pas chez l'adulte." }
+    ],
+    answers: ["B"],
+    explanation: "La maladie asthmatique se distingue de l'exacerbation (crise d'asthme) : la maladie associe inflammation bronchique et hyperréactivité bronchique (HRB) permanentes ; l'exacerbation ou crise d'asthme est une aggravation aiguë de ces phénomènes (augmentation progressive des symptômes et de l'obstruction bronchique, de plus en plus rapprochés, intenses et résistants aux bronchodilatateurs).",
+    trap: "Maladie asthmatique = inflammation + HRB permanentes ; exacerbation = aggravation aiguë de ces phénomènes (crise d'asthme)."
+  },
+
+  /* ===== ast-04 : Facteurs prédisposants et favorisants (choix multiples) ===== */
+  {
+    id: "ast-04",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant les facteurs prédisposants et favorisants de l'asthme, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'asthme résulte de l'interaction entre une prédisposition génétique (atopie) et des facteurs d'environnement (favorisants)." },
+      { id: "B", text: "La prédisposition génétique (atopie) correspond à la capacité de synthétiser une quantité anormale d'IgE en réponse à un allergène, avec une transmission probablement autosomique dominante (risque 25 % si un parent asthmatique, 50 % si les deux parents le sont)." },
+      { id: "C", text: "Les facteurs exogènes favorisants se limitent aux infections virales ; les allergènes, le tabac et la pollution n'ont aucun rôle." },
+      { id: "D", text: "Les facteurs endogènes favorisants incluent le stress psychologique, les facteurs endocriniens (pré-ménopause, pré-menstruation, grossesse), le RGO, la polypose naso-sinusienne, l'effort physique et l'obésité." },
+      { id: "E", text: "Le tabac, les allergènes (acariens, pollens, moisissures...), la pollution atmosphérique et domestique ainsi que les infections virales ou bactériennes sont des facteurs favorisants de l'asthme." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Prédisposition génétique = atopie (synthèse anormale d'IgE, transmission probablement autosomique dominante ; risque 25 % si un parent asthmatique, 50 % si les deux parents le sont). Facteurs exogènes : allergènes (pneumallergènes +++ : acariens, pollens, moisissures, phanères animales, blatte ; trophallergènes : poissons, œufs, fruits), médicaments (aspirine, AINS), irritants (tabac+++), pollution atmosphérique/domestique, infections virales/bactériennes. Facteurs endogènes : stress psychologique (émotion, rire), facteurs endocriniens (pré-ménopause, pré-menstruation, grossesse), RGO, polypose naso-sinusienne, effort physique, obésité, vascularite.",
+    trap: "Atopie = prédisposition génétique (IgE anormale, autosomique dominante, 25 % 1 parent / 50 % 2 parents) ; exogènes (allergènes, tabac+++, pollution, infections) ; endogènes (stress, endocriniens, RGO, PNS, effort, obésité)."
+  },
+
+  /* ===== ast-05 : Physiopathologie - inflammation bronchique (choix multiples) ===== */
+  {
+    id: "ast-05",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant l'inflammation bronchique dans la physiopathologie de l'asthme, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'inflammation bronchique est le trait dominant de la maladie, quasi constante quelle que soit la forme d'asthme." },
+      { id: "B", text: "L'inflammation bronchique est absente dans l'asthme léger et ne constitue pas une cible thérapeutique." },
+      { id: "C", text: "Les cellules de l'inflammation incluent les mastocytes et basophiles (cellules starter), les éosinophiles (PNE, cellule clé), les macrophages alvéolaires et les lymphocytes T (CD4 TH2 prédominants) et B (synthèse des IgE)." },
+      { id: "D", text: "Les médiateurs de l'inflammation incluent l'histamine (bronchoconstriction puissante), les métabolites de l'acide arachidonique (leucotriènes, prostaglandines, thromboxane), le PAF, les cytokines, chimiokines et l'endothéline." },
+      { id: "E", text: "L'inflammation bronchique constitue la principale cible thérapeutique actuelle de l'asthme." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "L'inflammation bronchique est le trait dominant de la maladie, quasi constante, quelle que soit la forme d'asthme ; c'est la principale cible thérapeutique actuelle. Cellules de l'inflammation : mastocytes et basophiles (cellules starter de la réaction allergique bronchique), éosinophiles PNE (cellule clé, libération de cytokines et protéines cytotoxiques MBP, ECP), macrophage alvéolaire (CPA), lymphocytes T CD4 (prédominance TH2), lymphocytes B (synthèse des IgE), plaquettes, PNN, cellules résidentes. Médiateurs : histamine (bronchoconstriction puissante), métabolites de l'acide arachidonique (constricteurs : LT, PG, TX), PAF, cytokines, chimiokines, facteurs chémotactiques, endothéline.",
+    trap: "Inflammation = trait dominant, cible thérapeutique ; cellules : mastocytes/basophiles, PNE (clé), macrophage, T (CD4 TH2), B (IgE) ; médiateurs : histamine, métabolites acide arachidonique, PAF, cytokines, chimiokines, endothéline."
+  },
+
+  /* ===== ast-06 : Physiopathologie - HRB et dysfonctionnement du SNA (choix multiples) ===== */
+  {
+    id: "ast-06",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant l'hyperréactivité bronchique (HRB) et le dysfonctionnement du système nerveux autonome (SNA) dans l'asthme, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'HRB est une réaction bronchique exagérée à type de bronchoconstriction lors de l'exposition à des stimuli physiques (froid, exercice), chimiques ou pharmacologiques." },
+      { id: "B", text: "Le système parasympathique (médiateur acétylcholine, récepteurs muscariniques) provoque la bronchoconstriction, avec une stimulation accrue chez l'asthmatique ; les anticholinergiques ont un intérêt thérapeutique." },
+      { id: "C", text: "Le système sympathique entraîne une bronchoconstriction via les récepteurs B2 et les B2-mimétiques n'ont aucun intérêt dans l'asthme." },
+      { id: "D", text: "Le dysfonctionnement du SNA aboutit à un déséquilibre en faveur du système bronchoconstricteur dans l'asthme." },
+      { id: "E", text: "Le système nerveux autonome comprend aussi le système NANC : bronchodilatateurs (VIP, NO) et bronchoconstricteurs (Substance P, neurokinines A et B, CGRP)." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "L'HRB est une réaction bronchique exagérée à type de bronchoconstriction lors de l'exposition à des stimuli physiques (froid et exercice), chimiques ou pharmacologiques (acétylcholine, histamine, prostaglandine...). Mécanismes : anomalie du muscle lisse bronchique, rôle de l'innervation, rôle de l'inflammation. Dysfonctionnement du SNA : parasympathique (acétylcholine, récepteurs muscariniques M2/M3++, bronchoconstriction, stimulation accrue chez l'asthmatique, intérêt des anticholinergiques) ; sympathique (catécholamines, récepteurs alpha et bêta, bronchodilatation via B2, dysfonctionnement de la stimulation B-adrénergique chez l'asthmatique, intérêt des B2-mimétiques, test de bronchodilatation et test de provocation d'HRB) ; NANC (bronchodilatateurs VIP, NO ; bronchoconstricteurs Substance P, neurokinines A et B, CGRP, régulation altérée par l'inflammation). Bronchodynamique dans l'asthme = déséquilibre en faveur du système bronchoconstricteur+++.",
+    trap: "HRB = réaction exagérée à stimuli (froid, exercice, acétylcholine, histamine) ; SNA : parasympathique = bronchoconstriction (acétylcholine, muscariniques), sympathique = bronchodilatation (B2, catécholamines), NANC (VIP/NO dilatateurs, Substance P/CGRP constricteurs) ; déséquilibre en faveur du constricteur+++."
+  },
+
+  /* ===== ast-07 : Signes cliniques et interrogation (choix multiples) ===== */
+  {
+    id: "ast-07",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant les signes cliniques et l'interrogatoire dans le diagnostic positif de l'asthme, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'interrogatoire recherche les antécédents (âge de début sujet jeune++, atopie personnelle/familiale : asthme, rhinite, rhinosinusite, conjonctivite, eczéma atopique), la profession et l'environnement." },
+      { id: "B", text: "Les signes fonctionnels incluent la dyspnée à type de pradypnée expiratoire (maître symptôme), la toux spasmodique souvent sifflante, les sifflements thoraciques et l'oppression thoracique." },
+      { id: "C", text: "Les symptômes sont récurrents avec périodes de rémission, surviennent le soir ou le petit matin, sont variables ou réversibles spontanément ou après traitement bronchodilatateur, et sont souvent précédés d'une rhinite." },
+      { id: "D", text: "Les symptômes de l'asthme sont déclenchés uniquement par l'effort physique ; les allergènes, les médicaments et les infections n'ont aucun rôle." },
+      { id: "E", text: "La crise d'asthme est souvent précédée d'une rhinite (prurit, rhinorrhée, éternuements, obstruction nasale)." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Interrogatoire : antécédents (âge de début sujet jeune++, atopie personnelle/familiale : asthme, rhinite et rhinosinusite, conjonctivite, eczéma atopique), profession (boulanger, pâtissier, professionnels de santé, coiffeurs, peintres, agents d'entretien), conditions et type d'habitat, environnement et climat. Signes fonctionnels : dyspnée à type de pradypnée expiratoire (maître symptôme, sensation de soif d'air, oppression thoracique, essoufflement), toux spasmodique souvent sifflante sèche au début puis productive (expectorations blanchâtres, perlées ou purulentes en cas de surinfection), sifflements thoraciques. Caractères : récurrents avec périodes de rémission, survenant le soir ou le petit matin, notion d'exposition à un facteur déclenchant++, variables ou réversibles spontanément ou après traitement bronchodilatateur, crise souvent précédée d'une rhinite. Facteurs déclenchants : contact allergénique, certains médicaments (B-bloquants, aspirine, AINS, colorants, conservateurs), facteurs physiques (vent, changements de température, humidité), effort physique, tabagisme passif, infection des VA, arrêt brutal du traitement de fond.",
+    trap: "Interrogatoire : antécédents (sujet jeune++, atopie), profession, environnement ; signes : dyspnée expiratoire (maître), toux sifflante, sifflements, oppression ; caractères : récurrents, soir/petit matin, réversibles après BD, précédés de rhinite ; déclencheurs : allergènes, médicaments (B-bloquants, aspirine, AINS), physique, effort, tabagisme passif, infections VA."
+  },
+
+  /* ===== ast-08 : Critères de gravité d'une crise d'asthme (choix multiples) ===== */
+  {
+    id: "ast-08",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant les critères de gravité d'une crise d'asthme (asthme aigu grave), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Une crise d'asthme légère se caractérise par une dyspnée à la marche, le patient peut s'allonger, parle par phrases, et une SpO2 > 95 %." },
+      { id: "B", text: "Une crise modérée se caractérise par une dyspnée en parlant assis, le patient parle par morceaux de phrases, est souvent agité, avec sibilants bruyants, FC augmentée, et une DEP après bronchodilatateur de 60 à 80 % du prédit/record personnel." },
+      { id: "C", text: "Une crise sévère se caractérise par une dyspnée au repos, le patient est penché en avant, parle par mots, est souvent agité, avec sibilants bruyants, FC > 120, et une DEP < 60 % du prédit/record personnel (ou réponse dure moins de 2 h)." },
+      { id: "D", text: "L'arrêt respiratoire imminent se traduit par des sibilants très bruyants et une tachycardie." },
+      { id: "E", text: "Une crise sévère associe notamment une fréquence respiratoire > 30/min, une SpO2 < 90 % et un DEP après bronchodilatateur < 60 % du prédit ou du record personnel." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Critères de gravité de l'asthme aigu grave : Légère = dyspnée à la marche, peut s'allonger, parle par phrases, peut être agité, FR augmentée, pas de mise en jeu des muscles accessoires, sibilants modérés expiratoires, FC < 100, DEP après bronchodilatateur > 80 %, SpO2 > 95 %. Modérée = dyspnée en parlant assis, parle par morceaux de phrases, souvent agité, FR augmentée, mise en jeu des muscles accessoires oui, sibilants bruyants, FC 100-120, DEP 60-80 %, SpO2 91-95 %. Sévère = dyspnée au repos, penché en avant, parle par mots, souvent agité, FR > 30, muscles accessoires oui, sibilants bruyants, FC > 120, DEP < 60 % (< 100 L/min chez l'adulte) ou réponse dure moins de 2 h, SpO2 < 90 %. Arrêt respiratoire imminent = confus, mouvements paradoxaux thoraco-abdominaux, absence de sibilants, bradycardie.",
+    trap: "Gravité : légère (phrases, DEP >95 %, SpO2 >95 %) ; modérée (morceaux de phrases, DEP 60-80 %, SpO2 91-95 %) ; sévère (mots, DEP <60 %, SpO2 <90 %) ; arrêt respiratoire imminent (confus, paradoxes, pas de sibilants, bradycardie)."
+  },
+
+  /* ===== ast-09 : Diagnostic positif - spirométrie et réversibilité (choix unique) ===== */
+  {
+    id: "ast-09",
+    courseId: "asthme",
+    type: "single",
+    question: "Concernant le diagnostic positif de l'asthme par l'exploration fonctionnelle respiratoire (spirométrie et test de réversibilité), quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "L'asthme se diagnostique uniquement par la radiographie thoracique, l'EFR n'étant pas utile." },
+      { id: "B", text: "L'EFR spirométrie est systématique chez tout asthmatique en période inter-critique ; elle confirme l'asthme avec un rapport VEMS/CVF inférieur à la limite inférieure de la normale (LIN), une cassure de la partie descendante de la courbe débit-volume, et une réversibilité du VEMS > 200 ml et > 12 % de la valeur initiale après bronchodilatateur." },
+      { id: "C", text: "L'asthme est une maladie restrictive avec un VEMS/CVF > 0,8 et une courbe débit-volume convexe." },
+      { id: "D", text: "Le test de réversibilité n'est indiqué qu'en cas d'asthme très sévère." },
+      { id: "E", text: "L'EFR est normale chez tous les asthmatiques et n'apporte aucune information." }
+    ],
+    answers: ["B"],
+    explanation: "L'EFR spirométrie + test de réversibilité est systématique chez tout asthmatique en période inter-critique. Elle permet de confirmer l'asthme, d'évaluer la sévérité et de suivre l'évolution. Aspect de la courbe débit-volume : rapport VEMS/CVF inférieur à la limite inférieure de la normale (LIN), cassure de la partie descendante de la courbe. Réversibilité : VEMS > 200 ml ET > 12 % de la valeur initiale après bronchodilatateur (P2-mimétiques CA).",
+    trap: "EFR systématique en inter-critique ; VEMS/CVF < LIN ; cassure courbe débit-volume ; réversibilité = VEMS > 200 ml et > 12 % après BD."
+  },
+
+  /* ===== ast-10 : Débimètre de pointe (DEP) (choix multiples) ===== */
+  {
+    id: "ast-10",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant le débimètre de pointe (DEP) dans le diagnostic et le suivi de l'asthme, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le DEP n'apporte aucune information sur l'asthme et n'est jamais utilisé." },
+      { id: "B", text: "Le DEP est le débit maximal instantané mesuré lors d'une expiration forcée, donne un aperçu du TVO et recherche sa variabilité ; c'est une mesure simple et réalisable à tout moment, exprimée en L/min, moins fiable que le VEMS." },
+      { id: "C", text: "Le DEP permet d'aider au diagnostic en mettant en évidence une variabilité (mesure 2x/j matin et soir pendant 2 semaines : asthme si variation journalière moyenne > 10 %) et une réversibilité sous P2-mimétiques (DEP > 60 L/min et > 20 % par rapport à la valeur initiale)." },
+      { id: "D", text: "Le DEP permet d'évaluer la sévérité d'une exacerbation et de suivre l'évolution de la maladie (auto-surveillance de l'asthmatique)." },
+      { id: "E", text: "Le DEP doit toujours être comparé aux valeurs théoriques de l'adulte en fonction de l'âge, du sexe et de la taille, et aux valeurs habituelles du malade." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Le débimètre de pointe (DEP) est le débit maximal instantané mesuré lors d'une expiration forcée ; il donne un aperçu du TVO et recherche sa variabilité, mesure simple et réalisable à tout moment exprimée en L/min, moins fiable que le VEMS. Il faut comparer les valeurs obtenues aux valeurs habituelles du malade et aux valeurs théoriques chez l'adulte en fonction de l'âge, du sexe et de la taille. Le DEP permet de : aider au diagnostic (variabilité : DEP 2x/j matin et soir pendant 2 semaines, asthme si variation journalière moyenne > 10 % ; réversibilité sous P2-mimétiques : DEP > 60 L/min et > 20 % par rapport à la valeur initiale), évaluer la sévérité d'une exacerbation et suivre l'évolution (auto-surveillance).",
+    trap: "DEP = débit maximal instantané expiration forcée, aperçu TVO, variabilité, moins fiable que VEMS ; variabilité >10 % (2x/j 2 semaines) ; réversibilité >60 L/min et >20 % ; évalue sévérité exacerbation et suivi ; comparer aux valeurs théoriques (âge, sexe, taille) et habituelles."
+  },
+
+  /* ===== ast-11 : Test d'hyperréactivité bronchique (HRB) (choix unique) ===== */
+  {
+    id: "ast-11",
+    courseId: "asthme",
+    type: "single",
+    question: "Concernant le test d'hyperréactivité bronchique (HRB) ou test de provocation bronchique non spécifique, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Le test d'HRB est l'examen de première intention pour diagnostiquer tous les asthmatiques." },
+      { id: "B", text: "Le test d'HRB est réservé à des situations particulières : asthme professionnel, asthme de sport, ou lorsqu'il n'y a pas d'obstruction bronchique constatée et que le diagnostic d'asthme doit être affirmé." },
+      { id: "C", text: "Le test d'HRB se réalise par inhalation d'un antibiotique à doses croissantes." },
+      { id: "D", text: "Le test d'HRB est positif si le VEMS augmente de plus de 20 % après l'agent bronchoconstricteur." },
+      { id: "E", text: "Le test d'HRB est contre-indiqué chez tous les patients asthmatiques." }
+    ],
+    answers: ["B"],
+    explanation: "Le test d'hyperréactivité bronchique (HRB) ou test de provocation bronchique non spécifique est réservé à des situations particulières : asthme professionnel, asthme de sport (asthme chez l'athlète), ou lorsqu'il n'y a pas d'obstruction bronchique constatée et que le diagnostic d'asthme doit être affirmé. Technique : stimulation des bronches par inhalation de concentrations progressivement croissantes d'un agent pharmacologique bronchoconstricteur (dérivé de l'acétylcholine = méthacoline ou histamine ; dans certains cas l'effort par temps froid et sec peut remplacer l'inhalation de méthacoline). Résultats : chute du VEMS de plus de 20 % pour une faible dose d'agent bronchoconstricteur affirme l'HRB et affirme l'asthme.",
+    trap: "HRB = situations particulières (asthme professionnel, sport, pas d'obstruction) ; méthacoline/histamine ; positif si chute VEMS > 20 % pour faible dose."
+  },
+
+  /* ===== ast-12 : Autres examens paracliniques (choix multiples) ===== */
+  {
+    id: "ast-12",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant les autres examens paracliniques de l'asthme, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La numération formule sanguine (NFS) peut montrer une hyperéosinophilie suggestive d'allergie (non spécifique) ou une neutrophilie suggestive d'infection." },
+      { id: "B", text: "La vitesse de sédimentation (VS) très élevée peut être suggestive d'une vascularite (Churg et Strauss)." },
+      { id: "C", text: "Les gaz de sang permettent de détecter une éventuelle insuffisance respiratoire (forme modérée à sévère)." },
+      { id: "D", text: "La radiographie thoracique est systématique au bilan initial de l'asthme ; elle est normale ou montre une distension thoracique +/- hyperclarté importante (asthme chronique), montre des complications mécaniques (pneumomédiastin, pneumothorax) et élimine certains diagnostics différentiels." },
+      { id: "E", text: "Les gaz de sang sont toujours normaux chez l'asthmatique, même en crise sévère." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "Autres examens paracliniques : NFS (hyperéosinophilie+++ suggestive d'allergie, non spécifique, ou neutrophilie suggestive d'infection), VS (très élevée, suggestive de vascularite de Churg et Strauss), gaz de sang (détecter une éventuelle insuffisance respiratoire, forme modérée à sévère), radiographie thoracique (systématique au bilan initial, normale ou distension thoracique +/- hyperclarté importante asthme chronique, montre des complications mécaniques : pneumomédiastin, pneumothorax, élimine certains diagnostics différentiels).",
+    trap: "NFS (hyperéosinophilie+++ allergie, neutrophilie infection) ; VS (vascularite Churg-Strauss) ; gaz de sang (IRC modérée/sévère) ; radio thorax (systématique, normale/distension/hyperclarté, complications mécaniques, élimine DD)."
+  },
+
+  /* ===== ast-13 : Diagnostic différentiel (choix multiples, 3 réponses) ===== */
+  {
+    id: "ast-13",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant le diagnostic différentiel de l'asthme, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le diagnostic différentiel de l'asthme inclut le syndrome de toux des voies aériennes supérieures, la dysfonction des cordes vocales, le syndrome d'hyperventilation, la BPCO, les DDB/mucoviscidose, les bronchiolites obstructives, le corps étranger, la tumeur trachéale ou bronchique et l'insuffisance cardiaque." },
+      { id: "B", text: "La mucoviscidose et la BPCO ne font jamais partie du diagnostic différentiel de l'asthme." },
+      { id: "C", text: "Le syndrome de toux des VAS, la dysfonction des cordes vocales et le syndrome d'hyperventilation sont des diagnostics différentiels de l'asthme." },
+      { id: "D", text: "L'insuffisance cardiaque et la tumeur trachéale ou bronchique peuvent mimiquer un asthme et figurent dans le diagnostic différentiel." },
+      { id: "E", text: "L'asthme n'a aucun diagnostic différentiel car ses symptômes sont spécifiques." }
+    ],
+    answers: ["A", "C", "D"],
+    explanation: "Le diagnostic différentiel de l'asthme inclut : syndrome de toux des voies aériennes supérieures, dysfonction des cordes vocales, syndrome d'hyperventilation, BPCO, DDB/mucoviscidose, bronchiolites obstructives, corps étranger, tumeur trachéale ou bronchique, insuffisance cardiaque.",
+    trap: "DD : toux VAS, dysfonction cordes vocales, hyperventilation, BPCO, DDB/muco, bronchiolites obstructives, corps étranger, tumeur trachéale/bronchique, insuffisance cardiaque."
+  },
+
+  /* ===== ast-14 : Classification de la sévérité GINA 2017-2024 (choix multiples) ===== */
+  {
+    id: "ast-14",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant la classification de la sévérité de l'asthme selon GINA 2017-2024, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La sévérité de l'asthme n'est plus évaluée d'emblée en fonction de la fréquence des symptômes, mais en fonction de la charge thérapeutique qu'il a été nécessaire d'instaurer pour contrôler l'asthme." },
+      { id: "B", text: "L'évaluation de la sévérité se fait rétrospectivement selon le niveau du traitement requis pour contrôler les symptômes et les exacerbations." },
+      { id: "C", text: "Asthme léger : asthme contrôlé avec le traitement Step 1 ou Step 2." },
+      { id: "D", text: "Asthme modéré : asthme contrôlé avec le traitement Step 3." },
+      { id: "E", text: "La sévérité de l'asthme se juge uniquement sur la fréquence des symptômes diurnes, indépendamment du traitement." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "La sévérité de l'asthme n'est plus évaluée d'emblée en fonction de la fréquence des symptômes mais en fonction de la charge thérapeutique qu'il a été nécessaire d'instaurer pour contrôler l'asthme. L'évaluation se fait rétrospectivement selon le niveau du traitement requis pour contrôler les symptômes et les exacerbations (GINA 2017-2024) : asthme léger = asthme contrôlé avec Step 1 ou Step 2 ; asthme modéré = asthme contrôlé avec Step 3 ; asthme sévère = asthme nécessitant le recours au Step 4 ou Step 5 pour éviter qu'il soit non contrôlé, ou asthme restant incontrôlé malgré ce palier thérapeutique.",
+    trap: "Sévérité = charge thérapeutique pour contrôler (évaluation rétrospective) ; léger = Step 1-2, modéré = Step 3, sévère = Step 4-5 ou incontrôlé malgré Step 4-5."
+  },
+
+  /* ===== ast-15 : Traitement de fond - buts et non pharmacologiques (choix multiples) ===== */
+  {
+    id: "ast-15",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant les buts et les moyens non pharmacologiques du traitement de l'asthme, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les buts du traitement sont de contrôler les symptômes, maintenir un niveau d'activité normal, réduire le risque d'exacerbations, préserver la fonction respiratoire, éviter les effets secondaires des traitements et améliorer la qualité de vie." },
+      { id: "B", text: "Le traitement non pharmacologique inclut le contrôle de l'environnement (éviction de l'exposition professionnelle, des allergènes, de la pollution, de la fumée du tabac), l'éviction de l'obésité, le contrôle des facteurs favorisants et des comorbidités (médicaments bétabloquants/AINS/aspirine, rhinite/sinusite, RGO, SAOS, obésité, infections respiratoires), la kinésithérapie respiratoire, la réhabilitation respiratoire et l'oxygénothérapie au long court, et les vaccinations antigrippale et anti-pneumococcique." },
+      { id: "C", text: "Le contrôle de l'environnement et l'éviction des facteurs favorisants n'ont aucun impact sur l'asthme." },
+      { id: "D", text: "Les vaccinations antigrippale et anti-pneumococcique font partie du traitement non pharmacologique." },
+      { id: "E", text: "Le contrôle de l'environnement, l'éviction des allergènes et des irritants, ainsi que les vaccinations font partie du traitement non pharmacologique de l'asthme." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Buts du traitement : contrôler les symptômes, maintenir un niveau d'activité normal, réduire le risque d'exacerbations, préserver la fonction respiratoire, éviter les effets secondaires des traitements, améliorer la qualité de vie. Moyens non pharmacologiques : contrôle de l'environnement (éviction exposition professionnelle, allergènes, pollution, fumée du tabac), éviction de l'obésité (hygiène de vie), contrôle des facteurs favorisants et comorbidités (médicaments : bétabloquants, AINS, aspirine ; rhinite/sinusite, RGO, SAOS, obésité, infections respiratoires), kinésithérapie respiratoire, réhabilitation respiratoire et oxygénothérapie au long court, vaccinations antigrippale et anti-pneumococcique.",
+    trap: "Buts : contrôler symptômes, activité normale, réduire exacerbations, préserver fonction respiratoire, éviter effets secondaires, améliorer QV ; non pharmacologique : éviction environnement/allergènes/tabac, obésité, facteurs favorisants+comorbidités, kiné respiratoire, réhabilitation, O2 long court, vaccinations grippale+pneumocoque."
+  },
+
+  /* ===== ast-16 : Corticostéroïdes inhalés (CSI) (choix multiples) ===== */
+  {
+    id: "ast-16",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant les corticostéroïdes inhalés (CSI) dans le traitement de l'asthme, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les CSI sont le traitement anti-inflammatoire le plus efficace de l'asthme." },
+      { id: "B", text: "Les CSI existent sous forme d'aérosol doseur et d'inhalateur de poudre sèche ; ils ne doivent pas être utilisés en nébulisation." },
+      { id: "C", text: "Les effets secondaires locaux incluent la mycose buccale et la dysphonie, prévenus par le rinçage buccal et le brossage des dents après inhalation." },
+      { id: "D", text: "Les doses faibles sont par exemple béclométhasone 2000-5000 µg/j, budésonide 1000-2500 µg/j, fluticasone 2000-4000 µg/j." },
+      { id: "E", text: "Les CSI existent aussi en association fixe avec un B2-mimétique : formotérol-budésonide (Symbicort), salmétérol-fluticasone (SAFLU), formotérol-béclométasone (Foster)." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Corticostéroïdes inhalés (CSI) : traitement anti-inflammatoire le plus efficace de l'asthme. Galénique : aérosol doseur, inhalateur de poudre sèche (existent en nébulisation mais ne doivent pas être utilisés sous cette voie). Molécules : béclométhasone, budésonide, fluticasone. Effets secondaires locaux : mycose buccale, dysphonie (prévenus par rinçage buccal et brossage des dents après inhalation). Doses : faibles (béclométhasone 200-500 µg/j, budésonide 100-250 µg/j, fluticasone 200-400 µg/j), modérées, élevées. Présentations en association : formotérol-budésonide (Symbicort), salmétérol-fluticasone (SAFLU), formotérol-béclométasone (Foster).",
+    trap: "CSI = traitement anti-inflammatoire le plus efficace ; aérosol doseur + poudre sèche (pas nébulisation) ; effets locaux mycose/dysphonie prévenus par rinçage buccal ; doses faibles/élevées ; associations CSI+B2-mimétique (Symbicort, SAFLU, Foster)."
+  },
+
+  /* ===== ast-17 : Bronchodilatateurs B2-mimétiques (choix multiples) ===== */
+  {
+    id: "ast-17",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant les bronchodilatateurs B2-mimétiques dans l'asthme, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les B2-mimétiques à courte durée d'action (BCDA : salbutamol, terbutaline) sont le traitement de secours pour les symptômes et la prévention de l'asthme d'effort." },
+      { id: "B", text: "Les B2-mimétiques à longue durée d'action (BOLA : salmétérol, formotérol) sont toujours utilisés en association avec un CSI ; l'utilisation d'un BOLA seul augmente le risque de décès." },
+      { id: "C", text: "Les B2-mimétiques sont utilisés par voie inhalée (aérosol doseur, inhalateur de poudre sèche, nébulisation ; rarement voie IM)." },
+      { id: "D", text: "Les effets secondaires des B2-mimétiques incluent la tachycardie, les tremblements, les céphalées et les crampes." },
+      { id: "E", text: "Les BCDA sont réservés uniquement au traitement de fond et ne servent jamais de secours." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "Bronchodilatateurs B2-mimétiques (voie inhalée) : BCDA à courte durée d'action (salbutamol, terbutaline) = traitement de secours pour les symptômes et prévention de l'asthme d'effort ; BOLA à longue durée d'action (salmétérol, formotérol) = TOUJOURS en association avec un CSI, l'utilisation d'un BOLA seul augmente le risque de décès. Galénique : aérosol doseur, inhalateur de poudre sèche, nébulisation, rarement voie IM. Effets secondaires : tachycardie, tremblements, céphalées, crampes.",
+    trap: "BCDA (salbutamol, terbutaline) = secours + prévention asthme d'effort ; BOLA (salmétérol, formotérol) = toujours avec CSI (BOLA seul = risque de décès++) ; inhalation (AD, IPS, nébulisation) ; effets secondaires (tachycardie, tremblements, céphalées, crampes)."
+  },
+
+  /* ===== ast-18 : Anticholinergiques et théophylline (choix unique) ===== */
+  {
+    id: "ast-18",
+    courseId: "asthme",
+    type: "single",
+    question: "Concernant les anticholinergiques et la théophylline dans le traitement de l'asthme, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Les anticholinergiques et la théophylline sont le traitement de fond de première intention de tout asthmatique." },
+      { id: "B", text: "Les anticholinergiques (ipratropium) sont utilisés en association avec un BCDA en cas d'asthme aigu grave (AAG) ; la théophylline (voie orale, injectable) a des effets secondaires incluant troubles digestifs, troubles du rythme cardiaque et convulsions en cas de surdosage." },
+      { id: "C", text: "La théophylline est exclusivement utilisée en nébulisation." },
+      { id: "D", text: "Les anticholinergiques provoquent systématiquement une bronchoconstriction et sont contre-indiqués dans l'asthme." },
+      { id: "E", text: "Les anticholinergiques et la théophylline n'ont aucun effet secondaire." }
+    ],
+    answers: ["B"],
+    explanation: "Anticholinergiques (ipratropium, voie inhalée, nébulisation, spray) : utilisés en association avec un BCDA en cas d'asthme aigu grave (AAG) ; effets secondaires : sécheresse buccale, tachycardie. Théophylline (voie orale, injectable) : effets secondaires incluant troubles digestifs, troubles du rythme cardiaque et convulsions en cas de surdosage.",
+    trap: "Anticholinergiques (ipratropium) = en association avec BCDA en cas d'AAG ; théophylline (orale/injectable) = effets secondaires (troubles digestifs, rythme cardiaque, convulsions surdosage)."
+  },
+
+  /* ===== ast-19 : Biothérapie et immunothérapie spécifique (choix multiples) ===== */
+  {
+    id: "ast-19",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant la biothérapie et l'immunothérapie spécifique dans l'asthme, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les biothérapies de l'asthme sévère comprennent les anti-IgE (omalizumab) et les anti-IL5 (mépolizumab)." },
+      { id: "B", text: "La biothérapie inclut l'anti-IgE (omalizumab/Xolair) et l'anti-IL5 (mépolizumab), réservée à l'asthme sévère de stade 4 (CSI+B2-mimétique à forte dose) chez des patients asthmatiques de plus de 12 ans." },
+      { id: "C", text: "L'immunothérapie spécifique (désensibilisation) est indiquée dans l'asthme allergique léger, chez un patient jeune, monosensibilisé, et consiste à administrer par injection ou par voie orale de petites quantités croissantes d'allergènes pour accoutumer l'organisme et le rendre tolérant." },
+      { id: "D", text: "La thermoplastie bronchique est envisagée en cas d'asthme avec remodelage bronchique." },
+      { id: "E", text: "Le traitement de l'asthme ne fait jamais appel à des biothérapies ni à l'immunothérapie." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "Autres traitements : biothérapie (anti-IgE++ = omalizumab/Xolair, anti-IL5 = mépolizumab) pour l'asthme sévère de stade 4 (CSI+B2-mimétique à forte dose) chez des patients asthmatiques de plus de 12 ans ; immunothérapie spécifique (désensibilisation) dans l'asthme allergique léger, chez un patient jeune, monosensibilisé, consistant à administrer par injection ou par voie orale de petites quantités croissantes d'allergènes pour accoutumer l'organisme et le rendre tolérant ; thermoplastie bronchique en cas d'asthme avec remodelage bronchique.",
+    trap: "Biothérapie : anti-IgE (omalizumab/Xolair), anti-IL5 (mépolizumab), asthme sévère stade 4 (CSI+B2 forte dose), >12 ans ; immunothérapie spécifique : asthme allergique léger, jeune, monosensibilisé, désensibilisation ; thermoplastie bronchique : remodelage bronchique."
+  },
+
+  /* ===== ast-20 : Traitement de fond initial GINA 2024 (choix multiples) ===== */
+  {
+    id: "ast-20",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant le traitement de fond initial de l'asthme selon GINA 2024, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le traitement de fond initial est identique pour tous les patients, quel que soit le palier." },
+      { id: "B", text: "GINA 2024 propose deux options : option 1 (préférable si le patient est susceptible de mal observer le traitement de fond quotidien) avec traitement de fond + traitement de secours (CSI-formotérol comme traitement de secours réduisant le risque d'exacerbations par rapport au traitement de secours par SABA seul), et option 2 avec traitement de fond et autre traitement de secours." },
+      { id: "C", text: "L'association de CSI + formotérol à dose faible est utilisée aux paliers 1 et 2, et le traitement de secours est l'association CSI-formotérol à la demande." },
+      { id: "D", text: "Le cycle d'évaluation du patient asthmatique inclut la confirmation du diagnostic, le contrôle des symptômes et des facteurs de risque modifiables, les comorbidités, la technique d'inhalation et l'observance, les préférences et objectifs du patient." },
+      { id: "E", text: "Avant d'envisager un schéma avec traitement de secours par SABA, il faut évaluer l'observance du traitement de fond quotidien." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Traitement de fond initial (GINA 2024) : deux options. Option 1 (préférable si le patient est susceptible de mal observer le traitement de fond quotidien) : traitement de fond + traitement de secours, le CSI-formotérol comme traitement de secours réduit le risque d'exacerbations par rapport au traitement de secours par SABA seul. Option 2 : traitement de fond et autre traitement de secours ; avant d'envisager un schéma avec traitement de secours par SABA, il faut évaluer l'observance du traitement de fond quotidien. L'association de CSI + formotérol à dose faible est utilisée aux paliers 1 et 2, avec traitement de secours par CSI-formotérol à la demande. Cycle d'évaluation : confirmation du diagnostic nécessaire, contrôle des symptômes et facteurs de risque modifiables, comorbidités, technique d'inhalation et observance, préférences et objectifs du patient (et des parents).",
+    trap: "GINA 2024 : option 1 (si mauvaise observance quotidienne) avec CSI-formotérol secours réduit exacerbations vs SABA ; option 2 ; association CSI+formotérol faible dose paliers 1-2 ; secours = CSI-formotérol à la demande ou SABA ; avant schéma SABA secours = évaluer l'observance ; cycle d'évaluation = diagnostic, contrôle, comorbidités, technique inhalation, observance, préférences."
+  },
+
+  /* ===== ast-21 : Évaluation du contrôle de l'asthme (choix multiples) ===== */
+  {
+    id: "ast-21",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant l'évaluation du contrôle de l'asthme selon GINA, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le contrôle de l'asthme s'évalue à la fois sur le contrôle des symptômes et sur les facteurs de risque (exacerbations, fonction respiratoire, effets indésirables...)." },
+      { id: "B", text: "Le contrôle des symptômes s'évalue sur les 12 derniers mois." },
+      { id: "C", text: "Au cours des 4 dernières semaines, les 4 items évalués sont : symptômes diurnes plus de 2 fois/semaine, réveil nocturne dû à l'asthme, besoin d'un traitement aigu plus de 2 fois/semaine et limitation de l'activité due à l'asthme." },
+      { id: "D", text: "L'asthme est bien contrôlé si aucun des 4 items n'est présent, partiellement contrôlé si 1 à 2 items sont présents, et mal contrôlé si 3 à 4 items sont présents." },
+      { id: "E", text: "La fonction respiratoire doit être mesurée avant le début du traitement, 3 à 6 mois plus tard, puis régulièrement (par exemple au moins une fois par an pour la plupart des patients)." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Contrôle de l'asthme : évaluer à la fois le contrôle des symptômes et les facteurs de risque. Évaluez le contrôle des symptômes au cours des 4 dernières semaines ; identifiez les facteurs de risque modifiables d'évolution défavorable ; mesurez la fonction respiratoire avant le début du traitement, 3 à 6 mois plus tard, puis régulièrement (par exemple au moins une fois par an pour la plupart des patients). Degré de contrôle des symptômes asthmatiques (4 dernières semaines) : symptômes diurnes plus de 2 fois/semaine ? réveil nocturne par l'asthme ? besoin d'un traitement aigu plus de 2 fois/semaine ? limitation de l'activité due à l'asthme ? Bien contrôlé = aucun des items ; partiellement contrôlé = 1-2 items ; mal contrôlé = 3-4 items.",
+    trap: "Contrôle = contrôle des symptômes (4 dernières semaines) + facteurs de risque ; 4 items : diurne >2x/sem, réveil nocturne, traitement aigu >2x/sem, limitation activité ; 0 item = bien contrôlé, 1-2 = partiellement contrôlé, 3-4 = mal contrôlé ; EFR avant traitement, 3-6 mois plus tard, puis ≥1x/an."
+  },
+
+  /* ===== ast-22 : Traitement de la crise d'asthme non sévère (choix multiples) ===== */
+  {
+    id: "ast-22",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant le traitement de la crise d'asthme non sévère, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La première étape consiste à administrer 2 à 4 bouffées/20 min de B2-mimétiques pendant la première heure, puis à réévaluer le patient." },
+      { id: "B", text: "En cas de bonne réponse (disparition ou diminution importante des symptômes, DEP > 80 % du théorique ou meilleure valeur du patient), il faut immédiatement hospitaliser tous les patients en réanimation." },
+      { id: "C", text: "En cas de bonne réponse, on poursuit les B2-mimétiques (2 bouffées/3-4 h pendant 24 h, puis 2 bouffées 4 fois/jour pendant 2-3 jours) avec une consultation spécialisée par la suite." },
+      { id: "D", text: "En cas de réponse incomplète (crise modérée : diminution insuffisante des symptômes, DEP 60-80 % du théorique), on ajoute une corticothérapie orale 0,5-1 mg/kg/j (enfant 1-2 mg/kg/j) et des B2-mimétiques (4 bouffées/30-60 min), avec une consultation spécialisée par la suite." },
+      { id: "E", text: "En cas de mauvaise réponse (crise sévère : persistance ou aggravation des symptômes, DEP < 60 % du théorique), on ajoute une corticothérapie orale 0,5-1 mg/kg/j (enfant 1-2 mg/kg/j) et des B2-mimétiques (6-8 bouffées/30-60 min), avec une consultation spécialisée en urgence et +/- hospitalisation." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Crise d'asthme non sévère : 2 à 4 bouffées/20 min de B2-mimétiques la 1ère heure, puis réévaluation. Bonne réponse = crise légère : disparition ou diminution importante des symptômes > 4 h, DEP > 80 % du théorique ou meilleure valeur du patient ; poursuivre les B2-mimétiques (2 bouffées/3-4 h pendant 24 h puis 2 bouffées 4 fois/jour pendant 2-3 jours) et consultation spécialisée par la suite. Réponse incomplète = crise modérée : diminution insuffisante des symptômes, DEP 60-80 % du théorique ; corticothérapie orale 0,5-1 mg/kg/j (enfant 1-2 mg/kg/j) + B2-mimétiques 4 bouffées/30-60 min ; consultation spécialisée par la suite. Mauvaise réponse = crise sévère : persistance ou aggravation des symptômes, DEP < 60 % du théorique ; corticothérapie orale 0,5-1 mg/kg/j (enfant 1-2 mg/kg/j) + B2-mimétiques 6-8 bouffées/30-60 min ; consultation spécialisée en urgence +/- hospitalisation.",
+    trap: "Crise non sévère : 2-4 bouffées/20 min de B2-mimétiques la 1ère heure puis réévaluation ; bonne réponse = DEP >80 % (poursuite B2, consultation) ; réponse incomplète = DEP 60-80 % (CS orale + 4 bouffées/30-60 min) ; mauvaise réponse = DEP <60 % (CS orale + 6-8 bouffées/30-60 min, urgence +/- hospitalisation)."
+  },
+
+  /* ===== ast-23 : Crise d'asthme sévère / asthme aigu grave (choix multiples) ===== */
+  {
+    id: "ast-23",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant la prise en charge de la crise d'asthme sévère (asthme aigu grave), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "En cas de crise d'asthme sévère, le transfert dans une unité de soins intensifs (USI) doit être organisé d'emblée, mais sans retarder la mise en place du traitement d'urgence." },
+      { id: "B", text: "Devant une crise sévère, il faut différer tout traitement d'urgence jusqu'à l'admission en USI." },
+      { id: "C", text: "Le traitement d'urgence associe une oxygénothérapie à haut débit, des B2-mimétiques nébulisés à haute dose et un anticholinergique (ipratropium) en association, ainsi que des corticoïdes systémiques précoces." },
+      { id: "D", text: "Les antibiotiques ne sont pas systématiques ; ils ne sont envisagés qu'en cas de surinfection bactérienne documentée ou suspectée." },
+      { id: "E", text: "La corticothérapie systémique doit être administrée précocement et la réponse au traitement doit être réévaluée régulièrement (clinique, SpO2, DEP, gaz du sang si besoin)." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "En cas de crise d'asthme sévère, le transfert dans une unité de soins intensifs (USI) est à organiser d'emblée, mais sans retarder la mise en place du traitement d'urgence. Le traitement d'urgence associe une oxygénothérapie à haut débit, des B2-mimétiques nébulisés à haute dose et un anticholinergique (ipratropium) en association, ainsi que des corticoïdes systémiques précoces. Les antibiotiques ne sont pas systématiques (surinfection bactérienne documentée ou suspectée). La réponse au traitement est réévaluée régulièrement (clinique, SpO2, DEP, gaz du sang si besoin).",
+    trap: "Crise sévère : transfert USI d'emblée SANS retarder le traitement d'urgence ; O2 haut débit + B2-mimétiques nébulisés + ipratropium + corticoïdes systémiques précoces ; pas d'antibiotiques systématiques ; réévaluation régulière."
+  },
+
+  /* ===== ast-24 : Surveillance du traitement et éducation thérapeutique (choix multiples) ===== */
+  {
+    id: "ast-24",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant la surveillance du traitement et l'éducation thérapeutique dans l'asthme, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "À chaque consultation, le traitement doit être évalué : vérification de l'observance (discussion avec empathie et non menaçante), vérification de la technique d'utilisation des dispositifs d'inhalation, recherche d'effets secondaires liés au traitement et vérification de la compréhension du plan d'action." },
+      { id: "B", text: "La vérification de l'observance se fait sur un ton menaçant afin de responsabiliser le patient." },
+      { id: "C", text: "L'éducation thérapeutique inclut l'éducation sur l'utilisation correcte des dispositifs d'inhalation, l'encouragement de l'adhésion aux médicaments et aux rendez-vous, et l'information sur l'asthme." },
+      { id: "D", text: "L'auto-gestion repose sur un plan d'action anti-asthmatique écrit + carnet de bord : comment gérer son traitement de secours et de fond, quand et comment appeler le médecin, reconnaître une situation d'urgence, protocole d'auto-traitement de recours d'urgence/corticothérapie orale, et quand et comment se rendre aux urgences." },
+      { id: "E", text: "L'éducation thérapeutique doit permettre au patient de reconnaître une situation d'urgence et de savoir quand et comment se rendre aux urgences." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Surveillance du traitement à chaque consultation : vérification de l'observance (discussion avec empathie et non menaçante), vérification de la technique d'utilisation des dispositifs d'inhalation, recherche d'effets secondaires liés au traitement, vérification de la compréhension du plan d'action. Éducation thérapeutique : éducation sur l'utilisation correcte des dispositifs d'inhalation ; encouragement de l'adhésion aux médicaments et aux rendez-vous ; information sur l'asthme ; auto-gestion par un plan d'action anti-asthmatique écrit + carnet de bord : comment gérer son traitement de secours et de fond, quand et comment appeler le médecin, reconnaître une situation d'urgence, protocole d'auto-traitement de recours d'urgence/CS orale, quand et comment se rendre aux urgences.",
+    trap: "Surveillance à chaque consultation : observance (empathie, non menaçant), technique d'inhalation, effets secondaires, compréhension du plan d'action ; éducation : bons gestes d'inhalation, adhésion, information, plan d'action écrit + carnet de bord, reconnaître l'urgence."
+  },
+
+  /* ===== ast-25 : Stepping up / stepping down (choix multiples, 3 réponses) ===== */
+  {
+    id: "ast-25",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant l'évaluation de la réponse et l'ajustement du traitement de fond (stepping up / stepping down), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Une augmentation de palier (stepping up) peut être envisagée si les symptômes et/ou les exacerbations persistent malgré 2-3 mois de traitement de fond." },
+      { id: "B", text: "Avant toute augmentation, il faut vérifier la technique d'inhalation, l'observance, les comorbidités et les facteurs de risque." },
+      { id: "C", text: "L'augmentation de palier doit être décidée systématiquement toutes les semaines, sans vérifier l'observance." },
+      { id: "D", text: "Une diminution d'un palier (stepping down) est formellement interdite, même lorsque les symptômes sont bien contrôlés depuis 2-3 mois." },
+      { id: "E", text: "L'objectif est d'obtenir un traitement minimal efficace pour contrôler les symptômes et les exacerbations tout en minimisant les effets secondaires." }
+    ],
+    answers: ["A", "B", "E"],
+    explanation: "Évaluation de la réponse et ajustement du traitement : envisagez l'augmentation (stepping up) si les symptômes et/ou les exacerbations persistent malgré 2-3 mois de traitement de fond ; mais avant tout, vérifier la technique d'inhalation, l'observance, les comorbidités et les facteurs de risque. Envisagez une diminution d'un palier (stepping down) si les symptômes sont bien contrôlés depuis 2-3 mois. Objectif : traitement minimal efficace pour contrôler les symptômes et les exacerbations tout en minimisant les effets secondaires.",
+    trap: "Stepping up : symptômes/exacerbations malgré 2-3 mois de traitement de fond, après avoir vérifié technique d'inhalation, observance, comorbidités et FDR ; stepping down : si bien contrôlé depuis 2-3 mois ; objectif = traitement minimal efficace, effets secondaires minimisés."
+  },
+
+  /* ===== ast-26 : Évolution et complications (choix multiples) ===== */
+  {
+    id: "ast-26",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant l'évolution et les complications de l'asthme, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'évolution peut se faire vers une stabilisation avec disparition des symptômes et amélioration ou au moins stabilisation de la fonction respiratoire (DEP, VEMS)." },
+      { id: "B", text: "L'asthme évolue toujours vers la guérison complète et ne comporte jamais de risque de décès." },
+      { id: "C", text: "Les crises peuvent être de sévérité variable jusqu'à l'asthme aigu grave (AAG)." },
+      { id: "D", text: "Les complications aiguës incluent les surinfections virales ou bactériennes et le pneumothorax ; les complications tardives incluent l'insuffisance respiratoire chronique et le handicap respiratoire ; il existe aussi des complications iatrogènes (corticoïdes++)." },
+      { id: "E", text: "L'asthme peut être responsable de décès." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Évolution et complications de l'asthme : stabilisation avec disparition des symptômes et amélioration ou au moins stabilisation de la fonction respiratoire (DEP, VEMS) ; crises de sévérité variable jusqu'à l'asthme aigu grave (AAG) ; complications aiguës : surinfections virales ou bactériennes, pneumothorax ; complications tardives : insuffisance respiratoire chronique, handicap respiratoire ; complications iatrogènes (corticoïdes++) ; décès.",
+    trap: "Évolution : stabilisation possible ; crises de sévérité variable jusqu'à l'AAG ; complications aiguës (surinfection, pneumothorax), tardives (IRC, handicap respiratoire), iatrogènes (corticoïdes++) ; décès possible."
+  },
+
+  /* ===== ast-27 : Asthme d'effort et asthme à l'aspirine (choix multiples) ===== */
+  {
+    id: "ast-27",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant l'asthme d'effort et l'asthme à l'aspirine, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'asthme d'effort correspond à un rétrécissement transitoire des voies aériennes survenant après ou pendant l'effort, s'observant surtout chez l'enfant et les athlètes." },
+      { id: "B", text: "L'asthme à l'aspirine touche typiquement l'enfant prépubère et se caractérise par une intolérance aux bêtabloquants." },
+      { id: "C", text: "L'asthme à l'aspirine (syndrome de Fernand Widal) est évoqué devant la triade classique : asthme tardif (40-50 ans) sévère et difficile à contrôler, intolérance à l'aspirine ou à d'autres AINS, polypose naso-sinusienne." },
+      { id: "D", text: "L'asthme à l'aspirine fait partie des allergies médicamenteuses ; l'aspirine et les AINS sont des facteurs déclenchants à rechercher." },
+      { id: "E", text: "Les B2-mimétiques à courte durée d'action sont utilisés dans la prévention de l'asthme d'effort." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Asthme d'effort : rétrécissement transitoire des voies aériennes survenant après ou pendant l'effort, s'observant surtout chez l'enfant+++ et les athlètes ; les B2-mimétiques à courte durée d'action sont utilisés dans la prévention de l'asthme d'effort. Asthme à l'aspirine (syndrome de Fernand Widal) : évoqué devant la triade classique = asthme tardif (40-50 ans), sévère et difficile à contrôler ; intolérance à l'aspirine ou à d'autres AINS ; polypose naso-sinusienne. L'aspirine et les AINS font partie des allergies médicamenteuses et des facteurs déclenchants.",
+    trap: "Asthme d'effort = rétrécissement transitoire des VA après/pendant l'effort, surtout enfant+++ et athlètes, prévention par BCDA ; Fernand Widal = triade : asthme tardif 40-50 ans sévère, intolérance aspirine/AINS, polypose naso-sinusienne."
+  },
+
+  /* ===== ast-28 : ABPA et vascularite de Churg-Strauss (choix multiples) ===== */
+  {
+    id: "ast-28",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant l'aspergillose bronchopulmonaire allergique (ABPA) et la vascularite de Churg-Strauss, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'ABPA et la vascularite de Churg-Strauss sont des formes d'asthme léger, rarement corticodépendantes." },
+      { id: "B", text: "L'ABPA est une forme d'asthme très sévère, corticodépendant, avec bouchons muqueux caractéristiques de couleur marron-noire et hémoptysie." },
+      { id: "C", text: "L'ABPA associe un test cutané à l'Aspergillus fumigatus positif (sensibilité de 90 % des ABPA), une sérologie aspergillaire positive, des IgE spécifiques anti-aspergillaires et des IgE totales élevées, une hyperéosinophilie sanguine, et une TDM thoracique montrant des DDB proximales avec impactions mucoïdes." },
+      { id: "D", text: "L'asthme associé à la vascularite de Churg-Strauss est une forme d'asthme sévère, corticodépendant, hyperéosinophilique, associé à une vascularite multi-systémique nécrosante des petits vaisseaux (angéite granulomateuse)." },
+      { id: "E", text: "La vascularite de Churg-Strauss est une angéite granulomateuse ; une VS très élevée peut être suggestive de cette vascularite." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Asthme aspergillaire = aspergillose bronchopulmonaire allergique (ABPA) : forme d'asthme très sévère, corticodépendant ; bouchons muqueux caractéristiques de couleur marron-noire, hémoptysie ; test cutané à l'Aspergillus fumigatus positif (sensibilité de 90 % des ABPA), sérologie aspergillaire positive, IgE spécifiques anti-aspergillaires et IgE totales élevées, hyperéosinophilie sanguine ; TDM thoracique : DDB proximales avec impactions mucoïdes. Asthme et vascularite : angéite granulomateuse de Churg et Strauss = forme d'asthme sévère, corticodépendant, hyperéosinophilique ; vascularite multi-systémique nécrosante des petits vaisseaux ; VS très élevée suggestive de vascularite.",
+    trap: "ABPA : asthme très sévère corticodépendant, bouchons muqueux marron-noirs, hémoptysie, test cutané/sérologie Aspergillus positifs, IgE totales et spécifiques élevées, hyperéosinophilie, TDM = DDB proximales + impactions mucoïdes ; Churg-Strauss : angéite granulomateuse, asthme sévère corticodépendant hyperéosinophilique, vascularite nécrosante des petits vaisseaux, VS très élevée."
+  },
+
+  /* ===== ast-29 : Diagnostic étiologique de l'asthme allergique (choix multiples) ===== */
+  {
+    id: "ast-29",
+    courseId: "asthme",
+    type: "multiple",
+    question: "Concernant le diagnostic étiologique de l'asthme allergique, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La présence d'une hyperéosinophilie sanguine ou d'IgE totales élevées suffit à elle seule à affirmer l'allergie responsable de l'asthme." },
+      { id: "B", text: "Les éléments d'orientation incluent les antécédents personnels et familiaux d'atopie, une relation entre exposition et symptômes (recrudescence saisonnière des pollens, amélioration en altitude pour les acariens, symptômes après ingestion d'un aliment, aggravation sur le lieu de travail), une rhinite allergique à l'examen ORL, une hyperéosinophilie > 400/mm3 et des IgE totales > 150 UI/ml (peu sensibles et non spécifiques)." },
+      { id: "C", text: "Les prick-tests recherchent la présence d'anticorps spécifiques d'un allergène au niveau des mastocytes cutanés ; ils sont réalisés avec un témoin positif et un témoin négatif et sont positifs si le diamètre de la papule est supérieur ou égal à la moitié de celle du témoin positif." },
+      { id: "D", text: "Le dosage sérique des IgE spécifiques oriente vers l'allergène suspecté ; le test de provocation bronchique spécifique vise à déclencher une réaction allergique au niveau de la muqueuse respiratoire par exposition à l'allergène suspecté (voie bronchique ou nasale)." },
+      { id: "E", text: "Le test de provocation bronchique spécifique est long et ne permet de tester qu'un seul allergène par séance." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Asthme allergique, éléments d'orientation : antécédents personnels et familiaux d'atopie ; relation entre exposition et symptômes, et entre retrait de l'exposition et amélioration (recrudescence saisonnière des pollens, amélioration en altitude pour les acariens, symptômes après ingestion d'un aliment, aggravation sur le lieu de travail) ; examen ORL (rhinite allergique) ; NFS : hyperéosinophilie sanguine > 400 éléments/mm3, non spécifique (maladies de système, parasitaires, médicamenteuses) ; IgE totaux > 150 UI/ml, peu sensibles et non spécifiques (fumeurs, parasitoses). Éléments de certitude : tests cutanés allergologiques (prick-tests : technique la plus couramment utilisée, rapide, indolore, sensible et spécifique ; positifs si diamètre de la papule ≥ 1/2 de la papule du témoin positif ; autres : IDR, patch-tests) ; dosage sérique des IgE spécifiques orienté vers l'allergène suspecté ; test de provocation bronchique spécifique (voie bronchique ou nasale, long, un seul allergène par séance).",
+    trap: "Orientation : atopie, relation exposition/symptômes, rhinite, hyperéosinophilie > 400/mm3 et IgE totales > 150 UI/ml (peu sensibles/non spécifiques) ; certitude : prick-tests (positives si papule ≥ 1/2 du témoin positif), IgE spécifiques, test de provocation bronchique spécifique (long, 1 allergène/séance)."
+  },
+
+  /* ===== ast-30 : Conclusion et prévention (choix unique) ===== */
+  {
+    id: "ast-30",
+    courseId: "asthme",
+    type: "single",
+    question: "Concernant la conclusion et les perspectives de prise en charge de l'asthme, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "L'asthme n'est pas un problème de santé publique car il ne provoque ni consultations en urgence ni hospitalisations." },
+      { id: "B", text: "L'asthme n'a aucun retentissement économique ou social." },
+      { id: "C", text: "Une prise en charge satisfaisante ne nécessite ni adaptation à l'urgence ni évaluation de la sévérité." },
+      { id: "D", text: "Le traitement de fond ne doit pas être adapté à la sévérité de la maladie." },
+      { id: "E", text: "L'asthme est un véritable problème de santé publique (nombre élevé de consultations en urgence et d'hospitalisations, charge économique et sociale lourde avec absentéisme scolaire et professionnel) ; une prise en charge satisfaisante repose sur une adaptation à l'urgence, une bonne estimation de la sévérité de la maladie et un traitement de fond suffisant adapté à la sévérité, afin d'améliorer la qualité de vie des patients et de diminuer la morbi-mortalité relative à la maladie." }
+    ],
+    answers: ["E"],
+    explanation: "Conclusion : l'asthme est un véritable problème de santé publique = nombre élevé de consultations en urgence et d'hospitalisations, charge économique et sociale lourde (absentéisme scolaire et professionnel). Une prise en charge satisfaisante est possible : adaptée à l'urgence, avec une bonne estimation de la sévérité de la maladie et un traitement de fond suffisant adapté à la sévérité de la maladie ; elle permet d'améliorer la qualité de vie des patients et de diminuer la morbi-mortalité relative à la maladie.",
+    trap: "Asthme = problème de santé publique (urgences, hospitalisations, absentéisme scolaire/professionnel, charge économique et sociale) ; PEC satisfaisante = adaptation à l'urgence, bonne estimation de la sévérité, traitement de fond suffisant adapté à la sévérité, pour améliorer la qualité de vie et diminuer la morbi-mortalité."
+  },
+
+  /* ===== saos-01 : Définition du SAOS (choix unique) ===== */
+  {
+    id: "saos-01",
+    courseId: "saos",
+    type: "single",
+    question: "Concernant la définition du syndrome d'apnées obstructives du sommeil (SAOS), quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Anomalie de la respiration caractérisée par une obstruction totale ou partielle des voies aériennes supérieures (VAS), associée à une hypoxie et/ou à une fragmentation du sommeil." },
+      { id: "B", text: "Diminution ou abolition répétée de la commande ventilatoire au cours du sommeil, responsable d'apnées centrales sans efforts respiratoires." },
+      { id: "C", text: "Maladie restrictive thoracique exclusivement liée au tabagisme et diagnostiquée par la spirométrie." },
+      { id: "D", text: "Trouble primitif de l'endormissement défini par une difficulté d'endormissement de plus de 30 minutes, sans anomalie respiratoire nocturne." },
+      { id: "E", text: "Insuffisance respiratoire aiguë hypercapnique survenant exclusivement pendant la journée." }
+    ],
+    answers: ["A"],
+    explanation: "Le SAOS est une anomalie de la respiration caractérisée par une obstruction totale ou partielle des voies aériennes supérieures (VAS), associée à une hypoxie et/ou à une fragmentation du sommeil. L'apnée centrale correspond à une diminution ou une abolition répétée de la commande ventilatoire au cours du sommeil ; l'origine, les conséquences et la prise en charge des deux entités sont différentes.",
+    trap: "SAOS = obstruction totale ou partielle des VAS + hypoxie et/ou fragmentation du sommeil ; ne pas confondre avec l'apnée centrale (diminution/abolition de la commande ventilatoire)."
+  },
+
+  /* ===== saos-02 : Généralités et enjeux du SAOS (choix multiples) ===== */
+  {
+    id: "saos-02",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant les généralités et les enjeux du SAOS, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le SAOS est une affection rare, toujours diagnostiquée, sans risque d'accident du travail ou de la circulation." },
+      { id: "B", text: "Il s'agit d'une affection fréquente, généralement sous-diagnostiquée, qui peut survenir à tout âge et est responsable d'un sommeil non réparateur." },
+      { id: "C", text: "Il expose à des complications cardiovasculaires et métaboliques, ainsi qu'à des accidents du travail et de la circulation (cause de mortalité)." },
+      { id: "D", text: "La fatigue ou la somnolence du patient sont les 2e causes d'accidents mortels après l'alcool et la vitesse." },
+      { id: "E", text: "Le diagnostic de certitude repose sur la polygraphie au cours du sommeil, et le traitement efficace de référence est la pression positive continue (PPC)." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Le SAOS est une affection fréquente, généralement sous-diagnostiquée ; il peut survenir à tout âge et est responsable d'un sommeil non réparateur. Risques associés : complications cardiovasculaires++ et métaboliques, accidents de travail et de la circulation (cause de mortalité). La fatigue ou la somnolence du patient sont les 2e causes d'accidents mortels après l'alcool et la vitesse. Diagnostic de certitude : polygraphie au cours du sommeil. Traitement efficace : pression positive continue (PPC)+++.",
+    trap: "SAOS : affection fréquente, sous-diagnostiquée, tout âge, sommeil non réparateur ; risques CV++ et métaboliques, accidents du travail et de la circulation ; fatigue/somnolence = 2e cause d'accidents mortels après alcool et vitesse ; certitude = PG ; traitement efficace = PPC+++."
+  },
+
+  /* ===== saos-03 : Épidémiologie du SAOS (choix unique) ===== */
+  {
+    id: "saos-03",
+    courseId: "saos",
+    type: "single",
+    question: "Concernant l'épidémiologie du SAOS, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "La prévalence est de 0,5 à 1 % chez l'adulte, avec une prédominance féminine (80 %)." },
+      { id: "B", text: "La prévalence est de 5 à 15 % chez la population adulte, avec une prédominance masculine (80 %) ; l'âge moyen est de 30 à 60 ans ; la fréquence augmente avec l'âge jusqu'à 60 ans puis diminue ; la mortalité est élevée, notamment chez le sujet jeune < 50 ans." },
+      { id: "C", text: "La fréquence augmente avec l'âge jusqu'à 30 ans puis diminue ; la mortalité est plus élevée chez la femme âgée." },
+      { id: "D", text: "Il n'existe aucune prédominance de sexe et la fréquence du SAOS diminue avec le vieillissement." },
+      { id: "E", text: "Le SAOS touche exclusivement l'enfant avant 10 ans et disparaît à l'âge adulte." }
+    ],
+    answers: ["B"],
+    explanation: "Prévalence : 5 à 15 % chez la population adulte ; prédominance masculine (80 %) ; âge moyen : 30-60 ans, la fréquence augmente avec l'âge jusqu'à 60 ans puis diminue ; mortalité élevée, notamment chez le sujet jeune < 50 ans.",
+    trap: "Prévalence 5-15 % chez l'adulte ; prédominance masculine 80 % ; âge moyen 30-60 ans, augmentation jusqu'à 60 ans puis diminution ; mortalité élevée surtout sujet jeune < 50 ans."
+  },
+
+  /* ===== saos-04 : Facteurs de risque du SAOS (choix multiples) ===== */
+  {
+    id: "saos-04",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant les facteurs de risque du SAOS, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Ils incluent le sexe masculin, l'âge (augmentation avec le vieillissement), l'obésité androïde et la ménopause." },
+      { id: "B", text: "L'acromégalie et l'hypothyroïdie protègent du SAOS et ne font pas partie des endocrinopathies associées." },
+      { id: "C", text: "Les anomalies maxillo-faciales comprennent la rétrognathie et la micromandibulie ; les anomalies ORL incluent la déviation de la cloison nasale (obstruction nasale), l'hypertrophie amygdalienne, la macroglossie et le pharynx étroit." },
+      { id: "D", text: "Un cou court et épais est un facteur de risque morphologique." },
+      { id: "E", text: "La consommation de substances myorelaxantes (alcool, tabac, hypnotiques et somnifères, myorelaxants) favorise le SAOS." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Facteurs de risque : sexe (prédominance masculine) ; âge (augmente avec le vieillissement) ; obésité androïde ; ménopause ; endocrinopathies (acromégalie, hypothyroïdie) ; anomalies morphologiques (anatomiques) : maxillo-faciales (rétrognathie, micromandibulie), ORL (déviation de la cloison nasale avec obstruction nasale, hypertrophie amygdalienne, macroglossie, pharynx étroit), cou court et épais ; consommation de substances myorelaxantes (alcool, tabac, hypnotiques et somnifères, myorelaxants).",
+    trap: "FDR : sexe masculin, âge, obésité androïde, ménopause, acromégalie/hypothyroïdie, rétrognathie/micromandibulie, obstacles ORL (déviation cloison, amygdales, macroglossie, pharynx étroit), cou court et épais, alcool/tabac/hypnotiques/somnifères/myorelaxants."
+  },
+
+  /* ===== saos-05 : Sommeil normal et privation de sommeil (choix multiples) ===== */
+  {
+    id: "saos-05",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant le sommeil normal et les conséquences de sa privation, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le sommeil est un état particulier caractérisé par une suspension périodique et réversible (naturelle) de la conscience du monde extérieur (sans perte de la réception sensitive), accompagné d'une diminution progressive du tonus musculaire." },
+      { id: "B", text: "C'est un phénomène actif pour le corps humain (travail métabolique), important en qualité (récupération, immunité, bonne humeur, concentration) et en quantité (près d'un tiers de la vie en moyenne ; à 60 ans, environ 20 ans de sommeil)." },
+      { id: "C", text: "La privation totale et prolongée de sommeil est sans conséquence chez l'homme et ne provoque qu'une fatigue passagère." },
+      { id: "D", text: "Chez le rat, la privation totale et prolongée de sommeil provoque la mort après 10 à 20 jours." },
+      { id: "E", text: "Chez l'homme, la privation de sommeil entraîne des perturbations comportementales (troubles de concentration et de mémoire, échec scolaire ou professionnel), des conséquences organiques (pathologie cardiaque, anomalies du métabolisme glucidique et lipidique) et des accidents de travail et de la voie publique." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Le sommeil est un état particulier caractérisé par une suspension périodique et réversible (naturelle) de la conscience du monde extérieur (sans perte de la réception sensitive), accompagné d'une diminution progressive du tonus musculaire. C'est un phénomène actif pour le corps humain (travail métabolique), important dans sa qualité (récupérer, booster le système immunitaire, préserver la bonne humeur, augmenter la concentration) et sa quantité (près d'un tiers de la vie en moyenne ; à 60 ans, environ 20 ans de sommeil). Chez l'homme, l'alternance veille-sommeil suit un rythme biologique cyclique d'environ 24 heures (rythme circadien, horloge biologique). La privation totale et prolongée du sommeil provoque chez le rat la mort après 10 à 20 jours ; chez l'homme, elle entraîne des perturbations comportementales (troubles de concentration et de mémoire, échec scolaire ou professionnel), des conséquences organiques (pathologie cardiaque, anomalies du métabolisme glucidique et lipidique) et des accidents de travail et de la voie publique (risque pour autrui).",
+    trap: "Sommeil = suspension périodique et réversible de la conscience, sans perte de la réception sensitive, avec diminution progressive du tonus musculaire ; phénomène actif ; 1/3 de la vie ; rythme circadien ~24 h ; privation : rat mort en 10-20 jours, chez l'homme troubles comportementaux, organiques et AVP."
+  },
+
+  /* ===== saos-06 : Organisation du sommeil (choix multiples) ===== */
+  {
+    id: "saos-06",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant l'organisation du sommeil, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le sommeil lent (6 h, 80 %) comprend le sommeil léger (N1, N2) et le sommeil profond (N3) ; il assure la récupération physique." },
+      { id: "B", text: "Le sommeil paradoxal (REM) représente environ 20 % du sommeil (1 h 30) et assure la récupération mentale." },
+      { id: "C", text: "Ces trois stades alternent pour former un cycle d'une durée habituelle de 90 à 110 minutes, avec 4 à 6 cycles au cours d'un sommeil normal." },
+      { id: "D", text: "Le sommeil paradoxal survient uniquement en début de nuit et représente 80 % du temps de sommeil total." },
+      { id: "E", text: "Le sommeil paradoxal est associé aux mouvements oculaires rapides (REM : Rapid Eye Movement)." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Organisation du sommeil : trois stades. 1. Léger (N1, N2) et 2. Profond (N3) constituent le sommeil lent (6 h, 80 %), qui assure la récupération physique ; 3. Paradoxal (REM) = sommeil paradoxal (1 h 30, 20 %), qui assure la récupération mentale. Ces trois stades alternent pour former un cycle d'une durée habituelle de 90 à 110 minutes ; on compte 4 à 6 cycles au cours d'un sommeil normal. REM signifie Rapid Eye Movement. Le sommeil paradoxal prédomine dans la deuxième partie de la nuit.",
+    trap: "Sommeil lent 80 % (6 h) = N1-N2 + N3, récupération physique ; sommeil paradoxal 20 % (1 h 30) = REM, récupération mentale ; cycle 90-110 min, 4-6 cycles ; REM surtout en 2e partie de nuit."
+  },
+
+  /* ===== saos-07 : Troubles du sommeil (ICSD) et TRS (choix multiples) ===== */
+  {
+    id: "saos-07",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant la classification des troubles du sommeil (ICSD) et les troubles respiratoires du sommeil (TRS), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les troubles du sommeil incluent les insomnies, les troubles du rythme circadien (travail posté++), les troubles du sommeil en relation avec la respiration, les hypersomnies d'origine centrale, les parasomnies, les mouvements en relation avec le sommeil, les symptômes isolés et autres." },
+      { id: "B", text: "Les parasomnies comprennent le somnambulisme, les terreurs nocturnes, les cauchemars, la somniloquie, l'énurésie nocturne et l'éveil confusionnel (ivresse du sommeil)." },
+      { id: "C", text: "Les étiologies les plus fréquentes de l'insomnie sont les troubles respiratoires du sommeil (SAOS+++) et les troubles du rythme circadien ; les deux enjeux majeurs sont l'insomnie nocturne et la somnolence diurne excessive (SDE)." },
+      { id: "D", text: "Les TRS incluent trois syndromes cliniques distincts : le syndrome d'apnées-hypopnées obstructives du sommeil (SAHOS ou SAOS), le syndrome d'apnées-hypopnées centrales du sommeil (SAHCS, incluant la respiration de Cheyne-Stokes) et le syndrome d'hypoventilation du sommeil (SHS)." },
+      { id: "E", text: "Le syndrome d'apnées centrales du sommeil (SACS) représente la forme la plus fréquente des syndromes d'apnées du sommeil (environ 90 % des SAS)." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "Troubles du sommeil (ICSD) : insomnies ; troubles du rythme circadien (travail posté++) ; troubles du sommeil en relation avec la respiration ; hypersomnies d'origine centrale (narcolepsie, hypersomnie idiopathique) ; parasomnies (somnambulisme, terreurs nocturnes, cauchemars, somniloquie, énurésie nocturne, éveil confusionnel ou ivresse du sommeil) ; mouvements en relation avec le sommeil (syndrome des jambes sans repos, syndrome des mouvements périodiques des jambes, crampes nocturnes, sursauts, cognement de la tête, bruxisme) ; symptômes isolés ; autres. Étiologies les plus fréquentes de l'insomnie : TRS (SAOS+++) et troubles du rythme circadien, avec deux enjeux majeurs : insomnie nocturne et SDE. Les TRS incluent le SAHOS (SAOS), le SAHCS (incluant la respiration de Cheyne-Stokes) et le SHS, chacun avec des critères diagnostiques distincts. Le SAOS est le plus fréquent ; le SACS représente environ 10 % des SAS et est lié à des diminutions ou abolitions répétées de la commande ventilatoire au cours du sommeil.",
+    trap: "ICSD : 8 catégories ; insomnie fréquente = TRS (SAOS+++) et troubles du rythme circadien ; enjeux = insomnie nocturne et SDE ; TRS = SAHOS (le plus fréquent), SAHCS (dont Cheyne-Stokes ; SACS ~10 % des SAS) et SHS."
+  },
+
+  /* ===== saos-08 : Physiopathologie : forces et muscles dilatateurs (choix multiples, 3 réponses) ===== */
+  {
+    id: "saos-08",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant la physiopathologie du SAOS (forces en présence et contrôle neuromusculaire du pharynx), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le pharynx est un tube rigide, non déformable, dont l'ouverture ne dépend d'aucune force musculaire." },
+      { id: "B", text: "Le pharynx est un tube souple sans structure rigide, déformable ; son ouverture résulte d'un équilibre entre les forces favorisant le collapsus pharyngé (pression négative à l'inspiration, compression extraluminale par dépôts de graisse, petite mandibule, rétrognathie) et celles favorisant son ouverture (muscles dilatateurs du pharynx, volume pulmonaire et traction longitudinale)." },
+      { id: "C", text: "Les muscles dilatateurs du pharynx se contractent après le diaphragme, ce qui favorise le collapsus des voies aériennes à l'inspiration." },
+      { id: "D", text: "Les muscles dilatateurs du pharynx, dont le plus important est le génioglosse, se contractent quelques millisecondes avant le diaphragme afin d'assurer la rigidité des VAS et de lutter contre la pression négative générée par la contraction diaphragmatique à l'inspiration." },
+      { id: "E", text: "L'atteinte des muscles dilatateurs du pharynx est compensée pendant la journée, mais la perte des mécanismes compensateurs pendant le sommeil entraîne un relâchement musculaire, une obstruction des VAS et une apnée obstructive du sommeil." }
+    ],
+    answers: ["B", "D", "E"],
+    explanation: "Le pharynx est un tube souple sans structure rigide, déformable. Son ouverture est maintenue par un équilibre entre les forces favorisant le collapsus pharyngé (pression négative à l'inspiration ; compression extraluminale : dépôts de graisse, petite mandibule, rétrognathie) et les forces favorisant l'ouverture du pharynx (muscles dilatateurs du pharynx, dont le génioglosse ; volume pulmonaire avec traction longitudinale). Pour assurer la rigidité des VAS nécessaire au passage de l'air et lutter contre la pression négative générée par la contraction diaphragmatique à l'inspiration, les muscles dilatateurs du pharynx (dont le plus important est le génioglosse) se contractent quelques millisecondes avant le diaphragme. L'atteinte de ces muscles est compensée pendant la journée ; la perte des mécanismes compensateurs pendant le sommeil entraîne un relâchement musculaire, une obstruction des VAS et une apnée obstructive du sommeil.",
+    trap: "Pharynx = tube souple déformable ; collapsus favorisé par pression négative inspiratoire et compression extraluminale (graisse, petite mandibule, rétrognathie) ; ouverture par muscles dilatateurs (génioglosse = le plus important, contraction quelques ms AVANT le diaphragme) et volume pulmonaire ; décompensation pendant le sommeil → relâchement → obstruction → apnée."
+  },
+
+  /* ===== saos-09 : Mécanismes du SAOS (choix multiples) ===== */
+  {
+    id: "saos-09",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant les mécanismes du SAOS, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'obstruction des VAS au cours du sommeil est uniquement liée à une abolition centrale de la commande ventilatoire, sans aucun facteur anatomique." },
+      { id: "B", text: "Lors du sommeil, les voies aériennes sont obstruées par les tissus de la base de la langue, favorisés par l'obésité, la rétrognathie et les myorelaxants." },
+      { id: "C", text: "L'occlusion des VAS entraîne une apnée, une hypoxie et une hypercapnie, une augmentation de l'effort ventilatoire et des micro-éveils." },
+      { id: "D", text: "Les micro-éveils s'accompagnent d'une augmentation de l'activité du tonus musculaire et d'une reprise ventilatoire, suivies d'une diminution de l'activité musculaire pharyngée et d'une nouvelle occlusion des VAS." },
+      { id: "E", text: "L'enchaînement occlusion des VAS, apnée, hypoxie-hypercapnie, augmentation de l'effort ventilatoire, micro-éveils, augmentation du tonus musculaire et reprise ventilatoire constitue un cercle vicieux auto-entretenu." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Lors du sommeil, les voies aériennes sont obstruées par les tissus de la base de la langue (obésité, rétrognathie, myorelaxants). Mécanismes du SAOS : occlusion des VAS → apnée → hypoxie et hypercapnie → augmentation de l'effort ventilatoire → micro-éveils → augmentation de l'activité du tonus musculaire → reprise ventilatoire → diminution de l'activité musculaire pharyngée → nouvelle occlusion des VAS : cercle vicieux auto-entretenu.",
+    trap: "Obstruction par les tissus de la base de la langue (obésité, rétrognathie, myorelaxants) ; cycle : occlusion des VAS → apnée → hypoxie/hypercapnie → ↑ effort ventilatoire → micro-éveils → ↑ tonus musculaire → reprise ventilatoire → ↓ activité musculaire pharyngée → occlusion..."
+  },
+
+  /* ===== saos-10 : Symptômes diurnes du SAOS (choix multiples) ===== */
+  {
+    id: "saos-10",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant les symptômes diurnes du SAOS, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La somnolence diurne excessive (SDE) est le symptôme le plus évocateur ; elle est évaluée par l'échelle d'Epworth." },
+      { id: "B", text: "Les symptômes diurnes se limitent à la somnolence : l'asthénie, l'irritabilité, les troubles cognitifs, les troubles de la libido et les céphalées matinales ne font pas partie du tableau." },
+      { id: "C", text: "L'asthénie et l'irritabilité font partie des symptômes diurnes." },
+      { id: "D", text: "Des troubles cognitifs à type de troubles mnésiques ou de la concentration peuvent être observés." },
+      { id: "E", text: "Les troubles de la libido et les céphalées matinales font partie des symptômes diurnes." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Symptômes diurnes du SAOS : somnolence diurne excessive (SDE), symptôme le plus évocateur, évaluée par l'échelle d'Epworth ; asthénie ; irritabilité ; troubles cognitifs à type de troubles mnésiques ou de la concentration ; troubles de la libido ; céphalées matinales.",
+    trap: "Diurne : SDE = symptôme le plus évocateur (Epworth), asthénie, irritabilité, troubles mnésiques/concentration, troubles de la libido, céphalées matinales."
+  },
+
+  /* ===== saos-11 : Échelle d'Epworth (choix unique) ===== */
+  {
+    id: "saos-11",
+    courseId: "saos",
+    type: "single",
+    question: "Concernant l'échelle d'Epworth, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Elle comporte 5 situations cotées de 0 à 10, et un score total supérieur à 50 est considéré comme positif." },
+      { id: "B", text: "Elle permet d'affirmer le diagnostic de SAOS en mettant en évidence les apnées obstructives." },
+      { id: "C", text: "Elle évalue la somnolence diurne excessive à partir de 8 situations de la vie quotidienne, chacune cotée de 0 (jamais) à 3 (risque élevé) ; un score total supérieur à 10 est considéré comme positif." },
+      { id: "D", text: "Un score total inférieur ou égal à 10 est considéré comme positif et impose une polysomnographie en urgence." },
+      { id: "E", text: "Elle repose sur l'enregistrement de l'EEG, de l'EOG et de l'EMG au cours d'une nuit d'hospitalisation." }
+    ],
+    answers: ["C"],
+    explanation: "L'échelle d'Epworth évalue la SDE : le patient indique s'il est susceptible de s'endormir dans 8 situations (assis en train de lire ; devant la télévision ; assis inactif dans un lieu public ; passager dans une voiture pour plus d'une heure ; allongé pour une sieste l'après-midi ; assis en train de bavarder avec quelqu'un ; au volant d'une voiture arrêtée dans un embouteillage qui dure ; en fin de repas, encore à table, sans avoir bu d'alcool). Cotation : 0 = jamais, 1 = faible risque, 2 = risque modéré, 3 = risque élevé. Le score total est positif s'il est > 10.",
+    trap: "Epworth = 8 situations, cotation 0 (jamais) à 3 (risque élevé), total positif si > 10 ; évalue la SDE, ne pose pas le diagnostic de SAOS."
+  },
+
+  /* ===== saos-12 : Symptômes nocturnes du SAOS (choix multiples) ===== */
+  {
+    id: "saos-12",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant les symptômes nocturnes du SAOS, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les ronflements sont présents dans 95 % des cas." },
+      { id: "B", text: "Les pauses respiratoires au cours du sommeil sont souvent constatées par l'entourage." },
+      { id: "C", text: "Les sensations d'étouffement ou de suffocation pendant le sommeil sont rares et ne font pas partie du tableau clinique." },
+      { id: "D", text: "Une agitation nocturne ou une insomnie peuvent être observées, mais elles sont moins typiques." },
+      { id: "E", text: "Une polyurie nocturne (nycturie) peut être observée." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Symptômes nocturnes du SAOS : ronflements (présents dans 95 % des cas) ; pauses respiratoires au cours du sommeil constatées par l'entourage ; sensations d'étouffement ou de suffocation pendant le sommeil ; agitation nocturne ou insomnie (moins typiques) ; polyurie nocturne (nycturie).",
+    trap: "Nocturne : ronflements (95 %), pauses respiratoires constatées par l'entourage, étouffement/suffocation, agitation/insomnie (moins typiques), nycturie."
+  },
+
+  /* ===== saos-13 : Mesures anthropométriques (choix multiples) ===== */
+  {
+    id: "saos-13",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant les mesures anthropométriques réalisées à l'examen physique dans le SAOS, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le poids et la taille sont mesurés, permettant de calculer l'IMC = poids/taille²." },
+      { id: "B", text: "L'obésité abdominale est définie par un périmètre abdominal supérieur à 94 cm chez l'homme et supérieur à 80 cm chez la femme." },
+      { id: "C", text: "L'obésité est retenue si l'IMC est supérieur à 30 kg/m²." },
+      { id: "D", text: "L'obésité est retenue si l'IMC est supérieur à 25 kg/m², et l'obésité abdominale si le périmètre abdominal est supérieur à 80 cm chez l'homme et à 94 cm chez la femme." },
+      { id: "E", text: "Le périmètre cervical fait partie des mesures anthropométriques." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Mesures anthropométriques : poids ; taille ; index de masse corporelle (IMC = poids/taille²) : obésité si IMC > 30 kg/m² ; mesure du périmètre abdominal : obésité abdominale si > 94 cm chez l'homme et > 80 cm chez la femme ; périmètre cervical.",
+    trap: "IMC = poids/taille² ; obésité si IMC > 30 kg/m² ; obésité abdominale si périmètre abdominal > 94 cm (homme) ou > 80 cm (femme) ; mesurer aussi le périmètre cervical."
+  },
+
+  /* ===== saos-14 : Examen ORL et cardiovasculaire/respiratoire (choix multiples) ===== */
+  {
+    id: "saos-14",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant l'examen ORL et l'examen cardiovasculaire et respiratoire dans le SAOS, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'examen ORL recherche un obstacle ou une réduction de la taille des VAS : rétrognathie, macroglossie, hypertrophie du palais mou et de ses piliers avec hypertrophie de la luette, hypertrophie des amygdales, obstruction nasale." },
+      { id: "B", text: "L'examen cardiovasculaire et respiratoire comprend la mesure de la pression artérielle avec un brassard adapté à l'importance de l'obésité." },
+      { id: "C", text: "La fréquence et le rythme cardiaque ainsi que la mesure de la SpO2 font partie de l'examen cardiovasculaire et respiratoire." },
+      { id: "D", text: "L'hypertrophie amygdalienne est un obstacle ORL recherché." },
+      { id: "E", text: "La macroglossie et la rétrognathie ne sont pas recherchées à l'examen ORL car elles sont sans lien avec le SAOS." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "Examen ORL : rechercher un obstacle ou une réduction de la taille des VAS (rétrognathie, macroglossie ; hypertrophie du palais mou et de ses piliers avec hypertrophie de la luette ; hypertrophie des amygdales ; obstruction nasale). Examen cardiovasculaire et respiratoire : mesure de la pression artérielle (brassard adapté à l'importance de l'obésité), fréquence et rythme cardiaque, mesure de la SpO2.",
+    trap: "ORL : rétrognathie, macroglossie, hypertrophie palais mou/piliers/luette, hypertrophie amygdalienne, obstruction nasale ; cardio-respiratoire : PA (brassard adapté), fréquence et rythme cardiaques, SpO2."
+  },
+
+  /* ===== saos-15 : Polygraphie ventilatoire (choix multiples) ===== */
+  {
+    id: "saos-15",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant la polygraphie ventilatoire (PG) dans le SAOS, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "C'est l'examen de référence : elle permet de poser le diagnostic de SAOS." },
+      { id: "B", text: "Elle peut être réalisée en ambulatoire ou à l'hôpital ; elle repose sur un enregistrement simple pendant une nuit de sommeil à l'aide de plusieurs capteurs couplés à un boîtier d'enregistrement." },
+      { id: "C", text: "Elle nécessite obligatoirement une hospitalisation en centre du sommeil et l'enregistrement de l'EEG, de l'EOG et de l'EMG." },
+      { id: "D", text: "Les capteurs incluent le flux d'air naso-buccal (lunette nasale), le son (micro au niveau de la base du cou), la position et les mouvements thoraco-abdominaux (2 ceintures), un capteur digital (oxymètre) et un capteur cardiaque (FC ou ECG)." },
+      { id: "E", text: "La PG analyse simultanément le flux aérien naso-buccal, les ronflements, les mouvements thoraco-abdominaux (effort ventilatoire), la position du patient pendant les événements respiratoires, la SpO2 (désaturations nocturnes) et la fréquence et le rythme cardiaque." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Polygraphie (PG) : examen de référence, permet de poser le diagnostic de SAOS ; peut être réalisée en ambulatoire ou à l'hôpital ; enregistrement simple pendant une nuit de sommeil à l'aide de plusieurs capteurs couplés à un boîtier : capteur du flux d'air naso-buccal (lunette nasale) ; capteur de son (micro au niveau de la base du cou) ; capteur de position et de mouvements thoraco-abdominaux (2 ceintures) ; capteur digital (oxymètre) ; capteur cardiaque (FC ou ECG). Elle permet l'analyse simultanée du flux aérien naso-buccal, des ronflements, des mouvements thoraco-abdominaux (effort ventilatoire), de la position du patient pendant les événements respiratoires, de la SpO2 (désaturations nocturnes) et de la fréquence et du rythme cardiaque. La disparition du flux naso-buccal évoque le caractère obstructif des apnées (SAOS) ; la disparition des mouvements thoraco-abdominaux au cours des apnées évoque le caractère central de l'apnée (SACS).",
+    trap: "PG = examen de référence, en ambulatoire ou à l'hôpital, une nuit ; capteurs : flux naso-buccal, son, position + mouvements thoraco-abdominaux (2 ceintures), oxymètre, cardiaque ; disparition du flux = obstructif ; disparition des mouvements thoraco-abdominaux = central."
+  },
+
+  /* ===== saos-16 : Polysomnographie (choix multiples) ===== */
+  {
+    id: "saos-16",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant la polysomnographie (PSG) dans le SAOS, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "C'est un enregistrement réalisé au cours d'une nuit d'hospitalisation dans un centre du sommeil ; en plus des capteurs de la PG, elle associe un capteur d'EEG, un capteur d'EOG et un capteur d'EMG du menton ± des jambes." },
+      { id: "B", text: "Elle est l'examen de première intention chez tout patient suspect de SAOS, car elle est peu coûteuse et disponible sans délai." },
+      { id: "C", text: "Elle permet d'affirmer le diagnostic de SAOS et d'en apprécier la sévérité." },
+      { id: "D", text: "Elle permet d'évaluer le retentissement du SAOS sur la qualité du sommeil (diminution du sommeil lent profond et du sommeil paradoxal, micro-éveils)." },
+      { id: "E", text: "Elle permet de rechercher un trouble non respiratoire du sommeil (par exemple un syndrome des mouvements périodiques des membres inférieurs) pouvant être un diagnostic différentiel ou s'associer au SAOS." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Polysomnographie (PSG) : enregistrement au cours d'une nuit d'hospitalisation dans un centre du sommeil ; en plus des capteurs de la PG, elle associe un capteur d'électroencéphalogramme (EEG), un capteur d'électro-oculogramme (EOG) et un capteur d'électromyogramme (EMG) du menton ± des jambes. Elle permet d'analyser la qualité du sommeil (micro-éveils en EEG ; mouvements des membres inférieurs et tonus mentonnier en EMG ; mouvements oculaires en EOG) et de distinguer les stades : sommeil lent léger, sommeil lent profond et sommeil paradoxal. Comme la PG, elle affirme le diagnostic du SAOS et en apprécie la sévérité ; elle évalue le retentissement du SAOS sur la qualité du sommeil (diminution du sommeil lent profond et du sommeil paradoxal, micro-éveils) et recherche un trouble non respiratoire du sommeil (par ex. syndrome des mouvements périodiques des membres inférieurs).",
+    trap: "PSG = une nuit d'hospitalisation en centre du sommeil ; capteurs PG + EEG + EOG + EMG menton ± jambes ; affirme le diagnostic et la sévérité ; évalue le retentissement (↓ sommeil lent profond et paradoxal, micro-éveils) ; recherche un trouble non respiratoire associé ; examen coûteux, indications limitées."
+  },
+
+  /* ===== saos-17 : Oxymétrie et SpO2 (choix unique) ===== */
+  {
+    id: "saos-17",
+    courseId: "saos",
+    type: "single",
+    question: "Concernant la mesure de la saturation transcutanée en oxygène (SpO2) par oxymétrie dans le SAOS, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Une SpO2 nocturne normale permet d'éliminer formellement un SAOS léger ou modéré." },
+      { id: "B", text: "L'oxymétrie permet à elle seule d'affirmer le diagnostic de SAOS et d'en apprécier la sévérité." },
+      { id: "C", text: "Les désaturations itératives et fréquentes sont surtout observées dans le SAOS léger." },
+      { id: "D", text: "Elle permet la mise en évidence de désaturations itératives et fréquentes secondaires aux troubles respiratoires nocturnes en cas de SAOS sévère ; un aspect normal n'élimine pas un SAOS léger ou modéré." },
+      { id: "E", text: "La SpO2 est mesurée uniquement au cours de la polysomnographie et n'a aucune place dans l'examen d'un patient atteint de SAOS." }
+    ],
+    answers: ["D"],
+    explanation: "La saturation transcutanée en oxygène (SpO2) par oxymétrie permet la mise en évidence de désaturations itératives et fréquentes secondaires aux troubles respiratoires nocturnes en cas de SAOS sévère. Un aspect normal n'élimine pas un SAOS léger ou modéré.",
+    trap: "Oxymétrie : désaturations itératives et fréquentes surtout dans le SAOS sévère ; une SpO2 normale n'élimine pas un SAOS léger ou modéré."
+  },
+
+  /* ===== saos-18 : Définitions des apnées (choix multiples) ===== */
+  {
+    id: "saos-18",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant la définition des apnées au cours du sommeil, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'apnée obstructive est un arrêt du débit aérien naso-buccal pendant au moins 10 secondes avec persistance d'efforts ventilatoires pendant l'apnée." },
+      { id: "B", text: "L'apnée centrale est un arrêt du débit aérien naso-buccal pendant au moins 10 secondes avec absence d'efforts ventilatoires pendant l'apnée." },
+      { id: "C", text: "L'apnée mixte est un arrêt du débit aérien naso-buccal pendant au moins 10 secondes qui débute comme une apnée centrale et se termine avec des efforts ventilatoires." },
+      { id: "D", text: "L'apnée obstructive est définie par un arrêt du débit aérien d'au moins 5 secondes avec absence d'efforts ventilatoires." },
+      { id: "E", text: "L'apnée obstructive associe une interruption du flux aérien naso-buccal pendant au moins 10 secondes et des efforts respiratoires en opposition de phase, avec désaturation." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Apnée obstructive : arrêt du débit aérien naso-buccal pendant au moins 10 secondes avec persistance d'efforts ventilatoires pendant l'apnée (efforts respiratoires en opposition de phase, avec désaturation). Apnée centrale : arrêt du débit aérien naso-buccal pendant au moins 10 secondes avec absence d'efforts ventilatoires pendant l'apnée. Apnée mixte : arrêt du débit aérien naso-buccal pendant au moins 10 secondes ; l'apnée débute comme une apnée centrale et se termine avec des efforts ventilatoires.",
+    trap: "Apnée = arrêt du débit naso-buccal ≥ 10 s : obstructive = persistance des efforts ventilatoires (opposition de phase, désaturation) ; centrale = absence d'efforts ; mixte = début central puis efforts à la fin."
+  },
+
+  /* ===== saos-19 : Hypopnée et IAH (choix multiples) ===== */
+  {
+    id: "saos-19",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant l'hypopnée et l'index d'apnées-hypopnées (IAH), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'hypopnée correspond à une apnée complète du débit aérien pendant au moins 30 secondes, avec désaturation." },
+      { id: "B", text: "L'hypopnée est une diminution de la ventilation pendant au moins 10 secondes, s'accompagnant soit d'une réduction du débit aérien d'au moins 50 %, soit d'une diminution de débit de moins de 50 % mais associée à une désaturation transcutanée d'au moins 3 % et/ou à un micro-éveil." },
+      { id: "C", text: "L'IAH correspond au nombre d'apnées et d'hypopnées sur toute la nuit divisé par le temps endormi (en heures)." },
+      { id: "D", text: "L'IAH est considéré comme normal lorsqu'il est inférieur à 5/h." },
+      { id: "E", text: "Le temps endormi, et non le temps total d'enregistrement, sert de dénominateur au calcul de l'IAH." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Hypopnée : diminution de la ventilation pendant au moins 10 secondes, s'accompagnant soit d'une réduction du débit aérien d'au moins 50 %, soit d'une diminution de débit de moins de 50 % mais associée à une désaturation transcutanée d'au moins 3 % et/ou à un micro-éveil. Index d'apnées-hypopnées (IAH) : on additionne le nombre d'apnées et d'hypopnées sur toute la nuit, divisé par le temps endormi (h). Normal : IAH < 5/h.",
+    trap: "Hypopnée ≥ 10 s : réduction du débit ≥ 50 %, ou < 50 % avec désaturation ≥ 3 % et/ou micro-éveil ; IAH = (apnées + hypopnées) / temps endormi (h) ; normal < 5/h."
+  },
+
+  /* ===== saos-20 : Démarche diagnostique (choix multiples) ===== */
+  {
+    id: "saos-20",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant la démarche diagnostique devant une suspicion de SAOS chez l'adulte, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La polygraphie est l'examen de référence (+++)." },
+      { id: "B", text: "La polysomnographie est un examen coûteux, avec des délais d'attente importants ; ses indications doivent être limitées." },
+      { id: "C", text: "La polysomnographie est indiquée en cas de suspicion de SAOS associé à un trouble non respiratoire du sommeil." },
+      { id: "D", text: "Elle est également indiquée en cas de discordance entre les résultats de la polygraphie (SAOS léger ou modéré) et la symptomatologie (hypersomnie diurne sévère)." },
+      { id: "E", text: "En cas de forte probabilité pré-test de SAOS, sans signe d'autre pathologie du sommeil, la polysomnographie est l'examen de première intention." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "Démarche diagnostique : la polygraphie est l'examen de référence+++. La polysomnographie est un examen coûteux, avec des délais d'attente importants, d'où des indications limitées : suspicion de SAOS associé à un trouble non respiratoire du sommeil ; discordance entre les résultats de la PG (SAOS léger ou modéré) et la symptomatologie (hypersomnie diurne sévère). Schéma : en cas de probabilité pré-test élevée de SAHOS sans signe d'autre pathologie du sommeil, on réalise une polygraphie ventilatoire ; si le diagnostic n'est pas certain, on passe à la polysomnographie. En présence de signes d'autres pathologies du sommeil, la polysomnographie est réalisée d'emblée ; si la probabilité pré-test n'est pas élevée, on évalue la possibilité d'un autre trouble du sommeil (PSG ± autre).",
+    trap: "PG = référence ; PSG réservée aux suspicions de trouble non respiratoire associé et aux discordances PG (léger/modéré) vs clinique (hypersomnie sévère) ; probabilité pré-test élevée sans autre pathologie → PG, sinon PSG."
+  },
+
+  /* ===== saos-21 : Critères diagnostiques du SAOS (choix multiples) ===== */
+  {
+    id: "saos-21",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant les critères diagnostiques du SAOS, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le SAOS est défini par la présence des critères A ou B, associés au critère C." },
+      { id: "B", text: "Le critère A est une somnolence diurne excessive expliquée par un autre facteur (par exemple un traitement sédatif ou une mauvaise hygiène de sommeil)." },
+      { id: "C", text: "Le critère B requiert au moins deux des critères suivants non expliqués par d'autres facteurs : ronflement sévère et quotidien, sensations d'étouffement ou de suffocation pendant le sommeil, éveils répétés, sommeil non réparateur, fatigue diurne, difficultés de concentration, nycturie (plus d'une miction par nuit)." },
+      { id: "D", text: "Le critère C est un IAH ≥ 5/h (nombre d'apnées et d'hypopnées par heure de sommeil)." },
+      { id: "E", text: "La nycturie est définie par plus d'une miction par nuit." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Le SAOS est défini par la présence des critères A ou B + du critère C. A : somnolence diurne excessive non expliquée par d'autres facteurs. OU B : au moins deux des critères suivants non expliqués par d'autres facteurs : ronflement sévère et quotidien ; sensations d'étouffement ou de suffocation pendant le sommeil ; éveils répétés pendant le sommeil ; sommeil non réparateur ; fatigue diurne ; difficultés de concentration ; nycturie (plus d'une miction par nuit). C : IAH ≥ 5 (nombre d'apnées et d'hypopnées par heure de sommeil).",
+    trap: "Critères : A (SDE non expliquée par un autre facteur) OU B (≥ 2 parmi ronflement sévère/quotidien, étouffement/suffocation, éveils répétés, sommeil non réparateur, fatigue diurne, difficultés de concentration, nycturie > 1 miction/nuit) + C (IAH ≥ 5/h)."
+  },
+
+  /* ===== saos-22 : Diagnostic de gravité (choix unique) ===== */
+  {
+    id: "saos-22",
+    courseId: "saos",
+    type: "single",
+    question: "Concernant le diagnostic de gravité du SAOS, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Un IAH ≥ 30/h définit un SAOS léger." },
+      { id: "B", text: "Un IAH entre 5 et 15/h définit un SAOS sévère." },
+      { id: "C", text: "Un SAOS modéré correspond à un IAH > 30/h." },
+      { id: "D", text: "La sévérité de la somnolence diurne excessive n'est jamais prise en compte dans l'évaluation de la gravité." },
+      { id: "E", text: "Le SAOS est léger pour un IAH entre 5 et 15/h, modéré entre 15 et 30/h et sévère pour un IAH ≥ 30/h ; la SDE est aussi évaluée : légère si peu de répercussions socioprofessionnelles (activités nécessitant peu d'attention, ex. regarder la télé), modérée si répercussions modérées (activités nécessitant plus d'attention, ex. réunion), sévère si répercussions importantes (activités de la vie quotidienne, ex. manger)." }
+    ],
+    answers: ["E"],
+    explanation: "Diagnostic de gravité : 1. IAH : léger entre 5 et 15/h ; modéré 15-30/h ; sévère ≥ 30/h. 2. Importance de la SDE : légère = peu de répercussions sur la vie socioprofessionnelle, apparaît pour des activités nécessitant peu d'attention (ex. regarder la télé) ; modérée = répercussions modérées, apparaît pour des activités nécessitant plus d'attention (ex. réunion) ; sévère = répercussions importantes, apparaît pour des activités de la vie quotidienne (ex. manger).",
+    trap: "IAH : léger 5-15/h, modéré 15-30/h, sévère ≥ 30/h ; SDE : légère (peu d'attention, ex. télé), modérée (plus d'attention, ex. réunion), sévère (vie quotidienne, ex. manger)."
+  },
+
+  /* ===== saos-23 : Bilan du SAOS (EFR et imagerie) (choix multiples) ===== */
+  {
+    id: "saos-23",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant le bilan d'un patient atteint de SAOS (explorations fonctionnelles respiratoires et imagerie), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Une spirométrie est recommandée chez le patient SAOS s'il est fumeur ou ex-fumeur, et/ou obèse avec IMC > 30 kg/m², et/ou présente des symptômes respiratoires (dyspnée d'effort+++)." },
+      { id: "B", text: "Une gazométrie artérielle est recommandée en cas de BPCO associée (même modérée), d'obésité avec IMC > 35 kg/m², de SpO2 d'éveil < 94 % et/ou de trouble ventilatoire restrictif (TVR)." },
+      { id: "C", text: "L'imagerie des voies aériennes supérieures n'est pas systématique ; elle est indiquée lorsqu'une alternative thérapeutique chirurgicale est proposée, en particulier dans le cadre de la chirurgie d'avancée maxillaire." },
+      { id: "D", text: "L'imagerie des VAS (téléradiographie de profil, TDM ou IRM) est systématique chez tout patient ayant un SAOS confirmé." },
+      { id: "E", text: "La téléradiographie de profil (céphalométrie) est l'examen d'imagerie des VAS le plus habituellement utilisé dans ce cadre, la TDM ou l'IRM étant plus rares." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Bilan du SAOS. EFR : spirométrie recommandée chez tout patient SAOS s'il est fumeur ou ex-fumeur, et/ou obèse avec IMC > 30 kg/m², et/ou présente des symptômes respiratoires (dyspnée d'effort+++). Gazométrie artérielle recommandée chez tout patient SAOS présentant : BPCO associée (même modérée) ; et/ou obésité avec IMC > 35 kg/m² ; et/ou SpO2 d'éveil < 94 % ; et/ou trouble ventilatoire restrictif (TVR). Imagerie des VAS : pas de façon systématique ; indiquée quand une alternative thérapeutique chirurgicale est proposée, en particulier dans le cadre de la chirurgie d'avancée maxillaire : téléradiographie de profil (céphalométrie) ; plus rarement TDM ou IRM des VAS.",
+    trap: "Spirométrie si fumeur/ex-fumeur, IMC > 30 et/ou symptômes respiratoires (dyspnée d'effort) ; gazométrie si BPCO même modérée, IMC > 35, SpO2 d'éveil < 94 % ou TVR ; imagerie VAS non systématique, si chirurgie (surtout avancée maxillaire) : téléradiographie de profil, rarement TDM/IRM."
+  },
+
+  /* ===== saos-24 : Diagnostic différentiel du SAOS (choix multiples) ===== */
+  {
+    id: "saos-24",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant le diagnostic différentiel du SAOS, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Il se fait essentiellement devant les autres causes d'insomnie et/ou de somnolence diurne excessive (SDE)." },
+      { id: "B", text: "Les affections neurologiques (narcolepsie, hypersomnie diurne idiopathique) font partie des diagnostics différentiels." },
+      { id: "C", text: "Le syndrome dépressif, le syndrome des jambes sans repos et les traitements sédatifs (psychotropes, antalgiques opioïdes) sont à évoquer." },
+      { id: "D", text: "Seul le SAOS peut donner une somnolence diurne excessive ; aucune autre affection neurologique, psychiatrique ou médicamenteuse ne doit être évoquée." },
+      { id: "E", text: "Une mauvaise hygiène de sommeil (durée insuffisante ou horaires inadaptés) fait partie des diagnostics différentiels." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Diagnostic différentiel du SAOS : il se fait essentiellement devant les autres causes d'insomnie et/ou de SDE : affection de type neurologique (narcolepsie, hypersomnie diurne idiopathique) ; syndrome dépressif ; syndrome des jambes sans repos ; traitements sédatifs (traitements psychotropes, antalgiques opioïdes) ; mauvaise hygiène de sommeil (durée insuffisante ou horaires inadaptés).",
+    trap: "Différentiel : narcolepsie et hypersomnie idiopathique, syndrome dépressif, jambes sans repos, traitements sédatifs (psychotropes, opioïdes), mauvaise hygiène de sommeil."
+  },
+
+  /* ===== saos-25 : Complications du SAOS (choix multiples) ===== */
+  {
+    id: "saos-25",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant les complications du SAOS, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le SAOS n'expose à aucune complication cardiovasculaire ou métabolique." },
+      { id: "B", text: "Les complications métaboliques incluent la résistance à l'insuline (diabète de type 2), le syndrome métabolique, la prise de poids, la nycturie et le dysfonctionnement sexuel." },
+      { id: "C", text: "Les complications cardiovasculaires incluent l'hypertension artérielle, les troubles du rythme, l'accident vasculaire cérébral, l'infarctus du myocarde et les insuffisances cardiaques." },
+      { id: "D", text: "Les complications comportementales incluent les troubles cognitifs et amnésiques, l'irritabilité, les difficultés de concentration, le vieillissement prématuré et la dépression." },
+      { id: "E", text: "La somnolence excessive affecte significativement la vigilance et les performances ; un accident sur trois sur autoroute serait lié à la somnolence, et il est important de dépister le SAOS après un accident de voiture." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Complications du SAOS. Métaboliques : résistance à l'insuline (diabète type 2), syndrome métabolique, prise de poids, nycturie, dysfonctionnement sexuel. Cardiovasculaires : hypertension, troubles du rythme, accident vasculaire cérébral, infarctus du myocarde, insuffisances cardiaques. Comportementales : troubles cognitifs, amnésiques, irritabilité, difficultés de concentration, vieillissement prématuré, dépression. Autres : somnolence excessive, accidents liés à la fatigue, maux de tête. Accident de la voie publique+++ : la somnolence excessive affecte de manière significative la vigilance et les performances ; 1 accident sur 3 sur autoroute ; important de dépister le SAOS après un accident de voiture.",
+    trap: "Complications : métaboliques (insulino-résistance/diabète type 2, syndrome métabolique, prise de poids, nycturie, dysfonctionnement sexuel), CV (HTA, troubles du rythme, AVC, infarctus, insuffisances cardiaques), comportementales (troubles cognitifs/amnésiques, irritabilité, concentration, vieillissement prématuré, dépression), autres (somnolence, accidents, maux de tête) ; 1 accident sur 3 sur autoroute lié à la somnolence."
+  },
+
+  /* ===== saos-26 : Buts du traitement et mesures générales (choix multiples) ===== */
+  {
+    id: "saos-26",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant les buts du traitement du SAOS et les mesures générales, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les buts sont de corriger les événements respiratoires et de supprimer le fractionnement du sommeil." },
+      { id: "B", text: "Ils sont aussi de corriger les désaturations et les conséquences cardiovasculaires, et de réduire la morbi-mortalité." },
+      { id: "C", text: "Les mesures générales comprennent la prise en charge d'un surpoids ou d'une obésité, l'éviction des médicaments et substances aggravant le SAOS, et l'optimisation de la prise en charge des facteurs de risque cardiovasculaire et des facteurs favorisants (HTA, diabète, hypothyroïdie, acromégalie...)." },
+      { id: "D", text: "Le traitement du SAOS doit s'inscrire dans le cadre d'une prise en charge multidisciplinaire." },
+      { id: "E", text: "Le traitement du SAOS repose exclusivement sur la chirurgie et ne nécessite aucune prise en charge des facteurs de risque cardiovasculaire ou métabolique." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "Buts du traitement : corriger les événements respiratoires et supprimer le fractionnement du sommeil ; corriger les désaturations et les conséquences cardiovasculaires ; réduire la morbi-mortalité. Le traitement du SAOS doit s'inscrire dans le cadre d'une prise en charge multidisciplinaire+++. Mesures générales : prise en charge d'un surpoids ou d'une obésité ; éviction des médicaments et des substances aggravant le SAOS ; optimisation de la prise en charge des facteurs de risque cardiovasculaire et des facteurs favorisants (HTA, diabète, hypothyroïdie, acromégalie...).",
+    trap: "Buts : corriger les événements respiratoires et le fractionnement du sommeil, corriger les désaturations et conséquences CV, réduire la morbi-mortalité ; mesures générales : poids, éviction des substances aggravantes, optimisation des FDR CV et facteurs favorisants (HTA, diabète, hypothyroïdie, acromégalie) ; PEC multidisciplinaire."
+  },
+
+  /* ===== saos-27 : Pression positive continue (choix multiples) ===== */
+  {
+    id: "saos-27",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant la pression positive continue (PPC) dans le traitement du SAOS, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "C'est le traitement du SAOS le plus efficace (+++)." },
+      { id: "B", text: "Elle permet de lever l'obstacle des VAS, quel que soit son siège, en agissant comme une « attèle pneumatique » sur la paroi des VAS et en évitant leur collapsus." },
+      { id: "C", text: "La PPC est appliquée par un générateur d'air sous pression à niveau non réglable, délivrée au niveau des VAS par un masque nasal ou bucco-nasal." },
+      { id: "D", text: "Elle est appliquée par un générateur d'air sous pression dont le niveau de pression est réglable, et délivrée au niveau des VAS grâce à un masque nasal++ ou bucco-nasal." },
+      { id: "E", text: "Ses effets secondaires incluent une mauvaise tolérance cutanée du masque, une sécheresse de la muqueuse naso-buccale et un inconfort digestif en rapport avec de hauts niveaux de pression." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "PPC : traitement du SAOS le plus efficace+++. Elle permet de lever l'obstacle des VAS quel que soit son siège, en agissant comme une « attèle pneumatique » sur la paroi des VAS, afin d'éviter le collapsus des VAS. Elle est appliquée par un générateur d'air sous pression, dont le niveau de pression est réglable, et délivrée au niveau des VAS grâce à un masque nasal++ ou bucco-nasal. Effets secondaires : mauvaise tolérance cutanée du masque, sécheresse de la muqueuse naso-buccale, inconfort digestif en rapport avec de hauts niveaux de pression.",
+    trap: "PPC = traitement le plus efficace+++, « attèle pneumatique » qui lève l'obstacle des VAS quel que soit son siège ; générateur d'air sous pression à niveau réglable ; masque nasal++ ou bucco-nasal ; effets indésirables : tolérance cutanée, sécheresse naso-buccale, inconfort digestif (hauts niveaux de pression)."
+  },
+
+  /* ===== saos-28 : OAM et traitement positionnel (choix multiples) ===== */
+  {
+    id: "saos-28",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant l'orthèse d'avancée mandibulaire (OAM) et le traitement positionnel, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'OAM est un appareil orthodontique qui dégage le carrefour aéro-pharyngé en maintenant une propulsion forcée de la mandibule pendant le sommeil, en prenant appui sur les structures maxillaires." },
+      { id: "B", text: "Ses effets secondaires sont des douleurs de l'articulation temporo-maxillaire, des déplacements dentaires et des modifications de l'inclinaison des incisives." },
+      { id: "C", text: "Le SAOS positionnel est défini par la présence d'événements respiratoires au cours du sommeil survenant en majorité en décubitus dorsal, avec une fréquence 2 fois plus importante que dans les autres positions." },
+      { id: "D", text: "Le traitement positionnel fait appel à une orthèse anti-décubitus dorsal, en particulier en cas de SAOS modéré." },
+      { id: "E", text: "L'OAM agrandit le pharynx en stimulant électriquement les muscles dilatateurs pendant la nuit." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "OAM : appareil orthodontique ; principe mécanique : dégage le carrefour aéro-pharyngé en maintenant une propulsion forcée de la mandibule pendant le sommeil, en prenant appui sur les structures maxillaires. Effets secondaires : douleurs de l'articulation temporo-maxillaire, déplacements dentaires, modifications de l'inclinaison des incisives. Traitement positionnel : le SAOS positionnel est défini par la présence d'événements respiratoires au cours du sommeil survenant en majorité en décubitus dorsal, avec une fréquence 2 fois plus importante que dans les autres positions ; il est accessible à la mise en place d'une orthèse anti-décubitus dorsal, en particulier en cas de SAOS modéré.",
+    trap: "OAM = appareil orthodontique, propulsion forcée de la mandibule, appui sur les structures maxillaires ; effets secondaires : douleurs ATM, déplacements dentaires, modification de l'inclinaison des incisives ; SAOS positionnel = majorité en décubitus dorsal, fréquence ×2 vs autres positions, orthèse anti-décubitus dorsal surtout si SAOS modéré."
+  },
+
+  /* ===== saos-29 : Traitement chirurgical et indications (choix multiples, 3 réponses) ===== */
+  {
+    id: "saos-29",
+    courseId: "saos",
+    type: "multiple",
+    question: "Concernant le traitement chirurgical et les indications thérapeutiques dans le SAOS, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le traitement chirurgical vise à apporter une solution radicale au SAOS en proposant de lever définitivement l'obstacle au niveau des VAS ; ses options incluent la chirurgie vélo-amygdalienne, la chirurgie d'avancée mandibulaire et la chirurgie nasale (turbinectomie ou septoplastie)." },
+      { id: "B", text: "La chirurgie vélo-amygdalienne est recommandée en première intention chez tous les patients obèses ayant un SAOS sévère." },
+      { id: "C", text: "Dans le SAOS sévère, la PPC est la 1ère intention (+++), et l'OAM est une 2e intention en cas de refus ou d'intolérance à la PPC." },
+      { id: "D", text: "Dans le SAOS léger à modéré, la PPC ou l'OAM sont proposés en 1ère intention, la PPC étant à privilégier en cas de comorbidité cardiovasculaire grave ; le traitement positionnel peut être proposé en cas de SAOS positionnel." },
+      { id: "E", text: "La chirurgie d'avancée des maxillaires est recommandée en première intention chez les patients obèses avec comorbidité sévère." }
+    ],
+    answers: ["A", "C", "D"],
+    explanation: "Traitement chirurgical : objectif = apporter une solution radicale au SAOS en proposant de lever définitivement l'obstacle au niveau des VAS. Options : chirurgie vélo-amygdalienne ; chirurgie d'avancée mandibulaire ; chirurgie nasale : turbinectomie (cautérisation des cornets) ou septoplastie. Indications : SAOS sévère : PPC 1ère intention+++ ; OAM 2e intention en cas de refus ou d'intolérance à la PPC ; chirurgie vélo-amygdalienne recommandée uniquement en cas d'hypertrophie amygdalienne majeure, en l'absence d'obésité et de comorbidité sévère ; chirurgie d'avancée des maxillaires recommandée chez les patients refusant ou ne tolérant pas la PPC ou l'OAM, en l'absence d'obésité et de comorbidité sévère. SAOS léger à modéré : PPC ou OAM en 1ère intention (PPC à privilégier en présence d'une comorbidité CV grave) ; traitement positionnel en cas de SAOS positionnel ; chirurgie vélo-amygdalienne dans les mêmes conditions (hypertrophie amygdalienne majeure, absence d'obésité et de comorbidité sévère).",
+    trap: "Chirurgie : objectif radical (lever l'obstacle des VAS) ; options : vélo-amygdalienne, avancée mandibulaire, nasale (turbinectomie/septoplastie). SAOS sévère : PPC 1ère intention, OAM 2e si refus/intolérance PPC ; SAOS léger-modéré : PPC ou OAM 1ère intention (PPC si comorbidité CV grave), positionnel si SAOS positionnel ; chirurgie vélo-amygdalienne seulement si hypertrophie amygdalienne majeure, sans obésité ni comorbidité sévère ; avancée maxillaire si refus/intolérance PPC ou OAM, sans obésité ni comorbidité sévère."
+  },
+
+  /* ===== saos-30 : Conclusion (choix unique) ===== */
+  {
+    id: "saos-30",
+    courseId: "saos",
+    type: "single",
+    question: "Concernant la conclusion du cours sur le SAOS, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Le SAOS n'est pas un problème de santé publique car il n'a aucun retentissement sur la vigilance diurne." },
+      { id: "B", text: "Le SAOS est une affection toujours diagnostiquée, et sa prise en charge thérapeutique est toujours monodisciplinaire." },
+      { id: "C", text: "Le diagnostic positif repose uniquement sur les critères cliniques, sans aucun examen complémentaire." },
+      { id: "D", text: "Les patients à haut risque n'ont pas besoin d'être identifiés, car le SAOS évolue toujours favorablement sans traitement." },
+      { id: "E", text: "Le SAOS est un véritable problème de santé publique (++), de par ses complications cardiovasculaires et métaboliques et son retentissement sur la vigilance diurne ; c'est une affection généralement sous-diagnostiquée ; il faut savoir identifier les patients à haut risque ; le diagnostic positif repose sur des critères cliniques + PG ± PSG ; la prise en charge thérapeutique est multidisciplinaire (+++)." }
+    ],
+    answers: ["E"],
+    explanation: "Conclusion : le SAOS est un véritable problème de santé publique++, à travers ses complications cardiovasculaires (CV) et métaboliques ainsi que son retentissement sur la vigilance diurne. Il s'agit d'une affection généralement sous-diagnostiquée ; il faut savoir identifier les patients à haut risque. Le diagnostic positif repose sur des critères cliniques + PG ± PSG. La prise en charge thérapeutique du SAOS est multidisciplinaire+++.",
+    trap: "SAOS = problème de santé publique++ (complications CV et métaboliques, retentissement sur la vigilance diurne) ; sous-diagnostiqué ; identifier les patients à haut risque ; diagnostic = critères cliniques + PG ± PSG ; PEC multidisciplinaire+++."
+  },
+
+  /* ===== pid-01 : Définition des PID (choix unique) ===== */
+  {
+    id: "pid-01",
+    courseId: "pid",
+    type: "single",
+    question: "Concernant la définition des pneumopathies interstitielles diffuses (PID), quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Elles constituent un groupe hétérogène d'affections caractérisées par une atteinte de l'interstitium pulmonaire au premier plan, parfois une atteinte de l'espace bronchiolaire et alvéolaire, des opacités interstitielles diffuses à l'imagerie et un infiltrat interstitiel cellulaire ou fibreux (fibrose irréversible)." },
+      { id: "B", text: "Elles se limitent à une atteinte isolée de l'espace alvéolaire, sans atteinte de l'interstitium pulmonaire." },
+      { id: "C", text: "Leur point commun anatomopathologique est exclusivement cellulaire, la fibrose interstitielle étant toujours réversible." },
+      { id: "D", text: "Elles sont également appelées pneumopathies obstructives diffuses." },
+      { id: "E", text: "Elles sont définies par une obstruction bronchique réversible sous bronchodilatateurs." }
+    ],
+    answers: ["A"],
+    explanation: "Les pneumopathies interstitielles diffuses (PID), aussi appelées pneumopathies infiltrantes (ou infiltratives) diffuses, forment un groupe hétérogène d'affections caractérisées par 3 points communs : anatomique (atteinte de l'interstitium pulmonaire au premier plan, parfois une atteinte de l'espace bronchiolaire et alvéolaire), radiologique (opacités interstitielles diffuses) et anatomopathologique (infiltrat interstitiel cellulaire ou fibreux, avec fibrose irréversible).",
+    trap: "PID = groupe hétérogène ; 3 points communs : anatomique (interstitium au 1er plan, parfois bronchiolaire/alvéolaire), radiologique (opacités interstitielles diffuses), anatomopathologique (infiltrat cellulaire ou fibreux, fibrose irréversible) ; aussi appelées pneumopathies infiltrantes/infiltratives diffuses."
+  },
+
+  /* ===== pid-02 : Généralités, groupes évolutifs et démarche étiologique (choix multiples) ===== */
+  {
+    id: "pid-02",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant les généralités, les groupes évolutifs et la démarche étiologique des PID, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les PID constituent une entité unique, toujours d'origine infectieuse, ce qui simplifie la démarche étiologique." },
+      { id: "B", text: "Elles sont classiquement réparties en 2 groupes : les PID aiguës, d'installation rapide (< 3 semaines), et les PID subaiguës/chroniques, lentement progressives (> 3 mois)." },
+      { id: "C", text: "Elles posent un problème de diagnostic étiologique : plus de 200 entités différentes, dont certaines sont rares et beaucoup sont d'étiologie inconnue (idiopathique)." },
+      { id: "D", text: "La démarche étiologique repose sur un faisceau d'arguments : cliniques (anamnèse++, signes cliniques), radiologiques (TDM thoracique haute résolution), anatomopathologiques (histologie et LBA), biologiques (bilan immunologique, phosphocalcique...) et fonctionnels (EFR : pléthysmographie+++)." },
+      { id: "E", text: "Elles sont aussi appelées pneumopathies infiltrantes (ou infiltratives) diffuses." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Les PID, aussi appelées pneumopathies infiltrantes (ou infiltratives) diffuses, sont classiquement réparties en 2 groupes : PID aiguës (installation rapide < 3 semaines) et PID subaiguës/chroniques (lentement progressives > 3 mois). Elles posent un problème de diagnostic étiologique avec plus de 200 entités différentes, dont certaines rares et beaucoup d'étiologie inconnue (idiopathique). La démarche étiologique repose sur un faisceau d'arguments : cliniques (anamnèse++, signes cliniques), radiologiques (TDM thoracique haute résolution), anatomopathologiques (histologie et LBA), biologiques (bilan immunologique, phosphocalcique...) et fonctionnels (EFR : pléthysmographie+++).",
+    trap: "2 groupes : aiguës < 3 semaines / subaiguës-chroniques > 3 mois ; > 200 entités, rares, beaucoup idiopathiques ; faisceau d'arguments : clinique (anamnèse++), TDM HR, histologie + LBA, biologie, EFR (pléthysmographie+++) ; synonymes : pneumopathies infiltrantes/infiltratives diffuses."
+  },
+
+  /* ===== pid-03 : Rappel anatomique de l'interstitium pulmonaire (choix unique) ===== */
+  {
+    id: "pid-03",
+    courseId: "pid",
+    type: "single",
+    question: "Concernant le rappel anatomique de l'interstitium pulmonaire, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "L'interstitium pulmonaire correspond au tissu conjonctif de soutien des seuls axes broncho-vasculaires, à l'exclusion des cloisons inter- et intra-lobulaires." },
+      { id: "B", text: "L'interstitium pulmonaire est le tissu conjonctif de soutien des axes broncho-vasculaires et des cloisons (septa) inter- et intra-lobulaires ; il est divisé en 3 secteurs : périphérique (espace sous-pleural + cloisons inter-lobulaires), axial (cloisons péri-broncho-vasculaires + cloison centro-lobulaire) et paroi alvéolaire (cloisons inter-alvéolaires = cloisons intra-lobulaires)." },
+      { id: "C", text: "Le secteur périphérique comprend l'espace sous-pleural et les cloisons péri-broncho-vasculaires." },
+      { id: "D", text: "Le secteur axial comprend les cloisons inter-lobulaires et les cloisons intra-lobulaires." },
+      { id: "E", text: "La paroi alvéolaire correspond aux cloisons inter-lobulaires." }
+    ],
+    answers: ["B"],
+    explanation: "L'interstitium pulmonaire est le tissu conjonctif de soutien des axes broncho-vasculaires et des cloisons (septa) inter- et intra-lobulaires. Il est divisé en 3 secteurs : périphérique (espace sous-pleural + cloisons inter-lobulaires) ; axial (cloisons péri-broncho-vasculaires + cloison centro-lobulaire) ; paroi alvéolaire (cloisons inter-alvéolaires = cloisons intra-lobulaires).",
+    trap: "3 secteurs : périphérique = sous-pleural + inter-lobulaires ; axial = péri-broncho-vasculaires + centro-lobulaire ; paroi alvéolaire = inter-alvéolaires = intra-lobulaires."
+  },
+
+  /* ===== pid-04 : Étiopathogénie des PID (choix multiples) ===== */
+  {
+    id: "pid-04",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant l'étiopathogénie des PID, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La PID résulte de l'infiltration de l'interstitium pulmonaire par des éléments cellulaires (cellules inflammatoires, hyperplasiques ou néoplasiques) et/ou non cellulaires (exsudat/œdème, collagène, constituants organiques ou minéraux)." },
+      { id: "B", text: "L'infiltration de l'interstitium est toujours diffuse et d'intensité homogène, quelle que soit l'affection en cause." },
+      { id: "C", text: "En réponse à une agression initiale, une réaction inflammatoire s'installe avec accumulation des cellules mésenchymateuses permettant le développement d'une réparation tissulaire." },
+      { id: "D", text: "Si le processus initial persiste, le processus de réparation dépasse son objectif et une fibrose irréversible s'installe (fibroblastes)." },
+      { id: "E", text: "L'infiltration de l'interstitium pulmonaire est variable en intensité et en localisation." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "La PID est le résultat de l'infiltration de l'interstitium pulmonaire par des éléments cellulaires (cellules inflammatoires, hyperplasiques ou néoplasiques) et non cellulaires (exsudat/œdème, collagène, constituants organiques ou minéraux). L'infiltration est variable en intensité et en localisation. En réponse à une agression initiale, une réaction inflammatoire s'installe avec accumulation des cellules mésenchymateuses permettant une réparation tissulaire ; si le processus initial persiste, la réparation dépasse son objectif et une fibrose irréversible s'installe (fibroblastes).",
+    trap: "Cellules (inflammatoires, hyperplasiques, néoplasiques) + non cellulaires (exsudat/œdème, collagène, organique/minéral) ; infiltration d'intensité et de localisation variables ; agression → inflammation + cellules mésenchymateuses → réparation ; si persistance → fibrose irréversible (fibroblastes)."
+  },
+
+  /* ===== pid-05 : Classification des PID (choix multiples) ===== */
+  {
+    id: "pid-05",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant la classification des PID, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les PID idiopathiques comprennent notamment la fibrose pulmonaire idiopathique (FPI), la pneumopathie interstitielle non spécifique (PINS) idiopathique, la bronchiolite respiratoire avec PID, la pneumopathie interstitielle desquamative, la pneumopathie organisée cryptogénétique et la PID aiguë." },
+      { id: "B", text: "Les PID auto-immunes incluent les pneumopathies interstitielles avec manifestations auto-immunes, les vascularites à ANCA et des connectivites telles que la sclérodermie systémique, la polyarthrite rhumatoïde, la polymyosite/dermatomyosite, la connectivite mixte, le syndrome de Gougerot-Sjögren et le lupus érythémateux systémique." },
+      { id: "C", text: "Les granulomatoses et histiocytoses comprennent la sarcoïdose, l'histiocytose pulmonaire à cellules de Langerhans et d'autres granulomatoses." },
+      { id: "D", text: "Les PID d'hypersensibilité et les autres PID (expositions médicamenteuses ou professionnelles, PID à éosinophiles, lymphangioléiomyomatose, autres PID rares) font partie de la classification." },
+      { id: "E", text: "La sarcoïdose est classée parmi les PID idiopathiques, et la FPI parmi les PID d'hypersensibilité." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "Classification des PID en 5 groupes : PID idiopathiques (FPI, PINS idiopathique, bronchiolite respiratoire avec PID, PI desquamative, pneumopathie organisée cryptogénétique, PI aiguë, etc.) ; PID auto-immunes (PI avec manifestations auto-immunes, vascularite à ANCA, sclérodermie systémique, polyarthrite rhumatoïde, polymyosite/dermatomyosite, connectivite mixte, Gougerot-Sjögren, lupus érythémateux systémique, autres connectivites) ; PID d'hypersensibilité ; granulomatoses et histiocytoses (sarcoïdose, histiocytose pulmonaire à cellules de Langerhans, autres granulomatoses) ; autres PID (expositions médicamenteuses, expositions professionnelles, PID à éosinophiles, lymphangioléiomyomatose, autres PID rares).",
+    trap: "5 groupes : idiopathiques (FPI, PINS idiopathique, bronchiolite respiratoire avec PID, PI desquamative, pneumopathie organisée cryptogénétique, PI aiguë...), auto-immunes (connectivites, vascularites à ANCA), hypersensibilité, granulomatoses et histiocytoses (sarcoïdose, histiocytose langerhansienne), autres (médicamenteuses, professionnelles, à éosinophiles, LAM, rares)."
+  },
+
+  /* ===== pid-06 : PID chroniques : circonstances de découverte et clinique (choix multiples) ===== */
+  {
+    id: "pid-06",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant les circonstances de découverte et la symptomatologie clinique des PID chroniques, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La découverte peut être fortuite sur une radiographie thoracique ou une TDM thoracique, ou se faire devant des signes respiratoires (dyspnée chronique voire IRC) ou lors du bilan d'affections pouvant se compliquer de PID (néoplasie, connectivite++)." },
+      { id: "B", text: "Les signes fonctionnels sont non spécifiques, avec un début souvent insidieux : dyspnée d'effort d'installation progressive évoluant depuis plus de 3 mois et toux généralement sèche." },
+      { id: "C", text: "Les râles crépitants secs en « velcro », diffus et bilatéraux, font partie des signes physiques." },
+      { id: "D", text: "L'hippocratisme digital est un signe précoce et constant dès le début de la maladie." },
+      { id: "E", text: "L'hippocratisme digital est observé au stade d'IRC." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Circonstances de découverte des PID chroniques : découverte fortuite (radiographie ou TDM thoracique) ; signes respiratoires (dyspnée chronique voire IRC) ; bilan d'affections pouvant se compliquer d'une PID (néoplasie, connectivite++). Signes fonctionnels non spécifiques, début souvent insidieux : dyspnée d'effort d'installation progressive évoluant depuis plus de 3 mois, toux généralement sèche. Signes physiques : râles crépitants secs en « velcro » diffus et bilatéraux ; hippocratisme digital (stade d'IRC).",
+    trap: "CDD : fortuite (Rx/TDM), dyspnée chronique voire IRC, bilan néoplasie/connectivite++ ; SF non spécifiques, début insidieux, dyspnée d'effort progressive > 3 mois, toux sèche ; SP : râles crépitants secs en velcro diffus et bilatéraux, hippocratisme digital au stade d'IRC."
+  },
+
+  /* ===== pid-07 : Radiographie thoracique et TDM HR (choix multiples) ===== */
+  {
+    id: "pid-07",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant la radiographie thoracique et la TDM thoracique haute résolution (TDM HR) dans les PID chroniques, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Environ 10 % des PID passent inaperçues sur la radiographie thoracique, qui peut donc être normale." },
+      { id: "B", text: "La radiographie thoracique peut suggérer une PID en mettant en évidence un syndrome interstitiel et permettre d'objectiver un affaissement avec diminution des volumes pulmonaires." },
+      { id: "C", text: "La TDM HR est réalisée avec des coupes épaisses de 10 mm et ne permet pas de guider les prélèvements bronchoscopiques." },
+      { id: "D", text: "La TDM HR, réalisée en mode haute résolution avec des coupes millimétriques (1 mm), est l'examen clé diagnostique : elle participe au diagnostic positif, à l'orientation étiologique, au guidage des prélèvements bronchoscopiques (LBA+++) et à la surveillance de la réversibilité des lésions." },
+      { id: "E", text: "La TDM HR permet d'analyser la répartition et la prédominance des lésions (centrales ou périphériques, territoires supérieurs, moyens ou inférieurs)." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Radiographie thoracique : 10 % des PID passent inaperçues (Rx normale) ; elle suggère l'existence d'une PID en mettant en évidence un syndrome interstitiel et permet d'objectiver un affaissement avec diminution des volumes pulmonaires. TDM thoracique HR : réalisée en mode haute résolution (coupes millimétriques de 1 mm) ; examen clé diagnostique avec plusieurs intérêts : diagnostic positif, orientation étiologique, guidage des prélèvements bronchoscopiques (LBA+++), surveillance de la réversibilité des lésions. Elle analyse aussi la répartition et la prédominance des lésions.",
+    trap: "Rx thorax : 10 % des PID passent inaperçues (Rx normale) ; syndrome interstitiel ; affaissement avec ↓ volumes pulmonaires. TDM HR : coupes millimétriques 1 mm, examen clé : diagnostic positif, orientation étiologique, guidage des prélèvements bronchoscopiques (LBA+++), surveillance de la réversibilité ; répartition/prédominance des lésions."
+  },
+
+  /* ===== pid-08 : TDM HR : lésions élémentaires et aspects (choix multiples) ===== */
+  {
+    id: "pid-08",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant les lésions élémentaires et les aspects observés à la TDM thoracique haute résolution dans les PID, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La TDM HR peut identifier des nodules et micronodules, des réticulations, des kystes, des condensations pulmonaires, un verre dépoli, un rayon de miel et un épaississement péri-broncho-vasculaire." },
+      { id: "B", text: "Le verre dépoli est une hyperdensité du poumon qui efface complètement les structures vasculaires et bronchiques sous-jacentes." },
+      { id: "C", text: "Le rayon de miel correspond à des lésions kystiques jointives en couches successives à disposition sous-pleurale." },
+      { id: "D", text: "L'épaississement des cloisons inter-lobulaires donne des réticulations à larges mailles, tandis que l'épaississement des cloisons intra-lobulaires donne des réticulations fines au sein des lobules secondaires, parfois avec quelques bronchectasies de traction." },
+      { id: "E", text: "Les lésions associées recherchées à la TDM HR incluent les dilatations des bronches par traction, les adénopathies médiastinales et les lésions pleurales (épanchement liquidien ou gazeux, pachypleurite, plaques)." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "La TDM HR identifie les lésions élémentaires : nodules et micronodules (micronodules diffus en aspect de miliaire ou péri-lymphatiques le long de la plèvre et des scissures), réticulations, kystes, condensation pulmonaire, verre dépoli (hyperdensité du poumon n'effaçant pas les structures vasculaires et bronchiques sous-jacentes), rayon de miel (lésions kystiques jointives en couches successives à disposition sous-pleurale), épaississement péri-broncho-vasculaire. L'épaississement des cloisons inter-lobulaires donne des réticulations à larges mailles ; celui des cloisons intra-lobulaires donne des réticulations fines au sein des lobules secondaires, avec parfois quelques bronchectasies de traction. Lésions associées : DDB par traction, ADP médiastinales, lésions pleurales (épanchement liquidien ou gazeux, pachypleurite, plaques).",
+    trap: "Lésions élémentaires : nodules/micronodules, réticulations, kystes, condensation, verre dépoli (n'efface PAS les structures vasculaires/bronchiques), rayon de miel (kystes jointifs en couches successives sous-pleuraux), épaississement péri-broncho-vasculaire ; inter-lobulaire = larges mailles ; intra-lobulaire = fines réticulations + bronchectasies de traction ; lésions associées : DDB par traction, ADP médiastinales, atteinte pleurale."
+  },
+
+  /* ===== pid-09 : EFR dans les PID chroniques (choix multiples) ===== */
+  {
+    id: "pid-09",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant les explorations fonctionnelles respiratoires (EFR) dans les PID chroniques, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La pléthysmographie montre un trouble ventilatoire restrictif pur : CPT < 80 %, diminution homogène des volumes (CV) et des débits (VEMS), avec un rapport VEMS/CVL > 70 % (normal)." },
+      { id: "B", text: "La DLCO est abaissée (< 70 %), témoignant d'un trouble de la diffusion alvéolo-capillaire." },
+      { id: "C", text: "La gazométrie artérielle peut montrer une hypoxémie, parfois absente au repos mais se démasquant à l'effort." },
+      { id: "D", text: "Le test de marche de 6 minutes (TM6m) peut mettre en évidence une désaturation (SaO2)." },
+      { id: "E", text: "Le trouble ventilatoire des PID est typiquement obstructif, avec un rapport VEMS/CVL < 70 % et une CPT normale ou augmentée." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "EFR dans les PID chroniques : la pléthysmographie montre un trouble ventilatoire restrictif (TVR) pur avec CPT < 80 %, diminution homogène des volumes (CV) et des débits (VEMS), et rapport VEMS/CVL > 70 % (normal). La DLCO est abaissée (< 70 %), témoignant d'un trouble de la diffusion alvéolo-capillaire. La gazométrie artérielle peut montrer une hypoxémie, parfois absente au repos mais se démasquant à l'effort. Le test de marche de 6 minutes peut mettre en évidence une désaturation (SaO2).",
+    trap: "TVR pur : CPT < 80 %, ↓ homogène CV et VEMS, VEMS/CVL > 70 % (normal) ; DLCO < 70 % (trouble de diffusion alvéolo-capillaire) ; gazométrie : hypoxémie parfois absente au repos, démasquée à l'effort ; TM6m : désaturation (SaO2)."
+  },
+
+  /* ===== pid-10 : Fibrose pulmonaire idiopathique : généralités et clinique (choix multiples) ===== */
+  {
+    id: "pid-10",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant la fibrose pulmonaire idiopathique (FPI), quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "C'est une PID fibrosante irréversible de cause inconnue, caractérisée par un aspect histopathologique et/ou radiologique de pneumopathie interstitielle commune (PIC)." },
+      { id: "B", text: "Elle survient typiquement chez la femme jeune (< 40 ans) et s'accompagne fréquemment de signes extra-respiratoires." },
+      { id: "C", text: "Le terrain est celui d'un sujet âgé de plus de 60 ans, de sexe masculin ; les facteurs de risque incluent le tabagisme+++, le RGO, les infections virales et des facteurs génétiques." },
+      { id: "D", text: "La clinique associe une dyspnée d'effort chronique, une toux sèche réfractaire aux antitussifs, parfois une altération de l'état général (AEG), et à l'auscultation des râles crépitants secs en velcro aux deux bases, en l'absence de signes extra-respiratoires." },
+      { id: "E", text: "Le bilan immunologique est systématique et négatif (anticorps antinucléaires, anti-CCP, facteur rhumatoïde, ANCA)." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "La FPI est une PID fibrosante irréversible de cause inconnue, caractérisée par un aspect histopathologique et/ou radiologique de pneumopathie interstitielle commune (PIC). Terrain : sujet âgé > 60 ans, sexe masculin. Facteurs de risque : tabagisme+++, RGO, infections virales, facteurs génétiques. Clinique : dyspnée d'effort chronique, toux sèche réfractaire aux antitussifs +/- AEG ; à l'auscultation, râles crépitants secs en velcro aux 2 bases avec absence de signes extra-respiratoires+++. Le bilan immunologique est systématique et négatif (Ac antinucléaires, anti-CCP, FR, ANCA).",
+    trap: "FPI = PID fibrosante irréversible de cause inconnue, aspect histo et/ou radio de PIC ; sujet > 60 ans, masculin ; FDR : tabac+++, RGO, infections virales, génétique ; dyspnée d'effort chronique, toux sèche réfractaire aux antitussifs, +/- AEG ; velcro aux 2 bases ; absence de signes extra-respiratoires+++ ; bilan immunologique systématique négatif (AAN, anti-CCP, FR, ANCA)."
+  },
+
+  /* ===== pid-11 : FPI : TDM thoracique et démarche diagnostique (choix unique) ===== */
+  {
+    id: "pid-11",
+    courseId: "pid",
+    type: "single",
+    question: "Concernant la TDM thoracique haute résolution et la démarche diagnostique de la fibrose pulmonaire idiopathique (FPI), quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "La TDM thoracique de la FPI montre typiquement des opacités réticulaires à prédominance apicale et centrale, sans rayon de miel ni dilatation de bronches." },
+      { id: "B", text: "Un aspect TDM de pneumopathie interstitielle commune (PIC) ne permet jamais de retenir le diagnostic de FPI sans biopsie pulmonaire." },
+      { id: "C", text: "Le diagnostic de FPI repose sur la mise en évidence d'une anomalie immunologique spécifique." },
+      { id: "D", text: "La TDM thoracique montre un aspect de PIC : opacités réticulaires de prédominance basale et sous-pleurale, rayon de miel, dilatations de bronches par traction, sans signe incompatible avec le diagnostic de FPI." },
+      { id: "E", text: "Devant un aspect TDM typique de PIC, la biopsie pulmonaire chirurgicale est systématique pour affirmer la FPI." }
+    ],
+    answers: ["D"],
+    explanation: "La TDM thoracique de la FPI montre un aspect de pneumopathie interstitielle commune (PIC) : opacités réticulaires de prédominance basale et sous-pleurale, aspect de rayon de miel, dilatations de bronches par traction, et absence de signe incompatible avec le diagnostic de FPI. Le diagnostic positif repose sur l'exclusion des autres causes possibles de PID et soit sur un aspect TDM de PIC (sans biopsie pulmonaire), soit sur la combinaison d'aspects TDM et histologiques de PIC (avec biopsie). Le bilan immunologique est systématique et négatif.",
+    trap: "TDM FPI = PIC : réticulations basales et sous-pleurales + rayon de miel + DDB par traction, sans signe incompatible ; aspect TDM de PIC typique = diagnostic possible SANS biopsie après exclusion des autres causes ; bilan immunologique négatif."
+  },
+
+  /* ===== pid-12 : FPI : biopsie pulmonaire et critères diagnostiques (choix multiples) ===== */
+  {
+    id: "pid-12",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant la biopsie pulmonaire et les critères diagnostiques de la FPI, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La biopsie pulmonaire vidéo-assistée retrouve un aspect histologique de PIC avec hétérogénéité des lésions : coexistence de zones atteintes et de zones normales ou moins atteintes, et lésions d'âges différents." },
+      { id: "B", text: "L'histologie de la FPI montre une homogénéité parfaite des lésions, sans destruction de l'architecture normale du parenchyme pulmonaire." },
+      { id: "C", text: "L'histologie peut mettre en évidence une destruction de l'architecture normale du parenchyme pulmonaire (fibrose cicatricielle), des lésions en rayon de miel et des foyers de prolifération fibroblastique." },
+      { id: "D", text: "Le diagnostic positif repose sur l'exclusion des autres causes possibles de PID (pneumoconiose, connectivite, toxicité médicamenteuse...) et sur un aspect TDM de PIC (sans biopsie) ou sur une combinaison d'aspects TDM et histologiques de PIC (avec biopsie)." },
+      { id: "E", text: "La biopsie pulmonaire chirurgicale (vidéo-chirurgie) peut être indiquée dans les PID idiopathiques pour caractériser les patterns histologiques ou en l'absence d'orientation étiologique." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "La biopsie pulmonaire (vidéo-assistée++) montre un aspect histologique de PIC : hétérogénéité des lésions (coexistence de zones atteintes et de zones normales ou moins atteintes, lésions d'âges différents), destruction de l'architecture normale du parenchyme (fibrose cicatricielle), lésions en rayon de miel et foyers de prolifération fibroblastique. Le diagnostic positif de FPI repose sur l'exclusion des autres causes possibles de PID et sur l'un des 2 critères suivants : aspect TDM de PIC (pas de biopsie) ou combinaison d'aspects TDM et histologiques de PIC (avec biopsie). La biopsie pulmonaire chirurgicale est un examen de dernier recours, indiqué dans les PID idiopathiques pour la caractérisation des patterns histologiques ou en l'absence d'orientation étiologique.",
+    trap: "Histo FPI = hétérogénéité spatiale et temporelle +++, destruction de l'architecture, rayon de miel, foyers de prolifération fibroblastique ; diagnostic = exclusion des autres causes + aspect TDM de PIC (sans biopsie) OU TDM + histo de PIC (avec biopsie)."
+  },
+
+  /* ===== pid-13 : PID aiguës : définition et présentation clinique (choix unique) ===== */
+  {
+    id: "pid-13",
+    courseId: "pid",
+    type: "single",
+    question: "Concernant les pneumopathies interstitielles diffuses (PID) aiguës, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Elles s'installent en règle en moins de 15 jours, au maximum en moins d'un mois ; elles surviennent le plus souvent sur un poumon sain, mais peuvent correspondre à l'exacerbation d'une PID chronique (fibrose pulmonaire)." },
+      { id: "B", text: "Elles s'installent toujours sur une PID chronique fibrosante connue." },
+      { id: "C", text: "L'imagerie montre typiquement des opacités parenchymateuses localisées, et la gazométrie ne montre jamais d'hypoxémie sévère." },
+      { id: "D", text: "Elles se manifestent habituellement par une dyspnée d'effort progressive évoluant depuis plus de 3 mois, avec toux sèche." },
+      { id: "E", text: "Elles sont constamment afébriels et sans signe général." }
+    ],
+    answers: ["A"],
+    explanation: "Les PID aiguës s'installent en règle en moins de 15 jours, au maximum en moins d'un mois. Elles surviennent le plus souvent sur un poumon sain ; parfois, elles correspondent à l'exacerbation d'une PID chronique (fibrose pulmonaire). La clinique est peu spécifique : dyspnée rapidement progressive associée à une toux +/- productive, parfois tableau d'insuffisance respiratoire aiguë (IRA), syndrome fébrile, myalgie et asthénie. L'imagerie montre des opacités parenchymateuses diffuses et la gazométrie sanguine une hypoxémie parfois sévère.",
+    trap: "PID aiguë = < 15 jours (max < 1 mois), le plus souvent poumon sain, parfois exacerbation d'une PID chronique ; dyspnée rapidement progressive + toux +/- productive, IRA possible, syndrome fébrile, myalgies, asthénie ; opacités parenchymateuses diffuses ; hypoxémie parfois sévère."
+  },
+
+  /* ===== pid-14 : Orientation étiologique aigu/chronique et RCP (choix multiples) ===== */
+  {
+    id: "pid-14",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant l'orientation étiologique d'une PID et la concertation pluridisciplinaire, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Devant une PID aiguë (< 3 semaines), 4 grandes étiologies dominent : infectieuses, hémodynamiques, syndrome de détresse respiratoire aiguë (SDRA) et acutisation ou exacerbation d'une PID subaiguë ou chronique." },
+      { id: "B", text: "Devant une PID chronique, les étiologies sont dominées par la sarcoïdose, la FPI, les connectivites et la lymphangite carcinomateuse." },
+      { id: "C", text: "La démarche diagnostique étiologique et la prise en charge sont identiques, quelle que soit l'ancienneté des symptômes (aiguë ou chronique)." },
+      { id: "D", text: "La démarche étiologique repose sur un faisceau d'arguments : anamnèse, signes cliniques, imagerie, biologie, EFR, histologie et LBA." },
+      { id: "E", text: "Une approche multidisciplinaire (RCP) est nécessaire, réunissant notamment pneumologue, interniste, radiologue, anatomopathologiste et chirurgien thoracique." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "La démarche diagnostique étiologique et la prise en charge sont différentes selon que l'on se trouve devant une PID aiguë (< 3 semaines), dominée par 4 grandes étiologies (infectieuses, hémodynamiques, SDRA, acutisation ou exacerbation d'une PID subaiguë ou chronique), ou devant une PID chronique, dominée par la sarcoïdose, la FPI, les connectivites et la lymphangite carcinomateuse. La démarche étiologique repose sur un faisceau d'arguments : anamnèse, signes cliniques, imagerie, biologie, EFR, histologie et LBA, dans le cadre d'une approche multidisciplinaire (RCP) associant pneumologue, interniste, radiologue, anatomopathologiste et chirurgien thoracique.",
+    trap: "PID aiguë (< 3 semaines) : 4 grandes étiologies = infectieuses, hémodynamiques, SDRA, acutisation/exacerbation d'une PID subaiguë ou chronique ; PID chronique : sarcoïdose, FPI, connectivites, lymphangite carcinomateuse ; faisceau d'arguments (anamnèse, clinique, imagerie, biologie, EFR, histologie, LBA) + RCP."
+  },
+
+  /* ===== pid-15 : PID aiguë : interrogatoire et contexte (choix multiples) ===== */
+  {
+    id: "pid-15",
+    courseId: "pid",
+    type: "multiple",
+    question: "Lors de l'interrogatoire d'une PID aiguë, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Des antécédents personnels de cancer ou d'hémopathie maligne font rechercher une lymphangite carcinomateuse, de transplantation ou de cardiopathie un OAP, et de connectivite une exacerbation de PID chronique." },
+      { id: "B", text: "Un contexte d'immunodépression (VIH, traitement immunosuppresseur) fait évoquer notamment une pneumocystose." },
+      { id: "C", text: "Un contexte tuberculeux (absence de vaccination BCG, contage tuberculeux récent) fait évoquer une miliaire tuberculeuse." },
+      { id: "D", text: "Une exposition à des médicaments, gaz ou particules toxiques, ou drogues fait évoquer une hypersensibilité (PHS), tandis que l'exposition à des agents organiques fait évoquer un œdème lésionnel (SDRA)." },
+      { id: "E", text: "Un séjour dans un pays endémique doit faire rechercher des parasitoses." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Interrogatoire devant une PID aiguë : antécédents personnels de cancer et d'hémopathie maligne (lymphangite carcinomateuse), de transplantation, de cardiopathie (OAP) ou de connectivite (exacerbation de PID chronique) ; contexte d'immunodépression : VIH (pneumocystose), traitement immunosuppresseur ; contexte tuberculeux : absence de vaccination BCG, contage tuberculeux récent (miliaire tuberculeuse) ; exposition à des agents induisant un œdème lésionnel (SDRA : prise médicamenteuse, gaz ou particules toxiques, drogues) ou une hypersensibilité (PHS : agents organiques) ; séjour dans un pays endémique (parasitoses).",
+    trap: "Contexte PID aiguë : cancer/hémopathie → lymphangite carcinomateuse ; transplantation/cardiothérapie → OAP ; connectivite → exacerbation de PID chronique ; VIH/immunosuppresseurs → pneumocystose ; absence BCG/contage → miliaire ; médicaments/gaz/toxiques/drogues → œdème lésionnel (SDRA) ; agents organiques → PHS ; pays endémique → parasitoses."
+  },
+
+  /* ===== pid-16 : PID aiguë : examens paracliniques (choix multiples) ===== */
+  {
+    id: "pid-16",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant les examens paracliniques devant une PID aiguë, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'imagerie thoracique (radiographie ou TDM) peut montrer une surcharge hilaire, une cardiomégalie, une condensation alvéolaire, un verre dépoli ou des pleurésies." },
+      { id: "B", text: "Un bilan cardiaque est réalisé en 1ère intention en raison de la fréquence de l'œdème pulmonaire : ECG, ETT, BNP, avec test aux diurétiques en cas de doute." },
+      { id: "C", text: "La bronchoscopie avec LBA a un grand apport diagnostique : étude macroscopique, cytologique et microbiologique (identification du germe)." },
+      { id: "D", text: "Chez un patient stable, le LBA est très performant pour le diagnostic d'infection bactérienne, parasitaire ou mycologique (VIH++), d'alvéolite hémorragique, lymphocytaire ou neutrophilique." },
+      { id: "E", text: "Le bilan infectieux se limite à la NFS et à la CRP : il n'y a pas lieu de rechercher Pneumocystis jiroveci ni de réaliser de PCR multiplex." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "Examens paracliniques devant une PID aiguë : imagerie (radio ou TDM thoracique) montrant une surcharge hilaire, une cardiomégalie, une condensation alvéolaire, un verre dépoli, des pleurésies... ; bilan cardiaque en 1ère intention en raison de la fréquence de l'œdème pulmonaire (ECG, ETT, BNP ; test aux diurétiques si doute) ; bronchoscopie + LBA avec grand apport diagnostique (étude macroscopique, cytologique et microbiologique, identification du germe) ; si réalisable (patient stable), le LBA est très performant pour le diagnostic d'infection bactérienne, parasitaire, mycologique (VIH++), d'alvéolite hémorragique, lymphocytaire et neutrophilique. Le bilan infectieux comprend NFS, CRP, recherche de BK dans les expectorations, hémocultures, ECBE, ECBU, antigénurie, PCR multiplex, recherche de Pneumocystis jiroveci dans les expectorations induites, sérologies VIH et mycoplasme, dosage des précipitines.",
+    trap: "PID aiguë : imagerie (surcharge hilaire, cardiomégalie, condensation, verre dépoli, pleurésies) ; bilan cardiaque 1ère intention (ECG, ETT, BNP, diurétiques si doute) ; bronchoscopie + LBA = grand apport (macro, cyto, microbio ; infection, alvéolite hémorragique/lymphocytaire/neutrophilique) ; bilan infectieux large (BK, hémocultures, ECBE/ECBU, antigénurie, PCR multiplex, Pneumocystis, sérologies, précipitines)."
+  },
+
+  /* ===== pid-17 : PID aiguës de causes connues (choix multiples) ===== */
+  {
+    id: "pid-17",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant les étiologies des PID aiguës de causes connues, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les PID aiguës de cause connue sont dominées par les pneumoconioses et la sarcoïdose." },
+      { id: "B", text: "Une pneumopathie infectieuse peut être due à des bactéries intracellulaires (mycoplasme, chlamydia), des mycobactéries (tuberculose ou atypiques), des mycoses (pneumocystis, cryptococcus), des virus (grippe, SARS-CoV-2, VRS) ou des parasites (toxoplasmose)." },
+      { id: "C", text: "L'œdème pulmonaire aigu peut être cardiogénique ou lésionnel (SDRA)." },
+      { id: "D", text: "Une hémorragie alvéolaire peut s'observer dans le cadre de connectivites, de vascularites ou d'un syndrome de Goodpasture." },
+      { id: "E", text: "Les pneumopathies médicamenteuses, toxiques et radiques (cancers du sein, CBP) imposent de rechercher une chronologie et une régression à l'arrêt du traitement ; l'alvéolite allergique extrinsèque/PHS peut se révéler par un mode aigu, surtout après exposition à l'antigène organique." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "PID aiguës de causes connues : pneumopathie infectieuse selon le contexte immunologique (bactéries surtout intracellulaires : mycoplasme, chlamydia ; mycobactéries : tuberculose ou atypiques ; mycoses : pneumocystis, cryptococcus ; virus : grippe, SARS-CoV-2, VRS ; parasites : toxoplasmose) ; OAP cardiogénique et lésionnel (SDRA) ; hémorragie alvéolaire dans le cadre de connectivites, vascularites ou syndrome de Goodpasture ; pneumopathie médicamenteuse, toxique et radique (cancer du sein, CBP) avec chronologie++ et régression à l'arrêt du traitement ; alvéolite allergique extrinsèque/PHS (anciennement AAE), pouvant se révéler par un mode aigu surtout lors de l'exposition à l'antigène organique ; lymphangite carcinomateuse.",
+    trap: "PID aiguës connues : infections (bactéries intracellulaires, mycobactéries, mycoses, virus, parasites), OAP cardiogénique et lésionnel (SDRA), hémorragie alvéolaire (connectivites, vascularites, Goodpasture), médicaments/toxiques/radique (chronologie++, régression à l'arrêt), PHS/AAE (mode aigu après exposition à l'Ag organique), lymphangite carcinomateuse."
+  },
+
+  /* ===== pid-18 : PID aiguës de causes inconnues (choix unique) ===== */
+  {
+    id: "pid-18",
+    courseId: "pid",
+    type: "single",
+    question: "Concernant les PID aiguës de causes inconnues, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "La pneumopathie aiguë éosinophilique idiopathique, la POC, la PIA et l'exacerbation de PID chronique font partie des PID aiguës de causes connues." },
+      { id: "B", text: "La pneumopathie organisée cryptogénétique (POC) est classée parmi les causes infectieuses de PID aiguë." },
+      { id: "C", text: "Les PID aiguës de causes inconnues comprennent la pneumopathie aiguë éosinophilique idiopathique, la POC, la PIA et l'exacerbation de PID chronique." },
+      { id: "D", text: "Toutes les PID aiguës ont une étiologie identifiée après le bilan initial." },
+      { id: "E", text: "La lymphangite carcinomateuse fait partie des PID aiguës de causes inconnues." }
+    ],
+    answers: ["C"],
+    explanation: "Les PID aiguës de causes inconnues comprennent la pneumopathie aiguë éosinophilique idiopathique, la POC, la PIA et l'exacerbation de PID chronique. La lymphangite carcinomateuse, les infections, l'OAP, l'hémorragie alvéolaire, les pneumopathies médicamenteuses/toxiques/radiques et la PHS font partie des PID aiguës de causes connues.",
+    trap: "PID aiguës inconnues = pneumopathie aiguë éosinophilique idiopathique, POC, PIA, exacerbation de PID chronique ; la lymphangite carcinomateuse est une cause connue."
+  },
+
+  /* ===== pid-19 : PID chronique : interrogatoire (choix multiples) ===== */
+  {
+    id: "pid-19",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant l'interrogatoire devant une PID chronique, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Un âge < 40 ans oriente plutôt vers une sarcoïdose, un âge > 50 ans vers une FPI ; une femme en période d'activité génitale vers une LAM ; une ethnie noire vers une sarcoïdose." },
+      { id: "B", text: "Le tabagisme oriente vers l'histiocytose X et la DIP, et est plutôt contre le diagnostic d'AAE (± sarcoïdose)." },
+      { id: "C", text: "La prise d'huile de paraffine et de cocaïne ou d'ammoniac est sans rapport avec les PID ; les expositions professionnelles ne concernent que les poussières organiques." },
+      { id: "D", text: "Des antécédents familiaux de PID (sarcoïdose, FPI), un élevage d'animaux (AAE), une exposition à des poussières minérales (silice, amiante, aluminium) ou organiques (AAE fibrosante) sont recherchés." },
+      { id: "E", text: "Des antécédents de radiothérapie ou de pathologie tumorale ou de maladie de système connue sont recherchés." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Interrogatoire devant une PID chronique : terrain (âge < 40 ans : sarcoïdose ; > 50 ans : FPI ; femme en période d'activité génitale : LAM ; ethnie noire : sarcoïdose) ; tabagisme (histiocytose X et DIP ; à l'inverse, contre le diagnostic d'AAE ± sarcoïdose) ; antécédents familiaux de PID (sarcoïdose, FPI) ; élevage d'animaux (AAE) ; exposition professionnelle ou environnementale à des poussières minérales (pneumoconiose : silice, amiante, aluminium) ou organiques (AAE fibrosante) ; prise médicamenteuse (huile de paraffine) et de toxiques (cocaïne, ammoniac) ; antécédent de radiothérapie ; antécédent de pathologie tumorale ou de maladie de système connue.",
+    trap: "Terrain : < 40 ans sarcoïdose, > 50 ans FPI, femme en activité génitale LAM, ethnie noire sarcoïdose ; tabac = histiocytose X et DIP, plutôt contre AAE ± sarcoïdose ; ATCD familiaux (sarcoïdose, FPI) ; animaux (AAE) ; poussières minérales (silice, amiante, aluminium) ou organiques (AAE fibrosante) ; huile de paraffine, cocaïne, ammoniac ; radiothérapie ; tumeur ou maladie de système."
+  },
+
+  /* ===== pid-20 : PID chronique : signes fonctionnels, extra-respiratoires et physiques (choix multiples) ===== */
+  {
+    id: "pid-20",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant les signes cliniques des PID chroniques, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le mode d'installation est subaigu en quelques semaines ou lent sur plusieurs mois ou années ; les signes fonctionnels respiratoires sont non spécifiques : dyspnée d'effort d'aggravation progressive, toux chronique généralement sèche, douleur thoracique (atteinte pleurale ou pariétale), ± hémoptysie." },
+      { id: "B", text: "Les signes extra-respiratoires sont rares et n'orientent jamais vers une connectivite." },
+      { id: "C", text: "Un syndrome sec oculo-buccal oriente vers un syndrome de Gougerot-Sjögren, un phénomène de Raynaud vers une sclérodermie, une éruption en aile de papillon vers un LED et un gonflement des parotides vers une sarcoïdose." },
+      { id: "D", text: "Des signes oculaires, articulaires, musculaires ou neurologiques peuvent être observés ; l'asthénie et/ou une altération de l'état général (AEG) sont des signes généraux (FPI)." },
+      { id: "E", text: "L'examen physique peut retrouver une cyanose (fibrose), un hippocratisme digital (fibrose au stade d'IRC) et des atteintes extra-respiratoires cutanées, ganglionnaires, oculaires ou une hépatosplénomégalie (sarcoïdose, maladie de système)." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "PID chronique : mode d'installation subaigu en quelques semaines ou lent sur plusieurs mois ou années. Signes fonctionnels respiratoires non spécifiques : dyspnée d'effort d'aggravation progressive, toux chronique généralement sèche, douleur thoracique (atteinte pleurale ou pariétale), ± hémoptysie. Signes extra-respiratoires (connectivites+++) : syndrome sec oculo-buccal (Gougerot-Sjögren), phénomène de Raynaud (sclérodermie), éruption cutanée en aile de papillon (LED), gonflement des parotides (sarcoïdose), signes oculaires, articulaires, musculaires, neurologiques. Signes généraux : asthénie ± AEG (FPI). Signes physiques : râles crépitants secs en velcro (fréquents dans la FPI aux zones basales et périphériques et les PID liées aux connectivites), cyanose (fibrose), hippocratisme digital (fibrose au stade d'IRC), atteintes extra-respiratoires cutanées, ganglionnaires, oculaires, hépato-splénomégalie (sarcoïdose, maladie de système).",
+    trap: "Installation subaiguë ou lente ; dyspnée d'effort progressive, toux chronique sèche, douleur thoracique, ± hémoptysie ; extra-respiratoire = connectivites+++ (Gougerot : syndrome sec ; sclérodermie : Raynaud ; LED : aile de papillon ; sarcoïdose : parotidomégalie) ; asthénie ± AEG ; velcro (FPI : bases et périphérie, connectivites), cyanose et hippocratisme digital (fibrose/IRC), atteintes extra-respiratoires (sarcoïdose, maladie de système)."
+  },
+
+  /* ===== pid-21 : PID chronique : examens biologiques (choix multiples) ===== */
+  {
+    id: "pid-21",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant les examens biologiques devant une PID chronique, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La NFS recherche uniquement une hyperleucocytose à polynucléaires neutrophiles ; l'hyperéosinophilie et la lymphopénie n'ont aucun intérêt." },
+      { id: "B", text: "La NFS peut montrer une lymphopénie ou une hyperéosinophilie ; la CRP et la VS peuvent montrer un syndrome inflammatoire biologique." },
+      { id: "C", text: "Le bilan rénal, le BNP (insuffisance cardiaque), le bilan hépatique et les CPK (polymyosite, dermatomyosite, sclérodermie) font partie du bilan." },
+      { id: "D", text: "Le dosage des précipitines sanguines (PHS), le bilan phosphocalcique avec protéinurie des 24 h, calcémie, calciurie, phosphorémie (sarcoïdose, amylose) et l'enzyme de conversion de l'angiotensine (ECA) (sarcoïdose) sont utiles." },
+      { id: "E", text: "Les LDH et l'électrophorèse des protéines plasmatiques orientent vers une hémopathie maligne ; les ANCA vers une vascularite ; le bilan immunologique (FR, anti-CCP, AAN, anti-DNA natifs, anti-SSA/SSB, anti-synthétases) vers une connectivite." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Examens biologiques devant une PID chronique : NFS (lymphopénie, hyperéosinophilie) ; CRP et VS (syndrome inflammatoire biologique) ; bilan rénal (insuffisance rénale) ; BNP (insuffisance cardiaque) ; bilan hépatique ; CPK (polymyosite, dermatomyosite, sclérodermie) ; dosage des précipitines sanguines (PHS) ; bilan phosphocalcique : protéinurie des 24 h, calcémie, calciurie, phosphorémie (sarcoïdose, amylose) ; enzyme de conversion de l'angiotensine (ECA) (sarcoïdose) ; LDH et électrophorèse des protéines plasmatiques (EPP) (hémopathies malignes) ; ANCA (vascularites) ; bilan immunologique (connectivites) : facteur rhumatoïde (FR), Ac anti-CCP, Ac antinucléaires (AAN), Ac anti-DNA natifs, Ac anti-SSA et anti-SSB, Ac anti-synthétases.",
+    trap: "Biologie PID chronique : NFS (lymphopénie, hyperéosinophilie), CRP/VS, bilan rénal, BNP, bilan hépatique, CPK (myosites, sclérodermie), précipitines (PHS), phosphocalcique + protéinurie 24 h (sarcoïdose, amylose), ECA (sarcoïdose), LDH + EPP (hémopathies), ANCA (vascularites), bilan immunologique (FR, anti-CCP, AAN, anti-DNA, anti-SSA/SSB, anti-synthétases)."
+  },
+
+  /* ===== pid-22 : PID chronique : EFR étiologique et bronchoscopie (choix multiples) ===== */
+  {
+    id: "pid-22",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant l'apport de l'EFR et de la bronchoscopie dans la démarche étiologique des PID chroniques, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'intérêt étiologique de l'EFR est limité : un trouble ventilatoire obstructif (TVO) oriente vers une PID s'accompagnant d'une atteinte des voies aériennes (sarcoïdose, histiocytose X)." },
+      { id: "B", text: "Une fonction respiratoire normale associée à des anomalies radiologiques importantes oriente vers une sarcoïdose." },
+      { id: "C", text: "Une altération de l'hématose même au repos se voit souvent dans la PHS." },
+      { id: "D", text: "La bronchoscopie ne permet aucun prélèvement utile ; l'aspect macroscopique et les biopsies sont sans intérêt dans la sarcoïdose ou la lymphangite carcinomateuse." },
+      { id: "E", text: "La bronchoscopie, guidée par les données cliniques et surtout scénographiques, permet des prélèvements : aspect macroscopique (granulations dans la sarcoïdose, épaississements muqueux dans la lymphangite carcinomateuse), biopsies étagées (sarcoïdose, lymphangite), trans-bronchiques (sarcoïdose), écho-guidées EBUS (sarcoïdose médiastinale++) et LBA." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "EFR devant une PID chronique : intérêt étiologique limité ; un trouble ventilatoire obstructif (TVO) oriente vers une PID s'accompagnant d'une atteinte des voies aériennes (sarcoïdose, histiocytose X) ; une fonction respiratoire normale avec anomalies radiologiques importantes oriente vers une sarcoïdose ; une altération de l'hématose même au repos se voit souvent dans la PHS. La bronchoscopie permet des prélèvements guidés par les données cliniques et surtout scénographiques : aspect macroscopique (granulations dans la sarcoïdose, épaississements de la muqueuse bronchique dans la lymphangite carcinomateuse), biopsies étagées (suspicion de sarcoïdose ou de lymphangite carcinomateuse), trans-bronchiques (sarcoïdose), écho-guidées EBUS (sarcoïdose médiastinale++), et lavage broncho-alvéolaire (LBA+++).",
+    trap: "EFR étiologique limité : TVO → sarcoïdose ou histiocytose X (atteinte des VA) ; fonction normale + anomalies radio importantes → sarcoïdose ; hématose altérée même au repos → souvent PHS. Bronchoscopie : granulations (sarcoïdose), épaississements muqueux (lymphangite), biopsies étagées, trans-bronchiques, EBUS (sarcoïdose médiastinale++), LBA+++."
+  },
+
+  /* ===== pid-23 : LBA : valeur diagnostique et orientation étiologique (choix multiples) ===== */
+  {
+    id: "pid-23",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant le liquide de lavage broncho-alvéolaire (LBA) dans les PID, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le LBA a une grande valeur diagnostique étiologique : il permet d'écarter une infection (MEV du germe) et un cancer (cellules néoplasiques)." },
+      { id: "B", text: "La numération-formule alvéolaire distingue les alvéolites lymphocytaire, neutrophilique, éosinophilique, macrophagique et panachée ; l'immunophénotypage lymphocytaire (rapport CD4/CD8) et la recherche de corps asbestosiques ou de silice au LAFP sont utiles." },
+      { id: "C", text: "Une hypercellularité macrophagique (> 250 000 cellules/ml et 90 % de macrophages) oriente vers le tabagisme ; chez un fumeur actif avec nodules, une histiocytose langerhansienne peut être évoquée avec CD1a > 5 %." },
+      { id: "D", text: "Une lymphocytose > 15 % oriente notamment vers la sarcoïdose (CD4, rapport CD4/CD8 > 2) ou la PHS (CD8, rapport CD4/CD8 < 1), mais aussi vers une pneumoconiose, une tuberculose ou infection virale, ou une pneumopathie médicamenteuse." },
+      { id: "E", text: "Une éosinophilie > 5 % oriente vers une infection bactérienne (souvent > 50 %) ; une neutrophilie > 10 % oriente vers une pneumopathie à éosinophiles ou l'asthme." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "Le LBA a une grande valeur diagnostique étiologique : il permet d'écarter l'infection (MEV du germe) et le cancer (cellules néoplasiques), de réaliser une numération-formule alvéolaire (alvéolite lymphocytaire, neutrophilique, éosinophilique, macrophagique ou panachée), un immunophénotypage lymphocytaire (rapport CD4/CD8) et la recherche de corps asbestosiques ou de silice au LAFP. Orientation : hypercellularité macrophagique (> 250 000 cellules/ml et 90 % de macrophages) → tabagisme ; fumeur actif + nodules → histiocytose langerhansienne avec CD1a > 5 % ; lymphocytose > 15 % → sarcoïdose (CD4, CD4/CD8 > 2), PHS (CD8, CD4/CD8 < 1), pneumoconiose, tuberculose, infection virale, pneumopathie médicamenteuse ; éosinophiles > 5 % → pneumopathie à éosinophiles (asthme, parasite, médicament, granulomatose éosinophile avec polyangéite, aspergillose broncho-pulmonaire allergique, etc.) ; neutrophiles > 10 % → infection (souvent très élevés, > 50 %), FPI, connectivites (polyarthrite rhumatoïde, sclérodermie...), PHS (phase aiguë, réexposition), asbestose ; formule mixte → tuberculose, PINS, POC ; aspect rosé (sidérophages > 20 %, score de Golde > 100, érythrophagocytose) → hémorragie intra-alvéolaire.",
+    trap: "LBA : écarte infection et cancer ; NF alvéolaire (lympho, neutro, éosino, macro, panachée) + CD4/CD8 + LAFP (asbestosique, silice). Macro > 250 000/ml et 90 % → tabac ; fumeur + nodules + CD1a > 5 % → histiocytose langerhansienne ; lympho > 15 % → sarcoïdose (CD4, ratio > 2), PHS (CD8, ratio < 1), pneumoconiose, TB/virus, médicaments ; éosino > 5 % → pneumopathie à éosinophiles ; neutro > 10 % → infection (souvent > 50 %), FPI, connectivites, PHS aiguë/réexposition, asbestose ; mixte → TB, PINS, POC ; rosé → hémorragie intra-alvéolaire."
+  },
+
+  /* ===== pid-24 : Place de l'histologie dans la démarche étiologique (choix unique) ===== */
+  {
+    id: "pid-24",
+    courseId: "pid",
+    type: "single",
+    question: "Concernant la place de l'histologie dans la démarche étiologique d'une PID chronique, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "La biopsie pulmonaire chirurgicale (vidéo-chirurgie) est l'examen de première intention devant toute PID chronique, avant la TDM HR et le LBA." },
+      { id: "B", text: "Les biopsies de localisations extrathoraciques facilement accessibles (cutanées, ganglionnaires, glandes salivaires accessoires) sont réservées aux PID idiopathiques et n'ont aucun intérêt dans le syndrome de Gougerot-Sjögren, la sarcoïdose ou l'amylose." },
+      { id: "C", text: "La biopsie hépatique ou musculaire est systématique, même en l'absence d'anomalie biologique." },
+      { id: "D", text: "La biopsie pulmonaire chirurgicale est formellement contre-indiquée dans le bilan des PID idiopathiques." },
+      { id: "E", text: "La biopsie pulmonaire chirurgicale (vidéo-chirurgie) est un examen de dernier recours, indiqué dans les PID idiopathiques pour la caractérisation des patterns histologiques ou en l'absence d'orientation étiologique." }
+    ],
+    answers: ["E"],
+    explanation: "Histologie devant une PID chronique : biopsie de localisations extrathoraciques facilement accessibles (cutanées, ganglionnaires, glandes salivaires accessoires : syndrome de Gougerot-Sjögren, sarcoïdose, amylose) ; biopsie hépatique ou musculaire si anomalie biologique ; biopsie pulmonaire chirurgicale (vidéo-chirurgie) en dernier recours, indiquée dans les PID idiopathiques pour la caractérisation des patterns histologiques ou en l'absence d'orientation étiologique.",
+    trap: "Histologie : d'abord biopsies extrathoraciques accessibles (cutanées, ganglionnaires, glandes salivaires accessoires : Gougerot, sarcoïdose, amylose) ; hépatique ou musculaire SI anomalie biologique ; biopsie pulmonaire chirurgicale = dernier recours, PID idiopathiques (patterns histologiques) ou absence d'orientation étiologique."
+  },
+
+  /* ===== pid-25 : Au terme de la démarche : diagnostic certain, probable ou incertain (choix multiples) ===== */
+  {
+    id: "pid-25",
+    courseId: "pid",
+    type: "multiple",
+    question: "Au terme de la démarche étiologique devant une PID chronique, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Sont classées en diagnostic certain : sarcoïdose, PHS, lymphangite carcinomateuse, POC, pneumonie à éosinophile et protéinose alvéolaire." },
+      { id: "B", text: "Parmi les diagnostics probables figurent la FPI, les pneumoconioses, l'histiocytose X, la LAM et les PID médicamenteuses." },
+      { id: "C", text: "La FPI est classée dans les diagnostics certains, sans besoin d'argument clinique ou scannographique." },
+      { id: "D", text: "Lorsque le diagnostic reste incertain, le recours à la biopsie pulmonaire chirurgicale est discuté." },
+      { id: "E", text: "Cette démarche s'intègre dans une approche multidisciplinaire (RCP), associant pneumologue, interniste, radiologue, anatomopathologiste et chirurgien thoracique." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Au terme de la démarche étiologique devant une PID chronique : diagnostic certain = sarcoïdose, PHS, lymphangite carcinomateuse, POC, pneumonie à éosinophile, protéinose alvéolaire ; diagnostic probable = conjonction d'arguments cliniques, scannographiques et biologiques : FPI, pneumoconioses, histiocytose X, LAM, médicaments ; diagnostic incertain = biopsie pulmonaire chirurgicale. Cette démarche s'intègre dans une approche multidisciplinaire (RCP) : pneumologue, interniste, radiologue, anatomopathologiste, chirurgien thoracique.",
+    trap: "Fin de démarche : certain = sarcoïdose, PHS, lymphangite carcinomateuse, POC, pneumonie à éosinophile, protéinose alvéolaire ; probable = conjonction d'arguments cliniques + scannographiques + biologiques (FPI, pneumoconioses, histiocytose X, LAM, médicaments) ; incertain → biopsie pulmonaire chirurgicale ; RCP."
+  },
+
+  /* ===== pid-26 : Étiologies des PID chroniques : causes connues (choix multiples) ===== */
+  {
+    id: "pid-26",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant les étiologies des PID chroniques de causes connues, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La lymphangite carcinomateuse est une étiologie exceptionnelle devant laquelle il est inutile de rechercher un cancer primitif." },
+      { id: "B", text: "La PHS résulte d'une exposition répétée à des agents organiques (poumon de fermier, poumon des éleveurs d'oiseaux) ; les pneumoconioses d'une exposition professionnelle à des poussières minérales (silicose, sidérose, asbestose)." },
+      { id: "C", text: "Les PID associées aux connectivites (LED, Gougerot-Sjögren, sclérodermie, PR...) et aux vascularites (polyangéite microscopique [PAM], granulomatose éosinophile avec polyangéite [maladie de Wegener]...) sont des causes connues." },
+      { id: "D", text: "Les PID médicamenteuses (Pneumotox.com) répondent à plusieurs mécanismes (immunoallergique, réaction à éosinophiles, granulomatose, pneumonie organisée, PID fibrosante) ; exemples : amiodarone, bléomycine, méthotrexate." },
+      { id: "E", text: "Les PID post-radiques (cancer du sein ou CBP), les toxiques inhalés (mercure, ammoniac) ou ingérés (Paraquat) et les maladies de surcharge (Gaucher, Niemann-Pick) sont aussi des causes connues." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "PID chroniques de causes connues : lymphangite carcinomateuse (toujours y penser, nécessité de rechercher un cancer primitif) ; PHS (exposition répétée à des agents organiques : poumon de fermier, poumon des éleveurs d'oiseaux) ; pneumoconioses (exposition professionnelle à des poussières minérales : silicose, sidérose, asbestose) ; PID associées aux connectivites (LED, Gougerot-Sjögren, sclérodermie, PR...) et vascularites (polyangéite microscopique [PAM], granulomatose éosinophile avec polyangéite [maladie de Wegener]) ; PID médicamenteuses (Pneumotox.com : mécanismes immunoallergique, réaction à éosinophiles, granulomatose, pneumonie organisée, PID fibrosante ; ex. amiodarone, bléomycine, méthotrexate) ; PID post-radique (cancer du sein ou CBP) ; PID toxiques inhalées (mercure, ammoniac) ou ingérées (Paraquat) ; PID de surcharge (maladie de Gaucher, maladie de Niemann-Pick).",
+    trap: "Causes connues : lymphangite carcinomateuse (chercher le cancer primitif), PHS (agents organiques : fermier, éleveurs d'oiseaux), pneumoconioses (poussières minérales : silice, amiante, métaux), connectivites et vascularites (PAM, Wegener), médicaments (Pneumotox ; amiodarone, bléomycine, méthotrexate), post-radique (sein, CBP), toxiques (mercure, ammoniac, Paraquat), surcharge (Gaucher, Niemann-Pick)."
+  },
+
+  /* ===== pid-27 : Étiologies des PID chroniques : causes inconnues (choix multiples) ===== */
+  {
+    id: "pid-27",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant les PID chroniques de causes inconnues, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La sarcoïdose et les PID idiopathiques (voir classification) font partie des PID chroniques de causes inconnues." },
+      { id: "B", text: "Parmi les autres PID de causes inconnues figurent la LAM, la protéinose alvéolaire, l'histiocytose langerhansienne et la pneumopathie chronique à éosinophiles idiopathique." },
+      { id: "C", text: "La silicose, l'asbestose et la PHS font partie des PID chroniques de causes inconnues." },
+      { id: "D", text: "Les PID idiopathiques regroupent notamment la FPI, la PINS idiopathique, la bronchiolite respiratoire avec PID, la PI desquamative, la pneumopathie organisée cryptogénétique et la PI aiguë." },
+      { id: "E", text: "Ces affections bénéficient toutes d'un traitement étiologique spécifique permettant d'obtenir constamment la guérison." }
+    ],
+    answers: ["A", "B", "D"],
+    explanation: "PID chroniques de causes inconnues : sarcoïdose ; PID idiopathiques (voir classification : FPI, PINS idiopathique, bronchiolite respiratoire avec PID, PI desquamative, pneumopathie organisée cryptogénétique, PI aiguë, etc.) ; autres PID : LAM, protéinose alvéolaire, histiocytose langerhansienne, pneumopathie chronique à éosinophiles idiopathique. La silicose, l'asbestose et la PHS sont des causes connues, respectivement pneumoconiose et hypersensibilité.",
+    trap: "Causes inconnues : sarcoïdose, PID idiopathiques (FPI, PINS idiopathique, bronchiolite respiratoire avec PID, PI desquamative, POC, PI aiguë...), autres PID = LAM, protéinose alvéolaire, histiocytose langerhansienne, pneumopathie chronique à éosinophiles idiopathique ; silicose/asbestose/PHS = causes connues."
+  },
+
+  /* ===== pid-28 : Évolution et complications des PID (choix multiples) ===== */
+  {
+    id: "pid-28",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant l'évolution et les complications des PID, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'évolution peut être marquée par une résolution spontanée parfois (ex. sarcoïdose) ou par une aggravation progressive de la fonction respiratoire." },
+      { id: "B", text: "Une exacerbation aiguë, une embolie pulmonaire, un pneumothorax (ex. histiocytose X, pneumocystose, tuberculose) ou des infections respiratoires peuvent survenir." },
+      { id: "C", text: "Une hypertension pulmonaire (HTP) et un cœur pulmonaire chronique (CPC) peuvent compliquer l'évolution." },
+      { id: "D", text: "La survenue d'un cancer pulmonaire est exceptionnelle et n'est pas associée à certaines PID chroniques comme la pneumoconiose ou la FPI." },
+      { id: "E", text: "Un cancer pulmonaire peut compliquer l'évolution, notamment en cas de pneumoconiose ou de FPI." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Évolution et complications des PID : résolution spontanée parfois (ex. sarcoïdose) ; aggravation progressive de la fonction respiratoire ; exacerbation aiguë ; embolie pulmonaire ; pneumothorax (ex. histiocytose X, pneumocystose, tuberculose) ; infections respiratoires ; hypertension pulmonaire (HTP) et cœur pulmonaire chronique (CPC) ; cancer pulmonaire (ex. pneumoconiose, FPI).",
+    trap: "Évolution : résolution spontanée parfois (sarcoïdose), aggravation progressive de la fonction respiratoire, exacerbation aiguë, embolie pulmonaire, pneumothorax (histiocytose X, pneumocystose, tuberculose), infections respiratoires, HTP et CPC, cancer pulmonaire (pneumoconiose, FPI)."
+  },
+
+  /* ===== pid-29 : Traitement des PID : objectifs, moyens et indications (choix multiples) ===== */
+  {
+    id: "pid-29",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant le traitement des PID, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le traitement étiologique n'a aucune place dans les PID : l'arrêt du tabac, l'éviction des facteurs responsables et les anti-infectieux ne sont pas indiqués." },
+      { id: "B", text: "Les objectifs du traitement sont d'améliorer les symptômes, la survie et la qualité de vie, d'agir sur l'inflammation, d'arrêter ou de ralentir l'évolution vers la fibrose et l'IRC, de traiter l'étiologie et les complications (exacerbations++)." },
+      { id: "C", text: "Les moyens symptomatiques incluent l'oxygénothérapie, la ventilation non invasive (VNI), les anticoagulants, le traitement diurétique en cas d'insuffisance cardiaque droite (surcharge) et la réhabilitation respiratoire." },
+      { id: "D", text: "La corticothérapie orale (1 mg/kg/j pendant 1 mois puis dégression progressive selon la réponse clinique, avec traitement adjuvant : IPP, anti-ostéoporotique, vitamine D ± calcium) est indiquée dans la sarcoïdose et la PHS ; les immunosuppresseurs (méthotrexate, azathioprine 3 mg/kg/j soit 150 mg/j, cyclophosphamide 100 à 150 mg/j) dans les formes réfractaires de sarcoïdose et les PID liées aux connectivites et vascularites." },
+      { id: "E", text: "Les antifibrosants (nintédanib, pirfénidone) sont indiqués dans la FPI++, la transplantation pulmonaire dans la FPI et les PINS fibrosantes au stade terminal (IRC au stade de CPC), et les vaccinations antigrippale, anti-pneumococcique et anti-SARS-CoV-2 sont recommandées." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Traitement des PID : objectifs = améliorer les symptômes, la survie et la qualité de vie, agir sur l'inflammation, arrêter ou ralentir l'évolution vers la fibrose et l'IRC, traiter l'étiologie et les complications (exacerbations++). Moyens symptomatiques : oxygénothérapie, ventilation non invasive (VNI), anticoagulants, traitement diurétique en cas d'insuffisance cardiaque droite (surcharge), réhabilitation respiratoire. Traitement étiologique : arrêt du tabac (PID liées au tabac : bronchiolite-PI, histiocytose X, DIP, FPI), éviction des facteurs responsables (médicament dans les PID médicamenteuses, exposition antigénique dans la PHS, exposition professionnelle dans les pneumoconioses), traitement antimicrobien adapté dans les PID aiguës infectieuses. Composante inflammatoire : corticothérapie orale 1 mg/kg/j pendant 1 mois puis dégression progressive selon la réponse clinique, avec traitement adjuvant (IPP, anti-ostéoporotique, supplémentation en vitamine D ± calcium), indiquée dans la sarcoïdose et la PHS ; immunosuppresseurs : méthotrexate (MTX), azathioprine (Imurel) 3 mg/kg/j (total 150 mg/j), cyclophosphamide (Endoxan) 100 à 150 mg/j, indiqués dans les formes réfractaires de sarcoïdose et les PID liées aux connectivites et vascularites. Autres : antifibrosants nintédanib (Ofev) et pirfénidone (Esbriet), indiqués dans la FPI++ ; transplantation pulmonaire dans la FPI et les PINS fibrosantes au stade terminal de la maladie (IRC au stade de CPC) ; vaccinations antigrippale, anti-pneumococcique et anti-SARS-CoV-2.",
+    trap: "Objectifs : symptômes, survie/qualité de vie, inflammation, freiner fibrose/IRC, étiologie, complications (exacerbations++) ; symptomatique : O2, VNI, anticoagulants, diurétiques si ICD, réhabilitation ; étiologique : arrêt tabac, éviction de l'agent (médicament, Ag PHS, exposition professionnelle), anti-infectieux ; corticoïdes 1 mg/kg/j 1 mois puis dégression (sarcoïdose, PHS) + adjuvant (IPP, anti-ostéoporotique, vitamine D ± calcium) ; immunosuppresseurs (MTX, azathioprine 3 mg/kg/j = 150 mg/j, cyclophosphamide 100-150 mg/j) dans formes réfractaires de sarcoïdose et PID connectivites/vascularites ; antifibrosants (nintédanib, pirfénidone) FPI++ ; transplantation FPI et PINS fibrosantes terminales (IRC/CPC) ; vaccinations antigrippale, anti-pneumococcique, anti-SARS-CoV-2."
+  },
+
+  /* ===== pid-30 : Surveillance et conclusion des PID (choix multiples) ===== */
+  {
+    id: "pid-30",
+    courseId: "pid",
+    type: "multiple",
+    question: "Concernant la surveillance et la conclusion des PID, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La surveillance a pour seul objectif de suivre l'évolution radiologique ; la réponse au traitement n'est pas évaluée." },
+      { id: "B", text: "La surveillance vise à suivre l'évolution de la maladie et la réponse au traitement." },
+      { id: "C", text: "Tous les 3 à 6 mois, on évalue la clinique, la radiographie thoracique, l'EFR et le test de marche de 6 minutes (TM6m)." },
+      { id: "D", text: "La TDM thoracique et l'ETT sont réalisées à chaque consultation tous les 3 à 6 mois, au même rythme que la clinique et les EFR." },
+      { id: "E", text: "Les PID constituent un groupe hétérogène d'affections pulmonaires ayant en commun une atteinte interstitielle diffuse ; la démarche diagnostique est assez complexe, parfois avec recours à la biopsie pulmonaire chirurgicale et concertation pluridisciplinaire (RCP), et le traitement dépend de l'étiologie, de la réponse et de l'ancienneté des lésions." }
+    ],
+    answers: ["B", "C", "E"],
+    explanation: "Surveillance des PID : objectifs = évolution de la maladie et réponse au traitement. Modalités : tous les 3 à 6 mois, clinique, radiographie thoracique, EFR et TM6m ; de façon plus espacée, TDM thoracique et ETT. Conclusion : les PID forment un groupe hétérogène d'affections pulmonaires ayant en commun une atteinte interstitielle diffuse ; la démarche diagnostique est assez complexe, avec parfois recours à la biopsie pulmonaire chirurgicale ; la concertation pluridisciplinaire (RCP) est nécessaire ; le traitement dépend de l'étiologie, de la réponse et de l'ancienneté des lésions.",
+    trap: "Surveillance : objectifs = évolution de la maladie + réponse au traitement ; tous les 3-6 mois : clinique, Rx thorax, EFR, TM6m ; plus espacé : TDM thoracique et ETT. Conclusion : PID = groupe hétérogène, atteinte interstitielle diffuse commune, démarche diagnostique complexe, parfois biopsie pulmonaire chirurgicale, RCP nécessaire, traitement selon étiologie, réponse et ancienneté des lésions."
+  },
+
+  /* ===== pnc-01 : Définition des pneumoconioses (choix unique) ===== */
+  {
+    id: "pnc-01",
+    courseId: "pneumoconioses",
+    type: "single",
+    question: "Concernant la définition des pneumoconioses, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Ce sont des affections pulmonaires chroniques liées à l'inhalation de poussières inorganiques (particules minérales ou métalliques) et aux diverses réactions tissulaires qui en découlent ; elles s'installent lentement et varient selon la nature des particules." },
+      { id: "B", text: "Ce sont des affections pulmonaires aiguës liées à l'inhalation de poussières organiques (moisissures, pollens, poils d'animaux), sans réaction fibreuse." },
+      { id: "C", text: "Elles résultent d'un excès d'épuration des particules inhalées par les mécanismes de défense de l'appareil respiratoire." },
+      { id: "D", text: "Elles ne sont pas considérées comme des maladies professionnelles et ne bénéficient d'aucun dépistage ni indemnisation." },
+      { id: "E", text: "L'entité la plus connue est l'asbestose, qui est aussi la plus fréquente des pneumoconioses." }
+    ],
+    answers: ["A"],
+    explanation: "Les pneumoconioses sont des affections pulmonaires chroniques liées à l'inhalation de poussières inorganiques (particules minérales ou métalliques) et aux diverses réactions tissulaires qui en découlent. Elles s'installent lentement et varient selon la nature des particules. Elles résultent d'un déséquilibre entre le dépôt des particules dans le poumon profond et leur épuration par les moyens de défense de l'appareil respiratoire. Ce sont des maladies professionnelles : dépistage obligatoire chez les sujets exposés et indemnisation. L'entité la plus connue est la silicose++.",
+    trap: "Pneumoconiose = affection pulmonaire chronique liée à l'inhalation de poussières inorganiques (minérales ou métalliques), installée lentement ; déséquilibre dépôt/épuration ; maladie professionnelle (dépistage obligatoire + indemnisation) ; la plus connue = silicose++."
+  },
+
+  /* ===== pnc-02 : Physiopathologie : épuration et facteurs de risque (choix multiples) ===== */
+  {
+    id: "pnc-02",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant la physiopathologie des pneumoconioses, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les particules dont le diamètre aérodynamique est supérieur à 10 µm atteignent facilement les alvéoles, où elles sont phagocytées par les macrophages alvéolaires." },
+      { id: "B", text: "L'épuration mucociliaire bronchique piège les particules inhalées dans la couche visqueuse du mucus, puis les véhicule par les battements ciliaires vers la glotte et la bouche (expectorations)." },
+      { id: "C", text: "L'épuration alvéolaire constitue la défense immunitaire du poumon profond : les particules dont le diamètre aérodynamique < 5 µm arrivent aux alvéoles, sont phagocytées et digérées par les macrophages alvéolaires, puis présentées aux lymphocytes T et B." },
+      { id: "D", text: "Le risque d'apparition d'une pneumoconiose dépend de la quantité de particules inhalées (concentration de poussières au poste de travail), de la durée et de l'ancienneté d'exposition, de la taille et de la forme des particules, du mode ventilatoire (hyperventilation lors d'un travail physiquement dur), de la cytotoxicité des poussières (silice+++) et de la susceptibilité individuelle." },
+      { id: "E", text: "La pneumoconiose résulte d'un déséquilibre entre la déposition des particules dans le poumon profond et leur épuration, avec dépassement des mécanismes d'épuration physiologique." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "À l'état physiologique, l'épuration pulmonaire comprend l'épuration mucociliaire (clairance mucociliaire : particules piégées dans le mucus, véhiculées par les battements ciliaires vers la glotte puis la bouche) et l'épuration alvéolaire (défense immunitaire du poumon profond : seules les particules dont le diamètre aérodynamique est < 5 µm arrivent aux alvéoles, où elles sont phagocytées et digérées par les macrophages alvéolaires et présentées aux lymphocytes T et B). À l'état pathologique, il existe un déséquilibre entre la déposition des particules dans le poumon profond et leur épuration, avec dépassement des mécanismes physiologiques. Les facteurs de risque sont la quantité de particules inhalées, la durée et l'ancienneté d'exposition, la taille et la forme des particules, le mode ventilatoire, la cytotoxicité des poussières (silice+++) et la susceptibilité individuelle.",
+    trap: "Épuration : mucociliaire (bronches → glotte → bouche) et alvéolaire (particules < 5 µm phagocytées par macrophages alvéolaires, présentées aux lymphocytes T et B). Pathologique = déséquilibre dépôt/épuration ; FDR : quantité/concentration, durée/ancienneté, taille/forme, mode ventilatoire (hyperventilation), cytotoxicité (silice+++), susceptibilité individuelle."
+  },
+
+  /* ===== pnc-03 : Classification des pneumoconioses (choix unique) ===== */
+  {
+    id: "pnc-03",
+    courseId: "pneumoconioses",
+    type: "single",
+    question: "Concernant la classification des pneumoconioses, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Les pneumoconioses de surcharge sont sclérogènes et résultent de l'inhalation de particules cytotoxiques." },
+      { id: "B", text: "Les pneumoconioses fibrinogènes (sclérogènes) résultent de l'inhalation de particules cytotoxiques responsable d'une réaction tissulaire : silice (silicose), amiante (asbestose), béryllium (bérylliose)." },
+      { id: "C", text: "La sidérose, l'anthracose et la barytose sont des pneumoconioses sclérogènes." },
+      { id: "D", text: "Les pneumoconioses mixtes résultent de l'inhalation de silice pure et ne comprennent pas l'anthraco-silicose." },
+      { id: "E", text: "La stannose et la zincose sont des pneumoconioses mixtes." }
+    ],
+    answers: ["B"],
+    explanation: "Classification des pneumoconioses en 3 groupes : pneumoconioses de surcharge (non sclérogènes) par accumulation de particules inertes (fer : sidérose ; charbon pur : anthracose ; baryte : barytose ; zinc : zincose ; étain : stannose) ; pneumoconioses fibrinogènes (sclérogènes) par inhalation de particules cytotoxiques responsable d'une réaction tissulaire (silice : silicose ; amiante : asbestose ; béryllium : bérylliose) ; pneumoconioses mixtes par inhalation d'un mélange de particules (silice + particules inertes) : anthraco-silicose et sidéro-silicose, cas le plus fréquemment rencontré en milieu professionnel.",
+    trap: "3 groupes : surcharge non sclérogène (fer/sidérose, charbon pur/anthracose, baryte/barytose, zinc/zincose, étain/stannose) ; fibrinogène sclérogène (silice/silicose, amiante/asbestose, béryllium/bérylliose) ; mixtes (silice + particules inertes : anthraco-silicose, sidéro-silicose), les plus fréquentes en milieu professionnel."
+  },
+
+  /* ===== pnc-04 : Types de polluants atmosphériques (choix multiples) ===== */
+  {
+    id: "pnc-04",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant les types de polluants atmosphériques et leurs effets respiratoires, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les particules fibrosantes responsables de fibrose pulmonaire sont exclusivement l'amiante et le tabac." },
+      { id: "B", text: "Les irritants (tabac, SO2, O3) sont associés à la BPCO." },
+      { id: "C", text: "Les allergènes (acariens, blattes, poils animaux, pollens, moisissures) sont associés à l'asthme." },
+      { id: "D", text: "Les agents infectieux (bactéries, virus, champignons) sont associés aux bronchites aiguës et aux pneumonies." },
+      { id: "E", text: "Les carcinogènes (tabac, métaux lourds, hydrocarbures, radon, amiante) sont associés au carcinome bronchique et au mésothéliome malin, tandis que les fibrosants (amiante, silice, titane, cobalt) sont associés à la fibrose pulmonaire." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Types de polluants atmosphériques : irritants (tabac, SO2, O3) → BPCO ; allergènes (acariens, blattes, poils animaux, pollens, moisissures) → asthme ; infectieux (bactéries, virus, champignons) → bronchites aiguës, pneumonies ; carcinogènes (tabac, métaux lourds, hydrocarbures, radon, amiante) → carcinome bronchique, mésothéliome malin ; fibrosants (amiante, silice, titane, cobalt) → fibrose pulmonaire. Le tabac n'est pas classé parmi les particules fibrosantes.",
+    trap: "Polluants : irritants (tabac, SO2, O3) → BPCO ; allergènes → asthme ; infectieux → bronchites aiguës/pneumonies ; carcinogènes (tabac, métaux lourds, hydrocarbures, radon, amiante) → cancer bronchique/mésothéliome ; fibrosants = amiante, silice, titane, cobalt → fibrose pulmonaire."
+  },
+
+  /* ===== pnc-05 : Silicose : généralités et bioxyde de silicium (choix multiples) ===== */
+  {
+    id: "pnc-05",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant la silicose et le bioxyde de silicium, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La silicose est une pneumoconiose sclérogène résultant de l'inhalation de poussière de bioxyde de silicium (SiO2)." },
+      { id: "B", text: "Elle demeure une maladie grave en raison de ses complications potentielles : insuffisance respiratoire chronique, tuberculose, cancer bronchique." },
+      { id: "C", text: "C'est la plus fréquente des pneumoconioses, le bioxyde de silicium étant très répandu dans la nature (75 % de la croûte terrestre)." },
+      { id: "D", text: "Les particules de silice libre cristalline respirables sont le quartz, la tridymite et la cristobalite." },
+      { id: "E", text: "La silicose est une pneumoconiose de surcharge non sclérogène et le bioxyde de silicium est une particule inerte dépourvue de cytotoxicité." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "La silicose est une pneumoconiose sclérogène résultant de l'inhalation de poussière de bioxyde de silicium (SiO2). Elle demeure une maladie grave vu ses complications potentielles : insuffisance respiratoire chronique, tuberculose, cancer bronchique. C'est la plus fréquente des pneumoconioses : le bioxyde de silicium est très répandu dans la nature (75 % de la croûte terrestre). Les particules de silice libre cristalline respirables sont le quartz, la tridymite et la cristobalite.",
+    trap: "Silicose = pneumoconiose sclérogène au SiO2 ; grave (IRC, tuberculose, cancer bronchique) ; la plus fréquente (SiO2 = 75 % de la croûte terrestre) ; silice libre cristalline respirable = quartz, tridymite, cristobalite."
+  },
+
+  /* ===== pnc-06 : Teneur en silice des matériaux (choix multiples) ===== */
+  {
+    id: "pnc-06",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant la teneur en silice des matériaux rencontrés en milieu professionnel, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Sont faiblement siliceux (1-10 %) le charbon et la gangue de charbon, ainsi que le ciment." },
+      { id: "B", text: "Sont moyennement siliceux (11-50 %) l'ardoise, l'argile/kaolin, le béton/mortier, ainsi que le minerai métallique et sa gangue." },
+      { id: "C", text: "Sont fortement siliceux (≥ 51 %) le sable, le grès, le quartz et le granit." },
+      { id: "D", text: "Le sable et le granit sont classés parmi les matériaux faiblement siliceux (1-10 %)." },
+      { id: "E", text: "Le quartz est classé parmi les matériaux fortement siliceux (≥ 51 %)." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Teneur en silice des matériaux : faiblement siliceux (1-10 %) : charbon et gangue de charbon, ciment ; moyennement siliceux (11-50 %) : ardoise, argile/kaolin, béton/mortier, minerai métallique et gangue ; fortement siliceux (≥ 51 %) : sable, grès, quartz, granit.",
+    trap: "Faible (1-10 %) : charbon + gangue, ciment ; moyen (11-50 %) : ardoise, argile/kaolin, béton/mortier, minerai métallique + gangue ; fort (≥ 51 %) : sable, grès, quartz, granit."
+  },
+
+  /* ===== pnc-07 : Sources d'exposition à la silice (choix multiples) ===== */
+  {
+    id: "pnc-07",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant les sources d'exposition professionnelle à la silice, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le secteur d'extraction comprend les travaux miniers (mines d'or, de charbon, de fer...) et les travaux publics (creusement de tunnels, construction de barrages, de chemins de fer, carrières de granit, forage des puits)." },
+      { id: "B", text: "Le secteur d'utilisation comprend notamment les fonderies+++ (utilisation de sables dans les moules), la cristallerie, l'industrie du verre (utilisation de la « farine de silice » comme matière première), l'industrie de la céramique, de la faïence, de la porcelaine, la fabrication/utilisation des abrasifs (opérations de ponçage) et la fabrication des prothèses dentaires." },
+      { id: "C", text: "Les professions à risque incluent les puisatiers, mineurs, carriers, sableurs, tailleurs de pierre et prothésistes dentaires." },
+      { id: "D", text: "Les fonderies n'utilisent pas de sable dans les moules et ne constituent pas une source d'exposition à la silice." },
+      { id: "E", text: "L'industrie du verre utilise la « farine de silice » comme matière première." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Sources d'exposition professionnelle à la silice : secteur d'extraction (travaux miniers : mines d'or, de charbon, de fer... ; travaux publics : creusement de tunnels, construction de barrages, chemins de fer, carrières de granit, forage des puits) et secteur d'utilisation (fonderies+++ avec utilisation de sables dans les moules, cristallerie, industrie du verre avec la « farine de silice », industrie de la céramique, de la faïence, de la porcelaine, fabrication/utilisation des abrasifs lors d'opérations de ponçage, fabrication des prothèses dentaires). Professions à risque : puisatiers, mineurs, carriers, sableurs, tailleurs de pierre, prothésistes dentaires.",
+    trap: "Silice : extraction (mines or/charbon/fer ; tunnels, barrages, chemins de fer, carrières de granit, puits) et utilisation (fonderies+++ sables des moules, cristallerie, verre/farine de silice, céramique/faïence/porcelaine, abrasifs/ponçage, prothèses dentaires) ; professions : puisatiers, mineurs, carriers, sableurs, tailleurs de pierre, prothésistes dentaires."
+  },
+
+  /* ===== pnc-08 : Silicose : clinique (choix unique) ===== */
+  {
+    id: "pnc-08",
+    courseId: "pneumoconioses",
+    type: "single",
+    question: "Concernant la clinique de la silicose, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "La latence clinique est courte, les signes apparaissant dès les premiers jours d'exposition." },
+      { id: "B", text: "L'examen physique est riche dès le début et retrouve constamment un hippocratisme digital." },
+      { id: "C", text: "Des râles sibilants ou ronchi sont typiques dès le début de la silicose, en dehors de toute BPCO." },
+      { id: "D", text: "Après plusieurs années d'exposition, la symptomatologie peut associer une bronchite chronique banale (toux matinale avec expectorations noirâtres), une dyspnée d'effort d'aggravation progressive et, dans les formes avancées, une BPCO, une insuffisance respiratoire chronique ou un cœur pulmonaire chronique ; l'examen physique est pauvre au début puis peut retrouver des râles crépitants, un hippocratisme digital et des signes d'insuffisance cardiaque droite en cas de complications." },
+      { id: "E", text: "La silicose ne s'accompagne jamais de manifestations cliniques auto-immunes." }
+    ],
+    answers: ["D"],
+    explanation: "Silicose : professions à risque (puisatiers, mineurs, carriers, sableurs, tailleurs de pierre, prothésistes dentaires...), latence clinique avec signes d'apparition tardive après plusieurs années d'exposition+++. Circonstances de survenue : symptomatologie de bronchite chronique banale (toux matinale avec expectorations noirâtres), dyspnée d'effort d'aggravation progressive+++, formes avancées : BPCO, insuffisance respiratoire chronique (IRC), cœur pulmonaire chronique (CPC). L'examen physique est pauvre au début ; au cours de l'évolution : râles crépitants, râles sibilants ou ronchi lorsque les lésions sont massives et associées à une BPCO, hippocratisme digital et signes d'insuffisance cardiaque droite en cas de complications. La silicose peut s'accompagner de manifestations cliniques auto-immunes.",
+    trap: "Silicose : latence de plusieurs années+++ ; bronchite chronique banale (toux matinale, expectorations noirâtres), dyspnée d'effort progressive+++ ; formes avancées : BPCO, IRC, CPC ; examen pauvre au début, puis râles crépitants, sibilants/ronchi si lésions massives + BPCO, hippocratisme digital et signes d'ICD si complications ; manifestations auto-immunes possibles."
+  },
+
+  /* ===== pnc-09 : Silicose : imagerie thoracique (choix multiples) ===== */
+  {
+    id: "pnc-09",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant l'imagerie thoracique de la silicose, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La radiographie thoracique peut montrer les anomalies radiologiques évocatrices de la silicose ; la TDM thoracique permet une détection précoce et une analyse précise des lésions." },
+      { id: "B", text: "À la TDM, les opacités nodulaires ou micronodulaires prédominent aux lobes inférieurs et aux régions basales, de façon toujours asymétrique." },
+      { id: "C", text: "La TDM peut montrer des masses pseudo-tumorales, souvent rétractiles, de siège sous-claviculaire et axillaire, évoquant des cancers pulmonaires et dues à la confluence des opacités nodulaires." },
+      { id: "D", text: "La TDM peut montrer un emphysème avec hyperclarté prédominant aux bases et des adénopathies hilaires bilatérales." },
+      { id: "E", text: "Lorsque les adénopathies hilaires bilatérales se calcifient à leur pourtour, elles réalisent l'image en « coquilles d'œuf », pathognomonique de la silicose mais inconstante." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Imagerie de la silicose : la radiographie thoracique peut montrer les anomalies radiologiques évocatrices ; la TDM thoracique permet une détection précoce et une analyse précise des lésions : opacités nodulaires ou micronodulaires (syndrome interstitiel) bilatérales ± symétriques prédominantes aux lobes supérieurs, régions hilaire et para-hilaire ; masses pseudo-tumorales souvent rétractiles, de siège sous-claviculaire et axillaire, évoquant des cancers pulmonaires et dues à la confluence des opacités nodulaires ; emphysème avec hyperclarté prédominant aux bases ; adénopathies hilaires bilatérales, dont la calcification à leur pourtour réalise l'image en « coquilles d'œuf », pathognomonique de la silicose mais inconstante.",
+    trap: "Silicose TDM : nodules/micronodules bilatéraux ± symétriques des lobes SUPÉRIEURS, régions hilaires/parahilaires ; masses pseudo-tumorales rétractiles sous-claviculaires/axillaires (confluence, DD cancer) ; emphysème hyperclarté des bases ; ADP hilaires bilatérales ; calcification en « coquilles d'œuf » = pathognomonique mais inconstante."
+  },
+
+  /* ===== pnc-10 : Silicose : bronchoscopie, LBA et anatomopathologie (choix multiples) ===== */
+  {
+    id: "pnc-10",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant la bronchoscopie, le LBA et l'anatomopathologie dans la silicose, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La bronchoscopie et le LBA ont un intérêt majeur pour affirmer le diagnostic de silicose et remplacent l'imagerie thoracique." },
+      { id: "B", text: "La bronchoscopie permet de décrire un aspect endoscopique (muqueuse bronchique inflammatoire, taches anthracosiques), de rechercher un cancer associé et de réaliser des biopsies." },
+      { id: "C", text: "Le LBA permet une numération-formule alvéolaire montrant une hypercellularité, une étude minéralogique à la recherche de particules de silice au LAFP (laboratoire amiante, fibres et particules) et la recherche de BK." },
+      { id: "D", text: "L'anatomopathologie est rarement réalisée pour le diagnostic ; la lésion histologique caractéristique est le nodule silicotique." },
+      { id: "E", text: "Le nodule silicotique est un nodule fibro-hyalin constitué d'une zone centrale hyaline, entourée de fibrose emprisonnant des particules de silice." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Bronchoscopie + LBA dans la silicose : peu d'intérêt. La bronchoscopie permet de voir un aspect endoscopique (muqueuse bronchique inflammatoire, taches anthracosiques), de rechercher un cancer associé et de faire des biopsies. Le LBA permet une numération-formule alvéolaire (hypercellularité), une étude minéralogique à la recherche de particules de silice au LAFP (laboratoire amiante, fibres et particules) et la recherche de BK (ED+C). L'anatomopathologie est rarement effectuée pour le diagnostic ; la lésion histologique caractéristique est le nodule silicotique : nodule fibro-hyalin constitué par une zone centrale hyaline, entourée de fibrose emprisonnant des particules de silice.",
+    trap: "Silicose : bronchoscopie + LBA = peu d'intérêt ; endoscopie (muqueuse inflammatoire, taches anthracosiques), recherche de cancer, biopsies ; LBA : hypercellularité, étude minéralogique (silice au LAFP), BK ; anapath rarement faite, nodule silicotique = fibro-hyalin avec zone centrale hyaline entourée de fibrose emprisonnant des particules de silice."
+  },
+
+  /* ===== pnc-11 : Silicose : exploration fonctionnelle respiratoire (choix unique) ===== */
+  {
+    id: "pnc-11",
+    courseId: "pneumoconioses",
+    type: "single",
+    question: "Concernant l'exploration fonctionnelle respiratoire (EFR) dans la silicose, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "Les perturbations fonctionnelles sont tardives par rapport aux signes radiologiques (EFR normale au début) : la pléthysmographie objective un trouble ventilatoire obstructif (avec augmentation du volume résiduel) au début, un trouble ventilatoire restrictif secondaire à la fibrose pulmonaire s'y associe tardivement (trouble ventilatoire mixte), la DLCO est diminuée et l'hypoxémie artérielle apparaît dans les stades avancés (IRC)." },
+      { id: "B", text: "Les perturbations fonctionnelles précèdent les signes radiologiques : l'EFR est constamment anormale dès le début de la silicose." },
+      { id: "C", text: "La pléthysmographie objective d'emblée un trouble ventilatoire restrictif pur, sans trouble ventilatoire obstructif initial." },
+      { id: "D", text: "La DLCO est augmentée (troubles de diffusion du CO) et l'hypoxémie apparaît dès les formes débutantes." },
+      { id: "E", text: "L'EFR reste normale à tous les stades de la silicose, y compris en cas d'insuffisance respiratoire chronique." }
+    ],
+    answers: ["A"],
+    explanation: "EFR dans la silicose : les perturbations fonctionnelles sont tardives par rapport aux signes radiologiques (EFR normale au début). La pléthysmographie objective un trouble ventilatoire obstructif (avec augmentation du volume résiduel) au début ; un trouble ventilatoire restrictif (secondaire à la fibrose pulmonaire) s'y associe tardivement, réalisant un trouble ventilatoire mixte. La DLCO est diminuée (troubles de diffusion du CO) et la gazométrie artérielle montre une hypoxémie dans les stades avancés (insuffisance respiratoire chronique).",
+    trap: "EFR silicose = tardive (normale au début) ; pléthysmographie : TVO avec augmentation du VR au début, TVR (fibrose) associé tardivement → TV mixte ; DLCO diminuée ; hypoxémie dans les stades avancés (IRC)."
+  },
+
+  /* ===== pnc-12 : Silicose : autres bilans (choix multiples) ===== */
+  {
+    id: "pnc-12",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant les autres bilans réalisés dans la silicose, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La recherche de BK dans les expectorations est utile en raison de l'association fréquente avec la tuberculose." },
+      { id: "B", text: "Le bilan biologique peut montrer des troubles immunologiques non spécifiques : augmentation des AAN circulants, des IgA et des IgG, et de l'ECA." },
+      { id: "C", text: "Le bilan cardiovasculaire (retentissement) fait appel à l'ECG et à l'ETT." },
+      { id: "D", text: "L'association silicose-tuberculose est exceptionnelle : la recherche de BK dans les expectorations n'est pas indiquée." },
+      { id: "E", text: "Le cathétérisme cardiaque droit peut être réalisé à la recherche d'une hypertension pulmonaire (HTP)." }
+    ],
+    answers: ["A", "B", "C", "E"],
+    explanation: "Autres bilans dans la silicose : recherche de BK dans les expectorations (association fréquente avec la tuberculose) ; bilan biologique montrant des troubles immunologiques non spécifiques (augmentation des AAN circulants, des IgA, des IgG et de l'ECA) ; bilan cardiovasculaire (retentissement) par ECG et ETT, voire cathétérisme cardiaque droit, à la recherche d'une hypertension pulmonaire (HTP).",
+    trap: "Autres bilans silicose : BK dans les expectorations (association fréquente) ; bilan biologique = troubles immunologiques non spécifiques (↑AAN circulants, ↑IgA, ↑IgG, ↑ECA) ; bilan cardiovasculaire = ECG + ETT, voire cathétérisme cardiaque droit, pour rechercher une HTP."
+  },
+
+  /* ===== pnc-13 : Silicose : formes évolutives (choix unique) ===== */
+  {
+    id: "pnc-13",
+    courseId: "pneumoconioses",
+    type: "single",
+    question: "Concernant les formes évolutives de la silicose, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "La silicose aiguë évolue en 10 à 15 ans et est de bon pronostic." },
+      { id: "B", text: "La silicose tardive apparaît dans un délai inférieur à 5 ans après l'exposition." },
+      { id: "C", text: "La silicose précoce apparaît après une exposition massive dans un délai inférieur à 5 ans." },
+      { id: "D", text: "La silicose précoce apparaît 20 ans après l'exposition." },
+      { id: "E", text: "La silicose aiguë évolue en 2 à 3 ans mais guérit spontanément." }
+    ],
+    answers: ["C"],
+    explanation: "Formes évolutives de la silicose : silicose précoce = apparition après une exposition massive dans un délai inférieur à 5 ans ; silicose aiguë = évolution en 2 à 3 ans, rapidement mortelle ; silicose tardive = apparition 20 ans après l'exposition.",
+    trap: "Silicose précoce : exposition massive, délai < 5 ans ; silicose aiguë : évolution en 2-3 ans, rapidement mortelle ; silicose tardive : 20 ans après exposition."
+  },
+
+  /* ===== pnc-14 : Silicose : formes compliquées (choix multiples) ===== */
+  {
+    id: "pnc-14",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant les formes compliquées de la silicose, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La tuberculose et les autres mycobactéries, ainsi que la greffe aspergillaire intra-cavitaire, font partie des complications." },
+      { id: "B", text: "Les surinfections bronchiques à répétition, l'hémoptysie et le pneumothorax peuvent survenir." },
+      { id: "C", text: "Le cœur pulmonaire chronique (CPC), l'hypertension pulmonaire (HTP), le carcinome bronchique et l'emphysème bulleux sont des complications de la silicose." },
+      { id: "D", text: "La nécrose cavitaire aseptique correspond à une fonte ischémique d'une masse pseudo-tumorale qui s'évacue par voie bronchique, réalisant une mélanoptysie (vomique de liquide noirâtre)." },
+      { id: "E", text: "Les complications de la silicose se limitent aux infections bronchiques ; l'hémoptysie, le pneumothorax et l'emphysème bulleux n'ont pas été décrits." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "Formes compliquées de la silicose : tuberculose et autres mycobactéries ; greffe aspergillaire intra-cavitaire ; surinfections bronchiques à répétition ; hémoptysie ; pneumothorax ; CPC et HTP ; carcinome bronchique ; nécrose cavitaire aseptique = fonte ischémique d'une masse pseudo-tumorale qui s'évacue par voie bronchique, réalisant une mélanoptysie (vomique de liquide noirâtre) ; emphysème bulleux.",
+    trap: "Complications silicose : tuberculose/mycobactéries, greffe aspergillaire intra-cavitaire, surinfections bronchiques répétées, hémoptysie, pneumothorax, CPC/HTP, carcinome bronchique, nécrose cavitaire aseptique (masse pseudo-tumorale → mélanoptysie, vomique de liquide noirâtre), emphysème bulleux."
+  },
+
+  /* ===== pnc-15 : Silicose : formes extrathoraciques (choix multiples) ===== */
+  {
+    id: "pnc-15",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant les formes extrathoraciques de la silicose, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La silicose est associée dans environ 10 % des cas à une connectivite ; l'exposition à la silice augmente en elle-même le risque de connectivite, et cela en dehors de toute silicose." },
+      { id: "B", text: "Le syndrome de Caplan-Colinet associe une silicose à une polyarthrite rhumatoïde." },
+      { id: "C", text: "Le syndrome d'Erasmus associe une silicose à une sclérodermie." },
+      { id: "D", text: "Les périarthrites noueuses, les atteintes hépatospléniques, la glomérulonéphrite et le lupus érythémateux disséminé font partie des manifestations extrathoraciques décrites." },
+      { id: "E", text: "Le syndrome de Caplan-Colinet associe une silicose à une sclérodermie et le syndrome d'Erasmus associe une silicose à une polyarthrite rhumatoïde." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "Formes extrathoraciques de la silicose : la silicose est associée dans environ 10 % des cas à une connectivite ; l'exposition à la silice en elle-même augmente le risque de connectivite, et cela en dehors de toute silicose. La majorité des formes extrathoraciques sont dues aux troubles immunologiques : syndrome de Caplan-Colinet (silicose + polyarthrite rhumatoïde), syndrome d'Erasmus (silicose + sclérodermie), périarthrites noueuses, atteintes hépatospléniques, glomérulonéphrite, lupus érythémateux disséminé.",
+    trap: "Extrathoracique silicose : ~10 % connectivite ; l'exposition à la silice augmente le risque même sans silicose ; Caplan-Colinet = silicose + polyarthrite rhumatoïde ; Erasmus = silicose + sclérodermie ; aussi périarthrites noueuses, atteintes hépatospléniques, glomérulonéphrite, lupus."
+  },
+
+  /* ===== pnc-16 : Asbestose : définition et variétés d'amiante (choix multiples) ===== */
+  {
+    id: "pnc-16",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant la définition de l'asbestose et les variétés d'amiante, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'asbestose (amiantose) est une pneumoconiose sclérogène résultant de l'inhalation massive et prolongée de fibres d'amiante." },
+      { id: "B", text: "L'amiante (asbeste) est une roche fibreuse naturelle composée de silicate de magnésium hydraté, répartie en deux familles : serpentines et amphiboles." },
+      { id: "C", text: "Les serpentines ont pour seul représentant le chrysotile, qui représente 95 % de l'amiante utilisée." },
+      { id: "D", text: "Les amphiboles sont surtout représentées par la crocidolite et l'amosite ; les fibres d'amiante sont très fines, insolubles, et plus elles sont nombreuses plus elles sont dangereuses." },
+      { id: "E", text: "Le chrysotile appartient à la famille des amphiboles et la crocidolite à la famille des serpentines." }
+    ],
+    answers: ["A", "B", "C", "D"],
+    explanation: "Asbestose (amiantose) : pneumoconiose sclérogène résultant de l'inhalation massive et prolongée de fibres d'amiante. L'amiante ou asbeste est une roche fibreuse naturelle composée de silicate de magnésium hydraté et répartie en deux familles : les serpentines, dont le seul représentant est le chrysotile (95 % de l'amiante utilisée), et les amphiboles, surtout représentées par la crocidolite et l'amosite. Les fibres d'amiante sont très fines, insolubles ; plus elles sont nombreuses, plus elles sont dangereuses.",
+    trap: "Amiante = silicate de magnésium hydraté ; 2 familles : serpentines = chrysotile seul (95 % de l'amiante utilisée) ; amphiboles = surtout crocidolite et amosite ; fibres très fines, insolubles, d'autant plus dangereuses qu'elles sont nombreuses ; asbestose = pneumoconiose sclérogène par inhalation massive et prolongée."
+  },
+
+  /* ===== pnc-17 : Asbestose : sources d'exposition (choix multiples) ===== */
+  {
+    id: "pnc-17",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant les sources d'exposition professionnelle à l'amiante, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'exposition professionnelle à l'amiante ne concerne qu'un seul grand secteur, le secteur d'extraction." },
+      { id: "B", text: "Dans le secteur d'extraction (mines et moulins), les travaux les plus dangereux sont le broyage, le concassage, le tamisage, le triage des fibres et leur emballage." },
+      { id: "C", text: "Le secteur d'utilisation comprend la fabrication de matériaux à base d'amiante (fibrociment, freins et embrayages), les travaux d'isolation thermique et sonore, le calorifugeage, ainsi que la confection de fours industriels et la fabrication de matériel thermique et frigorifique." },
+      { id: "D", text: "Le secteur d'utilisation comprend le flocage par projection au pistolet d'amiante mélangée à une colle contre les murs ou les poutres, l'industrie textile et d'autres industries (chantiers navals, sidérurgie, fonderie, industrie du verre, bâtiment...)." },
+      { id: "E", text: "Dans l'industrie textile, l'amiante est transformé en fils qui sont tissés et intervient dans la fabrication de gants, tabliers, cordons et couvertures incombustibles." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Deux grands secteurs ont conduit à des expositions professionnelles à l'amiante : le secteur d'extraction (mines et moulins : broyage, concassage, tamisage, triage des fibres et leur emballage = travaux les plus dangereux) et le secteur d'utilisation (fabrication de matériaux à base d'amiante : fibrociment, freins et embrayages ; travaux d'isolation thermique et sonore et de calorifugeage ; confection de fours industriels et fabrication de matériel thermique et frigorifique ; flocage par projection au pistolet d'amiante mélangée à une colle contre les murs ou les poutres ; industrie textile : fils tissés, gants, tabliers, cordons, couvertures incombustibles ; autres industries : chantiers navals, sidérurgie, fonderie, industrie du verre, du bâtiment...).",
+    trap: "Amiante : 2 secteurs = extraction (mines/moulins : broyage, concassage, tamisage, triage, emballage) et utilisation (fibrociment, freins/embrayages, isolation/calorifugeage, fours et matériel thermique/frigorifique, flocage au pistolet + colle, textile : fils/gants/tabliers/cordons/couvertures, chantiers navals, sidérurgie, fonderie, verre, bâtiment)."
+  },
+
+  /* ===== pnc-18 : Asbestose : clinique (choix multiples) ===== */
+  {
+    id: "pnc-18",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant la clinique de l'asbestose, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'asbestose survient exclusivement chez les travailleurs de l'industrie textile, et sa latence clinique est inférieure à 5 ans." },
+      { id: "B", text: "Les professions à risque incluent les industries textiles, les maçons, les plombiers, les mécaniciens, les chauffagistes et les électriciens." },
+      { id: "C", text: "La latence clinique est importante : 10 à 40 ans d'exposition." },
+      { id: "D", text: "Le tableau clinique peut être celui d'une PID fibrosante (asbestose pulmonaire) ou comporter des atteintes pleurales : plaques pleurales souvent calcifiées (= fibrose pleurale), pleurésie bénigne, mésothéliome." },
+      { id: "E", text: "D'autres pathologies malignes peuvent être associées : cancer du larynx, de la bronche, du tube digestif..." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Clinique de l'asbestose : professions à risque = industries textiles, maçons, plombiers, mécaniciens, chauffagistes, électriciens... ; latence clinique importante = 10 à 40 ans d'exposition. Tableau clinique : tableau de PID fibrosante = asbestose pulmonaire ; atteintes pleurales = plaques pleurales souvent calcifiées (= fibrose pleurale), pleurésie bénigne, mésothéliome ; autres pathologies malignes = cancer du larynx, de la bronche, du tube digestif...",
+    trap: "Asbestose : professions à risque (textile, maçons, plombiers, mécaniciens, chauffagistes, électriciens) ; latence 10-40 ans ; PID fibrosante = asbestose pulmonaire ; atteintes pleurales = plaques pleurales souvent calcifiées/fibrose pleurale, pleurésie bénigne, mésothéliome ; autres cancers : larynx, bronche, tube digestif."
+  },
+
+  /* ===== pnc-19 : Asbestose : imagerie thoracique (choix multiples) ===== */
+  {
+    id: "pnc-19",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant l'imagerie thoracique de l'asbestose, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La sensibilité de la radiographie thoracique n'est pas bonne pour les formes débutantes ; la TDM thoracique est plus performante." },
+      { id: "B", text: "Le syndrome interstitiel est plutôt réticulaire, bilatéral, grossièrement symétrique, prédominant au niveau des régions basales sous-pleurales." },
+      { id: "C", text: "Des images en « rayons de miel » peuvent être observées dans les formes très évoluées." },
+      { id: "D", text: "Le syndrome interstitiel de l'asbestose prédomine aux lobes supérieurs et dans les régions hilaires et para-hilaires, de façon asymétrique." },
+      { id: "E", text: "La radiographie thoracique est l'examen le plus sensible pour détecter les formes débutantes d'asbestose." }
+    ],
+    answers: ["A", "B", "C"],
+    explanation: "Imagerie thoracique de l'asbestose : la sensibilité de la radiographie thoracique n'est pas bonne pour les formes débutantes, d'où une TDM thoracique plus performante. Le syndrome interstitiel est plutôt réticulaire, bilatéral, grossièrement symétrique, prédominant au niveau des régions basales sous-pleurales. Des images en « rayons de miel » peuvent être observées dans les formes très évoluées.",
+    trap: "Asbestose (TDM) : syndrome interstitiel réticulaire, bilatéral, grossièrement symétrique, prédominant aux bases sous-pleurales ; rayons de miel dans les formes très évoluées ; radio thoracique peu sensible pour les formes débutantes → TDM plus performante. Ne pas confondre avec la silicose (lobes supérieurs, régions hilaires/parahilaires)."
+  },
+
+  /* ===== pnc-20 : Asbestose : EFR (choix unique) ===== */
+  {
+    id: "pnc-20",
+    courseId: "pneumoconioses",
+    type: "single",
+    question: "Concernant l'EFR dans l'asbestose, quelle proposition est exacte ?",
+    options: [
+      { id: "A", text: "L'asbestose donne un trouble ventilatoire obstructif pur avec augmentation de la DLCO." },
+      { id: "B", text: "La DLCO est normale ou augmentée et l'hypoxémie est constante dès le début." },
+      { id: "C", text: "L'EFR est toujours normale dans l'asbestose, même aux stades évolués." },
+      { id: "D", text: "L'hypoxémie est précoce et précède toujours les anomalies de la DLCO." },
+      { id: "E", text: "L'EFR objective un trouble ventilatoire restrictif pur (parfois mixte), une diminution de la DLCO et une hypoxémie tardive." }
+    ],
+    answers: ["E"],
+    explanation: "EFR dans l'asbestose : trouble ventilatoire restrictif pur (TVR pur+++) parfois trouble ventilatoire mixte ; diminution de la DLCO ; hypoxémie tardive.",
+    trap: "EFR asbestose : TVR pur+++ (parfois TV mixte), DLCO diminuée, hypoxémie tardive."
+  },
+
+  /* ===== pnc-21 : Asbestose : corps asbestosique et histologie (choix multiples) ===== */
+  {
+    id: "pnc-21",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant la recherche du corps asbestosique et l'histologie dans l'asbestose, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le corps asbestosique peut être recherché dans les expectorations, le LBA et la biopsie pulmonaire." },
+      { id: "B", text: "L'étude minéralogique est réalisée en pratique courante pour affirmer le diagnostic." },
+      { id: "C", text: "L'histologie montre une réaction giganto-cellulaire et une fibrose progressive engainant le corps asbestosique." },
+      { id: "D", text: "Le corps asbestosique est recherché uniquement dans le sang périphérique." },
+      { id: "E", text: "L'étude minéralogique n'est pas réalisée en pratique courante ; la biopsie pulmonaire fait partie des prélèvements permettant de rechercher le corps asbestosique." }
+    ],
+    answers: ["A", "C", "E"],
+    explanation: "Recherche de corps asbestosique dans les expectorations, le LBA et la biopsie pulmonaire. L'étude minéralogique n'est pas réalisée en pratique courante. L'histologie montre une réaction giganto-cellulaire et une fibrose progressive engainant le corps asbestosique.",
+    trap: "Corps asbestosique : recherché dans expectorations, LBA et biopsie pulmonaire ; étude minéralogique non réalisée en pratique courante ; histologie = réaction giganto-cellulaire + fibrose progressive engainant le corps asbestosique."
+  },
+
+  /* ===== pnc-22 : Pneumoconioses de surcharge : caractéristiques générales (choix multiples) ===== */
+  {
+    id: "pnc-22",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant les pneumoconioses de surcharge, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les pneumoconioses de surcharge se révèlent toujours par un tableau aigu, sans latence clinique." },
+      { id: "B", text: "La clinique comporte une latence clinique, avec parfois un tableau simulant un asthme." },
+      { id: "C", text: "L'imagerie montre un syndrome interstitiel réticulo-nodulaire." },
+      { id: "D", text: "L'EFR peut être normale au début." },
+      { id: "E", text: "Les pneumoconioses de surcharge sont non sclérogènes et résultent de l'accumulation de particules inertes." }
+    ],
+    answers: ["B", "C", "D", "E"],
+    explanation: "Pneumoconioses de surcharge : clinique = latence clinique, parfois tableau simulant un asthme ; imagerie = syndrome interstitiel réticulo-nodulaire ; EFR = peut être normale au début. Ce sont des pneumoconioses non sclérogènes par accumulation de particules inertes (fer : sidérose ; charbon pur : anthracose ; baryte : barytose ; zinc : zincose ; étain : stannose).",
+    trap: "Surcharge : latence clinique, parfois tableau simulant un asthme ; imagerie = syndrome interstitiel réticulo-nodulaire ; EFR normale au début possible ; non sclérogène = accumulation de particules inertes."
+  },
+
+  /* ===== pnc-23 : Pneumoconioses de surcharge : formes cliniques (choix multiples) ===== */
+  {
+    id: "pnc-23",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant les formes de pneumoconioses de surcharge, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'anthracose résulte de l'inhalation de charbon industriel ou domestique." },
+      { id: "B", text: "La sidérose résulte de l'inhalation de silice cristalline et la stannose de l'inhalation de zinc." },
+      { id: "C", text: "La sidérose résulte de l'inhalation d'oxyde de fer." },
+      { id: "D", text: "La barytose est liée à la baryte, la stannose à l'étain et la zincose au zinc." },
+      { id: "E", text: "Les pneumoconioses de surcharge comprennent notamment l'anthracose, la sidérose, la barytose, la stannose et la zincose." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Formes de pneumoconioses de surcharge : anthracose = inhalation de charbon industriel ou domestique ; sidérose = inhalation d'oxyde de fer ; autres pneumoconioses de surcharge par inhalation de poussières métalliques : barytose (baryte), stannose (étain), zincose (zinc)...",
+    trap: "Anthracose = charbon (industriel ou domestique) ; sidérose = oxyde de fer ; barytose = baryte ; stannose = étain ; zincose = zinc."
+  },
+
+  /* ===== pnc-24 : Traitement : buts (choix multiples) ===== */
+  {
+    id: "pnc-24",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant les buts du traitement des pneumoconioses, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Soulager les symptômes." },
+      { id: "B", text: "Préserver la fonction respiratoire." },
+      { id: "C", text: "Obtenir la régression complète de la fibrose et la guérison de la maladie." },
+      { id: "D", text: "Traiter les complications." },
+      { id: "E", text: "Prévenir la maladie." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Buts du traitement des pneumoconioses : soulager les symptômes, préserver la fonction respiratoire, traiter les complications et prévenir la maladie. Il n'existe pas de traitement curatif.",
+    trap: "Buts du traitement : soulager les symptômes, préserver la fonction respiratoire, traiter les complications, prévenir la maladie ; pas de traitement curatif."
+  },
+
+  /* ===== pnc-25 : Traitement : moyens (choix multiples) ===== */
+  {
+    id: "pnc-25",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant les moyens thérapeutiques des pneumoconioses, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Le traitement est avant tout symptomatique ; il n'existe pas de traitement curatif." },
+      { id: "B", text: "Il existe un traitement curatif spécifique permettant de faire régresser la fibrose et de guérir la pneumoconiose." },
+      { id: "C", text: "Les moyens comprennent l'oxygénothérapie, les mucomodificateurs bronchiques, la kinésithérapie respiratoire et les bronchodilatateurs inhalés." },
+      { id: "D", text: "Les moyens comprennent les hémostatiques, les antibiotiques, les antifongiques et les antibacillaires." },
+      { id: "E", text: "Les moyens comprennent la corticothérapie systémique et les immunosuppresseurs, ainsi que les diurétiques et les IEC." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Moyens thérapeutiques des pneumoconioses : traitement symptomatique (pas de traitement curatif). Les moyens comprennent l'oxygénothérapie, les mucomodificateurs bronchiques, la kinésithérapie respiratoire, les bronchodilatateurs inhalés, les hémostatiques, les antibiotiques, les antifongiques, les antibacillaires, la corticothérapie systémique, les immunosuppresseurs, les diurétiques et les IEC...",
+    trap: "Traitement des pneumoconioses = symptomatique (pas de traitement curatif) : oxygénothérapie, mucomodificateurs, kiné respiratoire, bronchodilatateurs inhalés, hémostatiques, antibiotiques/antifongiques/antibacillaires, corticothérapie systémique/immunosuppresseurs, diurétiques/IEC."
+  },
+
+  /* ===== pnc-26 : Traitement : indications (choix multiples) ===== */
+  {
+    id: "pnc-26",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant les indications thérapeutiques dans les pneumoconioses, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Encombrement bronchique : fluidifiants bronchiques ± kinésithérapie respiratoire ; obstruction bronchique (BPCO) : bronchodilatateurs." },
+      { id: "B", text: "Hémoptysie : antibiotiques ; surinfection des lésions pneumoconiotiques : hémostatiques." },
+      { id: "C", text: "Greffe aspergillaire : antifongiques ; greffe tuberculeuse : antibacillaires." },
+      { id: "D", text: "Association à une maladie auto-immune : corticothérapie systémique ± immunosuppresseurs." },
+      { id: "E", text: "Cœur pulmonaire chronique : diurétiques, IEC... ; insuffisance respiratoire chronique : oxygénothérapie de longue durée (OLD)." }
+    ],
+    answers: ["A", "C", "D", "E"],
+    explanation: "Indications thérapeutiques : encombrement bronchique = fluidifiants bronchiques ± kinésithérapie respiratoire ; obstruction bronchique (BPCO) = bronchodilatateurs ; hémoptysie = hémostatiques ; surinfection des lésions pneumoconiotiques = antibiotiques ; greffe aspergillaire = antifongiques ; greffe tuberculeuse = antibacillaires ; association à une maladie auto-immune = corticothérapie systémique ± immunosuppresseurs ; cœur pulmonaire chronique = diurétiques, IEC... ; insuffisance respiratoire chronique = OLD.",
+    trap: "Indications : encombrement = fluidifiants ± kiné ; BPCO = bronchodilatateurs ; hémoptysie = hémostatiques ; surinfection = antibiotiques ; greffe aspergillaire = antifongiques ; greffe tuberculeuse = antibacillaires ; maladie auto-immune = corticothérapie systémique ± immunosuppresseurs ; CPC = diurétiques/IEC ; IRC = OLD."
+  },
+
+  /* ===== pnc-27 : Prévention : objectif et modalités (choix multiples) ===== */
+  {
+    id: "pnc-27",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant la prévention des pneumoconioses, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "L'objectif est de réduire l'exposition professionnelle." },
+      { id: "B", text: "Les mesures de protection comprennent le port de masques et de combinaisons." },
+      { id: "C", text: "La réduction de la pollution industrielle repose sur l'augmentation des heures d'exposition et la suppression des systèmes de ventilation et d'aspiration." },
+      { id: "D", text: "La réduction de la pollution industrielle fait appel aux systèmes de ventilation, d'aspiration et de projection d'eau au niveau des postes de production des poussières." },
+      { id: "E", text: "La prévention comprend la réduction des heures d'exposition." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Prévention des pneumoconioses : objectif = réduire l'exposition professionnelle. Modalités : mesures de protection (port de masques, combinaisons...), réduction de la pollution industrielle (systèmes de ventilation, d'aspiration, de projection d'eau au niveau des postes de production des poussières), réduction des heures d'exposition, surveillance de l'efficacité par le médecin du travail.",
+    trap: "Prévention : objectif = réduire l'exposition professionnelle ; mesures de protection (masques, combinaisons) ; réduction de la pollution industrielle (ventilation, aspiration, projection d'eau aux postes de production des poussières) ; réduction des heures d'exposition."
+  },
+
+  /* ===== pnc-28 : Prévention : surveillance par le médecin du travail (choix multiples) ===== */
+  {
+    id: "pnc-28",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant la surveillance de l'efficacité de la prévention par le médecin du travail, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La surveillance de l'efficacité de la prévention est assurée par le médecin du travail." },
+      { id: "B", text: "Elle comprend des dosages réguliers des concentrations de poussières dans l'air (conditions de travail)." },
+      { id: "C", text: "La surveillance clinique et radiographique du personnel exposé n'est pas recommandée ; le dépistage précoce et la réorientation professionnelle vers des postes plus exposés sont privilégiés." },
+      { id: "D", text: "Elle comprend une surveillance clinique et radiographique régulière du personnel exposé." },
+      { id: "E", text: "Elle permet le dépistage précoce des pneumoconioses et la réorientation professionnelle vers des postes moins exposés." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Surveillance de l'efficacité de la prévention par le médecin du travail : dosages réguliers des concentrations de poussières dans l'air (conditions de travail) et surveillance clinique et radiographique régulière du personnel exposé, permettant le dépistage précoce des pneumoconioses et la réorientation professionnelle vers des postes moins exposés.",
+    trap: "Médecin du travail : dosages réguliers des concentrations de poussières dans l'air + surveillance clinique et radiographique régulière du personnel exposé → dépistage précoce + réorientation vers des postes MOINS exposés."
+  },
+
+  /* ===== pnc-29 : Aspect médicolégal (choix multiples) ===== */
+  {
+    id: "pnc-29",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant l'aspect médicolégal des pneumoconioses, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "Les pneumoconioses sont des maladies professionnelles nécessitant un dépistage obligatoire chez les sujets exposés." },
+      { id: "B", text: "L'aspect médicolégal comporte un droit de réparation de la maladie professionnelle." },
+      { id: "C", text: "L'évaluation du niveau d'incapacité permanente partielle (IPP) est réalisée par le médecin du travail." },
+      { id: "D", text: "La déclaration est effectuée par le médecin et la reconnaissance en tant que maladie professionnelle relève de la législation." },
+      { id: "E", text: "L'indemnisation des préjudices est une compensation financière visant la réparation de tous les dommages attribués à la maladie professionnelle." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Aspect médicolégal des pneumoconioses : maladie professionnelle nécessitant un dépistage obligatoire chez les sujets exposés, avec droit de réparation. Étapes : déclaration (médecin) et reconnaissance en tant que maladie professionnelle (législation) ; évaluation du niveau d'incapacité permanente partielle (IPP) par le médecin conseil de sécurité sociale ; indemnisation des préjudices (compensation financière visant la réparation de tous les dommages attribués à la maladie professionnelle).",
+    trap: "Médicolégal : dépistage obligatoire + droit de réparation ; étapes = déclaration (médecin) + reconnaissance (législation) ; évaluation de l'IPP par le médecin conseil de sécurité sociale (et non le médecin du travail) ; indemnisation des préjudices."
+  },
+
+  /* ===== pnc-30 : Conclusion et points clés (choix multiples) ===== */
+  {
+    id: "pnc-30",
+    courseId: "pneumoconioses",
+    type: "multiple",
+    question: "Concernant la conclusion et les points clés à retenir sur les pneumoconioses, quelles propositions sont exactes ?",
+    options: [
+      { id: "A", text: "La silicose est fréquente dans notre pays." },
+      { id: "B", text: "La notion de latence clinique est importante." },
+      { id: "C", text: "La prévention n'a qu'un rôle secondaire dans la lutte contre les pneumoconioses." },
+      { id: "D", text: "La prévention occupe une place essentielle (prévention +++)." },
+      { id: "E", text: "Les pneumoconioses sont des maladies professionnelles nécessitant un dépistage obligatoire chez les sujets exposés et ouvrant droit à une réparation." }
+    ],
+    answers: ["A", "B", "D", "E"],
+    explanation: "Conclusion : les pneumoconioses sont des maladies professionnelles nécessitant un dépistage obligatoire chez les sujets exposés, avec un aspect médicolégal et un droit de réparation. La silicose est fréquente dans notre pays ; la notion de latence clinique est importante ; la prévention est essentielle (prévention +++).",
+    trap: "Conclusion : maladie professionnelle + dépistage obligatoire chez les sujets exposés + droit de réparation ; silicose fréquente dans notre pays ; latence clinique ; prévention +++."
   }
 ];
